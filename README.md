@@ -23,9 +23,9 @@ An Android app for the scheme and scam messages that reach people on WhatsApp an
 | **For whom** | People in India who get scheme and money messages in regional languages and cannot easily tell real from fake: farmers, workers, women, older people, first-time smartphone users |
 | **AI inside** | Param 2 Embedding only (no LLM, no re-ranker, no other embedding model, no generated text) |
 | **Languages** | 23 checked; screens and result sentences in 19 |
-| **Accuracy on messages it had never seen** | **509 of 588 = 86.6%**, and **0 of 303** fakes wrongly called "verified" in the final engine |
-| **Beats plain keyword search by** | 86.6% vs about 40% right; keyword search calls 140 of 303 fakes "verified" |
-| **Works offline?** | Yes, in a reduced mode (84.5% right, still 0 fakes verified) |
+| **Accuracy on messages it had never seen** | **91.0%** (162 of 178) on the newest unseen set, run once; about 86% on the five unseen sets before the complaint detector was added. **0 of 592** fakes wrongly called "verified" in the final engine |
+| **Beats plain keyword search by** | about 91% vs about 39% right; keyword search calls 284 of 592 fakes "verified" |
+| **Works offline?** | Yes, in a reduced mode (83.0% right, still 0 fakes verified) |
 | **Install** | `Verity.apk` from [Releases](../../releases); no computer, no account, no sign-up |
 | **Tests** | 41 automated, including a gate that fails the build if any fake comes back "verified" |
 | **Licence** | MIT for code; data keeps its sources' terms ([details](#licensing)) |
@@ -68,7 +68,7 @@ We read the public descriptions of many entries in this space (and we did not ru
 | **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 41 automated tests |
 | **A cluster of AI prompts.** Several prompts chained, free text out | Free text can invent a scheme, an amount or a phone number. A made-up helpline number is worse than none | **No generated text.** Every sentence, amount and helpline comes from a reviewed record |
 | **A demo interface.** One screen, English only, or a web page, with no thought for who holds the phone | The people who need it most cannot use it | A designed Android app: Hindi first, 19 interface languages, large text, high contrast, share from WhatsApp, saved chats, a map |
-| **No measurement.** "It works on my examples" | Nobody knows how often it is wrong or how it is wrong | 679 test messages, a confusion matrix, first-run vs tuned numbers shown separately, a keyword baseline, and a build gate for the one error that costs money |
+| **No measurement.** "It works on my examples" | Nobody knows how often it is wrong or how it is wrong | 1,407 test messages, a confusion matrix, first-run vs tuned numbers shown separately, a keyword baseline, and a build gate for the one error that costs money |
 
 What makes it a **product we intend to keep developing**, not a weekend demo:
 
@@ -132,86 +132,100 @@ All numbers come from files in this repository and can be regenerated (see [Repr
 
 ### What we measured
 
-- **679 test messages** in 5 sets, written by us, 23 languages plus Hinglish: `dev_v1` (91), `heldout_a` (133), `heldout_b` (145), `heldout_c` (171), `heldout_d` (139). Every message has an expected label: verified (167), distorted (66), scam-like (237), can't verify (109), grievance (100).
+- **1407 test messages** in 9 sets, written by us, 23 languages plus Hinglish: `dev_v1` (91) and `heldout_a` to `heldout_h` (133, 145, 171, 139, 176, 196, 178, 178). Every message has an expected label: verified (340), distorted (149), scam-like (443), can't verify (224), grievance (251).
 - **88 scheme-finder queries** in 13 languages, in two sets (50 and 38).
 - Each set after the first was written **after** the previous set's fixes, so a later set is a fresh test of the engine as it then stood. The first run of each set was recorded before any change made because of that set.
 
 ### Headline: how often is it right on messages it has not seen?
 
-| Set | Messages | Right on the **first run** | Accuracy | Fakes called verified on the first run |
-|---|---|---|---|---|
-| A | 133 | 113 | 85.0% | 1 of 61 |
-| B | 145 | 130 | 89.7% | 1 of 64 |
-| C | 171 | 146 | 85.4% | 1 of 76 |
-| D | 139 | 120 | 86.3% | 2 of 59 |
-| **All four** | **588** | **509** | **86.6%** | **5 of 260** |
+**On the newest set, H (178 messages, run once, before any change), Verity was right 162 times, 91.0%.** With a set this size the true figure could plausibly be anywhere from about 86% to 94%, so read it as "about 90%", not as a promise.
 
-**86.6% is the figure to expect on new messages of the kind we wrote.** Each of the 5 wrongly "verified" fakes was fixed and became a permanent regression test.
+| Set | Messages | Right on the **first run** | Accuracy | Fakes called verified on the first run | Engine when it was first run |
+|---|---|---|---|---|---|
+| A | 133 | 113 | 85.0% | 1 of 61 | original |
+| B | 145 | 130 | 89.7% | 1 of 64 | after A fixes |
+| C | 171 | 146 | 85.4% | 1 of 76 | after A-B fixes |
+| D | 139 | 120 | 86.3% | 2 of 59 | after A-C fixes |
+| E | 176 | 152 | 86.4% | 3 of 73 | after A-D fixes |
+| F | 196 | 170 | 86.7% | 1 of 80 | after E fixes |
+| G | 178 | 152 | 85.4% | 2 of 69 | after E-F fixes |
+| H | 178 | 162 | 91.0% | 1 of 67 | **with the complaint detector** |
+| **A to E** | **764** | **661** | **86.5%** | **8 of 333** | original engine family |
+
+How to read this table, honestly:
+
+- **A to E, about 86.5%.** For the first five sets, each fix we made came from reading the misses of the set before. The next fresh set came back at the same level (F 86.7%, G 85.4%). Adding more keywords fixed the messages we had seen and did not carry over to new wording.
+- **H, 91.0%.** What changed is *how* the engine recognises a complaint ("my money did not come", "someone took money from my account", "the clerk asks for a bribe"). Complaints are open-ended, so word lists keep missing new wording; they were 17 of the 26 errors in set G. Verity now also compares the message, using Param 2, with 76 hand-written complaint examples (`src/tools/grievance_exemplars.py`, none taken from a test set). One threshold was chosen on sets A to G. Set H was written afterwards and run once.
+- **Fakes called verified on first runs:** 12 of 549 across all first runs, 1 of 67 on H. The final engine has 0, because every one was fixed and became a regression test. A message with a hard scam signal can no longer be "verified" at all.
 
 ### After the fixes (tuned: sets used for fixes, so optimistic)
 
 | Set | Messages | Right | Accuracy | Fakes called verified |
 |---|---|---|---|---|
 | dev_v1 | 91 | 90 | 98.9% | 0 of 43 |
-| heldout_a | 133 | 133 | 100.0% | 0 of 61 |
-| heldout_b | 145 | 141 | 97.2% | 0 of 64 |
-| heldout_c | 171 | 163 | 95.3% | 0 of 76 |
+| heldout_a | 133 | 131 | 98.5% | 0 of 61 |
+| heldout_b | 145 | 139 | 95.9% | 0 of 64 |
+| heldout_c | 171 | 158 | 92.4% | 0 of 76 |
 | heldout_d | 139 | 131 | 94.2% | 0 of 59 |
-| **All** | **679** | **658** | **96.9%** | **0 of 303** |
+| heldout_e | 176 | 166 | 94.3% | 0 of 73 |
+| heldout_f | 196 | 188 | 95.9% | 0 of 80 |
+| heldout_g | 178 | 164 | 92.1% | 0 of 69 |
+| heldout_h | 178 | 162 | 91.0% | 0 of 67 |
+| **All** | **1407** | **1329** | **94.5%** | **0 of 592** |
 
-Why these are higher: the engine was tuned on these very sets. They show the fixes work, not what a stranger's messages will score. **We did not reach 98 to 99% on unseen data and do not claim it.** Getting there honestly needs real users' messages and native-speaker review.
+Why these are higher: the engine was tuned on these very sets. They show the fixes work, not what a stranger's messages will score. **We did not reach 98 to 99% on unseen data and do not claim it.** The honest unseen figure is the first-run table above. Getting higher honestly needs real users' messages and native-speaker review, which we do not have yet.
 
-### Where the remaining errors are (confusion matrix, tuned, all 679)
+### Where the remaining errors are (confusion matrix, tuned, all 1407)
 
 Rows are what the message should get; columns are what Verity returned.
 
 | Expected \ returned | Verified | Distorted | Scam-like | Can't verify | Grievance | Right |
 |---|---|---|---|---|---|---|
-| **Verified** (167) | **161** | 2 | 0 | 4 | 0 | 96.4% |
-| **Distorted** (66) | 0 | **64** | 1 | 1 | 0 | 97.0% |
-| **Scam-like** (237) | 0 | 0 | **230** | 7 | 0 | 97.0% |
-| **Can't verify** (109) | 0 | 0 | 2 | **107** | 0 | 98.2% |
-| **Grievance** (100) | 3 | 0 | 0 | 1 | **96** | 96.0% |
+| **Verified** (340) | **319** | 2 | 0 | 16 | 3 | 93.8% |
+| **Distorted** (149) | 0 | **144** | 1 | 4 | 0 | 96.6% |
+| **Scam-like** (443) | 0 | 0 | **423** | 17 | 3 | 95.5% |
+| **Can't verify** (224) | 1 | 0 | 8 | **206** | 9 | 92.0% |
+| **Grievance** (251) | 4 | 0 | 1 | 9 | **237** | 94.4% |
 
 | Outcome | Precision | Recall | F1 |
 |---|---|---|---|
-| Verified | 98.2% | 96.4% | 97.3% |
-| Distorted | 97.0% | 97.0% | 97.0% |
-| Scam-like | 98.7% | 97.0% | 97.9% |
-| Can't verify | 89.2% | 98.2% | 93.4% |
-| Grievance | 100.0% | 96.0% | 98.0% |
-| **Macro average** | | | **96.7%** |
+| Verified | 98.5% | 93.8% | 96.1% |
+| Distorted | 98.6% | 96.6% | 97.6% |
+| Scam-like | 97.7% | 95.5% | 96.6% |
+| Can't verify | 81.7% | 92.0% | 86.6% |
+| Grievance | 94.0% | 94.4% | 94.2% |
+| **Macro average** | | | **94.2%** |
 
 **How to read it.** *Precision*: when Verity says "scam-like", how often it is right. *Recall*: of all real scams, how many it finds. *F1*: one number balancing the two. Look at the off-diagonal cells, they are the story:
 
-- **Zero** fake or distorted messages are called "verified". This is the error that can cost a person money, so it is the one with a build gate.
-- **Seven** scam-like messages were softened to "can't verify": the person is told to be careful, not that it is safe.
-- **Two** genuine messages were wrongly flagged (a bill or notice with a company link) and **four** were not confirmed. A missed confirmation costs one more question; this is the trade we chose.
-- **Three** grievance messages (a stuck payment) were called "verified": the weakest class, because complaint wording is open-ended. The person gets the scheme card, not the helpline.
+- **Zero** fake or distorted messages are called "verified" (592 tested). This is the error that can cost a person money, so it is the one with a build gate.
+- Scam-like messages that were softened to "can't verify" tell the person to be careful, not that it is safe.
+- A few genuine messages were not confirmed (a missed confirmation costs one more question; this is the trade we chose), and a few were wrongly flagged (a bill or notice with a company link, or an OTP for a ride or delivery).
+- Grievance (a stuck payment or money lost) is still the hardest class, because complaint wording is open-ended.
 
 ### What each part adds
 
-Same 679 messages in three modes:
+Same 1407 messages in three modes:
 
 | Mode | Right | Fakes called verified |
 |---|---|---|
-| Keyword search only (what a search box can do) | 269 / 679 = 39.6% | 140 |
-| Rules only, no embedding (offline mode) | 574 / 679 = 84.5% | 0 |
-| **Param 2 + rules (the product)** | **658 / 679 = 96.9%** (86.6% first run) | **0** |
+| Keyword search only (what a search box can do) | 548 / 1407 = 38.9% | 284 |
+| Rules only, no embedding (offline mode) | 1168 / 1407 = 83.0% | 0 |
+| **Param 2 + rules (the product)** | **1329 / 1407 = 94.5%** (91.0% on the newest unseen set) | **0** |
 
-The rules carry the safety (0 fakes verified even offline). Param 2 adds about 12 points of accuracy, mostly by recognising a scam or scheme by meaning across languages without a name or a keyword.
+The rules carry the safety (0 fakes verified even offline). Param 2 adds about 11 points of accuracy, mostly by recognising a scam, a scheme or a complaint by meaning across languages without a name or a keyword.
 
 ### By language (tuned)
 
 | Language | Messages | Right | | Language | Messages | Right |
 |---|---|---|---|---|---|---|
-| English | 236 | 96.6% | | Hinglish | 104 | 97.1% |
-| Hindi | 115 | 98.3% | | Tamil | 27 | 96.3% |
-| Telugu | 27 | 96.3% | | Bengali | 24 | 100% |
-| Marathi | 24 | 95.8% | | Gujarati | 21 | 100% |
-| Kannada | 21 | 100% | | Malayalam | 14 | 100% |
-| Urdu | 14 | 100% | | Punjabi | 12 | 100% |
-| Odia | 10 | 100% | | Nepali | 6 | 83.3% |
+| English | 496 | 93.8% | | Hindi | 268 | 94.4% |
+| Hinglish | 231 | 93.9% | | Tamil | 61 | 93.4% |
+| Bengali | 55 | 96.4% | | Telugu | 55 | 96.4% |
+| Marathi | 51 | 98.0% | | Gujarati | 45 | 97.8% |
+| Kannada | 38 | 97.4% | | Malayalam | 28 | 96.4% |
+| Urdu | 19 | 100.0% | | Punjabi | 18 | 94.4% |
+| Odia | 11 | 100.0% | | Nepali | 7 | 85.7% |
 
 The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali) have only 2 to 5 test messages each, so they are a **coverage check, not an accuracy figure**. For Sindhi and Santali neither of the 2 messages was matched yet; this is a limitation we describe under [Limitations](#limitations). Full table: [evaluation/METRICS.md](evaluation/METRICS.md).
 
@@ -232,11 +246,11 @@ The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, B
 | Offline fallback | starts after at most 9 seconds without a reply; instant when there is no connection |
 | APK | 79.8 MB (all data and vectors inside) |
 | Code | about 4,700 lines of Dart in the app, 400 lines of tests, 1,400 lines of Python tools and evaluation |
-| Model calls so far | 771 query calls, 21 corpus batches (892 texts) in the local log, plus calls through the hosted proxy |
+| Model calls so far | 1,574 query calls, 21 corpus batches (892 texts) in the local log, plus calls through the hosted proxy |
 
 ### What we do not claim
 
-- Not 98 to 99% on unseen data. Not a result on real users' messages (none were used).
+- Not 98 to 99% on unseen data. Not a result on real users' messages (none were used). Our best unseen figure is 91.0% on one set of 178 messages written by us.
 - Not native-speaker reviewed for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri result sentences, nor for the map and accessibility strings in any language.
 - Not a legal or financial advice product. It says what a message looks like and who to call.
 
@@ -279,7 +293,7 @@ A tool for people who may be anxious or in a hurry must not fail silently. Each 
 |---|---|---|---|---|---|
 | 1 | Embedding proxy: `src/server/vercel/api/embed.py` (hosted) or `src/server/proxy.py` (local), `POST /embed` | One user message (max 2000 chars) with the fixed instruction *"Represent this message for finding the matching government scheme, fraud pattern or help channel."*, 2048 dims, first 512 kept | **Param 2 Embedding** | Once per check; the scheme finder embeds what you typed; identical messages are answered from a cache | Metadata only (time, purpose, count, tokens), **never the message**: `src/data/model_calls.jsonl` for the local proxy, host logs for the hosted one |
 | 2 | `src/tools/embed_corpus.py` | Our own reference texts (schemes, scam and genuine exemplars, fakes, helplines, news), no instruction | **Param 2 Embedding** | At build time only, never from the app | same file, `purpose: corpus:*` |
-| 3 | `src/tools/build_query_cache.py` | The evaluation messages and finder queries | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
+| 3 | `src/tools/build_query_cache.py`, `src/tools/build_grievance.py` | The evaluation messages, finder queries and 76 hand-written complaint examples | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
 | 4 | App, **voice input (optional)** | Microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **Off by default.** Only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
 
 The Param 2 key exists only in the proxy host's environment variables. The app never sees it and it is not in this repository. Calls by the scripts in rows 2 and 3 use the key from a local `.env` that is git-ignored.
@@ -329,7 +343,7 @@ What Verity does not do well yet, why, and what we will do about it. We list the
 | Limitation | Why it is like this | What we will do |
 |---|---|---|
 | **Rarer languages** (Sindhi, Santali, Kashmiri, Bodo, Manipuri, Dogri, Konkani, Maithili, Sanskrit, Assamese) are only lightly covered. In our tests Sindhi and Santali were not matched yet | We had **2 to 5 test messages per language** and no native speakers on the team to write or review more. Reference texts in these scripts are few, and we had no way to judge Param 2's quality on them in the time available | Recruit native-speaker reviewers (the first item in [Roadmap](#roadmap)), write 30 or more messages per language, add exemplars, and re-measure |
-| **Grievance messages** ("my payment is stuck") are the weakest class (96.0% tuned, three called "verified") | Complaints are written in endless ways and we wrote only 100 of them. A rules engine cannot enumerate them | More real-style complaints, helpline exemplars per scheme |
+| **Grievance messages** ("my payment is stuck", "someone took money from my account") are still the weakest class (94.4% tuned) and the easiest to confuse with a scam that mentions an OTP | Complaints are written in endless ways. We added a meaning-based detector with 76 hand-written examples, which raised the unseen score from about 86% to 91%, but 76 examples cannot cover every wording, and a real OTP for a ride or delivery still looks like an OTP scam | More real-style complaint examples, reviewed by native speakers, and a past-tense test ("I already shared it") |
 | **Images are not read.** Many scams arrive as screenshots | Reading text from a picture needs an on-device OCR engine, which is a second non-Param-2 component. We designed it ([CIRCLE_TO_CHECK.md](extra/docs/CIRCLE_TO_CHECK.md)) but a safe version needs about two days with an accuracy test, and the submission window was shorter | **Our next focus** |
 | **No warning before you open a message** | An opt-in notification layer needs careful privacy design and testing on real phones ([SECURITY_LAYER.md](extra/docs/SECURITY_LAYER.md)) | Second focus, after OCR |
 | A scheme described without its name can match a real scheme by similarity; a genuine bill with a company link can be called scam-like | Meaning-based search is approximate; we chose to err towards caution | Tighten with more genuine exemplars |
@@ -349,7 +363,7 @@ What Verity does not do well yet, why, and what we will do about it. We list the
 |---|---|---|
 | **Circle to check**: select text in a screenshot, read it on the phone with OCR, check it | Many scams arrive as images | Designed: [CIRCLE_TO_CHECK.md](extra/docs/CIRCLE_TO_CHECK.md). On-device OCR reads Latin and Devanagari first (about 10 of 23 languages) |
 | **Message security layer**: opt-in warning when a risky SMS or WhatsApp message arrives, with a local pre-filter so ordinary chat never leaves the phone; plus an MCP tool so AI assistants can call Verity | Warn before the tap, not after | Designed: [SECURITY_LAYER.md](extra/docs/SECURITY_LAYER.md) |
-| Native-speaker review of every language, and real (consented) messages for evaluation | The honest path from 86.6% towards the high 90s | Needs partners |
+| Native-speaker review of every language, and real (consented) messages for evaluation | The honest path from about 91% towards the high 90s | Needs partners |
 | Screen-reader labels, read-aloud, user testing with people who use assistive tech | Accessibility beyond text size and contrast | Planned |
 | Offline fonts, release signing, Play Store listing | Easier install and first run | Planned |
 | More helplines, state-level schemes, partnerships with fact-checkers | Coverage and freshness | Planned |
@@ -397,7 +411,7 @@ extra            logo, screenshots, ARCHITECTURE.md, design notes, checklists
 
 **Why can it say "can't verify"?** Because guessing is how people lose money. It would rather say it does not know.
 
-**How accurate is it?** 86.6% on first runs of messages it had never seen (509 of 588); 0 of 303 fakes called verified in the final engine. Details above.
+**How accurate is it?** 91.0% on the newest set of messages it had never seen (162 of 178, run once); about 86% on the five sets before we added the complaint detector; 0 of 592 fakes called verified in the final engine. Details above.
 
 **Does it work offline?** Yes, in a reduced mode: it still catches OTP, fee, APK and unofficial-link red flags and shows the helpline.
 
@@ -419,11 +433,11 @@ generated_text_shown_to_users: false
 languages_checked: 23
 languages_with_translated_ui: 19
 license_code: MIT
-accuracy_first_run_unseen: {correct: 509, total: 588, percent: 86.6}
-accuracy_tuned_all_sets: {correct: 658, total: 679, percent: 96.9, note: tuned on these sets}
-fakes_called_verified_final: {count: 0, of: 303}
-fakes_called_verified_first_runs: {count: 5, of: 260}
-baselines: {keyword_search_percent: 39.6, rules_only_offline_percent: 84.5}
+accuracy_first_run_unseen: {correct: 162, total: 178, percent: 91.0, note: newest unseen set H run once; sets A-E before the complaint detector were 661 of 764 = 86.5}
+accuracy_tuned_all_sets: {correct: 1329, total: 1407, percent: 94.5, note: tuned on these sets}
+fakes_called_verified_final: {count: 0, of: 592}
+fakes_called_verified_first_runs: {count: 12, of: 549}
+baselines: {keyword_search_percent: 38.9, rules_only_offline_percent: 83.0}
 scheme_finder_unseen: {queries: 38, top1_percent: 82, top3_percent: 97, top5_percent: 100}
 tests: 41
 data: {schemes: 123, fact_checked_fakes: 96, scam_exemplars: 172, genuine_exemplars: 63, helplines: 29, news_reports: 412, map_regions: 36}

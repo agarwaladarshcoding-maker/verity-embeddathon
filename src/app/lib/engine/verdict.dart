@@ -65,6 +65,7 @@ bool _isOfficial(LinkInfo l, Map<String, dynamic>? scheme) {
   return doms.any((d) => l.host == d || l.host.endsWith('.$d'));
 }
 
+final _nowWord = RegExp(r'(இப்போது|இனி|ఇప్పుడు|ఇకపై|এখন|હવે|ಈಗ|ಇನ್ನು|ഇനി|ഇപ്പോൾ|ਹੁਣ|आता|अब|\bab\b|\bnow\b)', caseSensitive: false);
 final _changeClaim = RegExp(r'(\bnow (gives?|pays?|provides?|gets?|receives?|covers?|offers?)\b|has been (raised|increased|doubled|hiked|enhanced)|(raised|increased|hiked|enhanced) to|\bab (milega|milenge|milta|milte)\b|अब .{0,40}(मिलेगा|मिलेंगे|मिलते हैं|मिलता है|मिलेगी))', caseSensitive: false);
 final _premiumWord = RegExp(r'(premium|प्रीमियम|প্রিমিয়াম|பிரீமியம்|ప్రీమియం|પ્રીમિયમ|ಪ್ರೀಮಿಯಂ|പ്രീമിയം)', caseSensitive: false);
 
@@ -218,7 +219,10 @@ Verdict decide(Corpus c, Claims cl, Float32List? q, {Thresholds? t}) {
     if (anyMismatch != null) return out(V.cant);
     if (!confirmed && schemeSim < th.verifySim && !cl.asksAboutEligibility) return out(V.cant);
     // Offline there is no similarity evidence against scams, so only a plain question is called verified.
+    // a message that carries any hard scam signal is never called verified, even when the total stays under the scam bar
+    if (hard) return out(V.cant);
     // "now gives X" / "has been raised": a claimed change to the scheme that the record does not support is not verified
+    if (_nowWord.hasMatch(cl.text) && cl.amounts.any((x) => x >= 1000) && !cl.asksAboutEligibility && !RegExp(r'[?？؟]').hasMatch(cl.text)) return out(V.cant);
     if (_changeClaim.hasMatch(cl.text) && !cl.asksAboutEligibility && !RegExp(r'[?？؟]').hasMatch(cl.text)) return out(V.cant);
     if (limited && !(cl.asksAboutEligibility || RegExp(r'[?？؟]').hasMatch(cl.text))) return out(V.cant);
     return out(V.verified);

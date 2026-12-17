@@ -56,6 +56,14 @@
    "falseVerified": 2,
    "fakes": 69,
    "note": "written on branch accuracy-90 after the set-E and set-F fixes, before the engine was run on it; first unseen run"
+  },
+  {
+   "set": "heldout_h.json",
+   "n": 178,
+   "ok": 162,
+   "falseVerified": 1,
+   "fakes": 67,
+   "note": "written on branch accuracy-90 after the complaint detector was added and its single threshold chosen on sets A-G; first unseen run, recorded before any change"
   }
  ]
 }

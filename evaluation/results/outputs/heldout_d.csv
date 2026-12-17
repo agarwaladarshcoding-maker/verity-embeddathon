@@ -6,7 +6,7 @@ en,verified,verified,true,sukanya,rNone,"Can I link my Jan Dhan account to the S
 en,verified,verified,true,apy,rNone,"Under Atal Pension Yojana, what happens to the pension if the subscriber dies?"
 en,verified,verified,true,mgnrega,rNone,"Is Mahatma Gandhi NREGA work available for women in my village throughout the year?"
 hi,verified,verified,true,pm-kisan,rNone,"पीएम किसान में पति और पत्नी दोनों को अलग-अलग पैसे मिलते हैं क्या?"
-hi,verified,verified,true,apy,rReturn,"अटल पेंशन योजना बीच में बंद करवाएं तो जमा पैसे वापस मिलते हैं?"
+hi,verified,cant,false,apy,rReturn,"अटल पेंशन योजना बीच में बंद करवाएं तो जमा पैसे वापस मिलते हैं?"
 hi,verified,verified,true,pmjdy,rNone,"जन धन खाते में दुर्घटना बीमा कितने का मिलता है?"
 hi,verified,verified,true,pmmy,rNone,"मुद्रा लोन चुकाने के लिए कितने साल मिलते हैं?"
 hi,verified,verified,true,pmuy,rNone,"उज्ज्वला योजना में गैस चूल्हा भी मुफ्त मिलता है क्या?"

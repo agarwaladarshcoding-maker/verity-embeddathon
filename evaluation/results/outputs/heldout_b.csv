@@ -6,7 +6,7 @@ en,verified,verified,true,pmfby,rNone,"Which crops are covered under Pradhan Man
 en,verified,verified,true,e-shram,rNone,"Where can I register on the e-Shram portal as an unorganised worker?"
 en,verified,verified,true,lakhpati-didi,rNone,"Does Lakhpati Didi give a loan, or is it a training programme?"
 hi,verified,verified,true,kcc,rNone,"किसान क्रेडिट कार्ड पर ब्याज दर कितनी लगती है?"
-hi,verified,verified,true,pm-svanidhi,rReturn,"पीएम स्वनिधि में पहली बार कितना कर्ज मिलता है और गारंटी चाहिए क्या?"
+hi,verified,cant,false,pm-svanidhi,rReturn,"पीएम स्वनिधि में पहली बार कितना कर्ज मिलता है और गारंटी चाहिए क्या?"
 hi,verified,verified,true,pmjjby,rNone,"प्रधानमंत्री जीवन ज्योति बीमा योजना का पैसा कब कटता है?"
 hi,verified,verified,true,pmv,rNone,"विश्वकर्मा योजना में टूलकिट के पैसे कैसे मिलते हैं?"
 hi,verified,verified,true,pmsgmb,rNone,"सूर्य घर योजना में छत पर सोलर लगवाने की सब्सिडी कितनी है?"

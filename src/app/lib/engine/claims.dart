@@ -71,7 +71,7 @@ class Claims {
 // ---------- keyword tables (multi-script; extend as the registry grows) ----------
 final _fee = RegExp(
     r'(\bfees?\b|\d ?(rupaye|rupay|rupees|rs\.?|रुपये|रुपए|₹)? ?(lagenge|lagega|lagegi|लगेंगे|लगेगा|लगेगी)|dene (honge|padenge|hain|hoga)|dena (hai|padega|hoga)|देने (होंगे|पड़ेंगे|हैं)|\bentry ?(fee|charges?)?:? ?(rs\.?|₹)? ?\d{3,}|bharein|bhej do|bhej de|bhej dijiye|भेज दो|भेज दीजिए|भेज दे|डाल दो|ट्रांसफर करें|\brecharge\b|रिचार्ज|\bcharges?\b|processing|registration|deposit|advance|\bpay\b|\bsend\b|transfer|bhejo|bhejiye|bhejein|bharo|bhariye|jama karo|jama kar|dena hoga|dena padega|dijiye|dedo|de do|'
-    r'फीस|शुल्क|भरो|भरें|भरिए|भेजो|भेजिए|भेजें|जमा (करें|करो|कराएं|करना)|देना होगा|देना पड़ेगा|दीजिए|दीजिये|रजिस्ट्रेशन|प्रोसेसिंग|'
+    r'(?<![\u0900-\u097F])दें(?![\u0900-\u097F])|फीस|शुल्क|भरो|भरें|भरिए|भेजो|भेजिए|भेजें|जमा (करें|करो|कराएं|करना)|देना होगा|देना पड़ेगा|दीजिए|दीजिये|रजिस्ट्रेशन|प्रोसेसिंग|'
     r'చెల్లించండి|செலுத்துங்கள்|செலுத்த|পরিশোধ|ચૂકવો|ಪಾವತಿಸಿ|അടയ്ക്കുക|ادا کریں|'
     r'ফি|পাঠান|জমা|கட்டணம்|அனுப்ப|రుసుము|పంపండి|భరించండి|ફી|મોકલો|ભરો|भरा|पाठवा|ଫି|ପଠାନ୍ତୁ|ਫੀਸ|ਭੇਜੋ|ಶುಲ್ಕ|ಕಳುಹಿಸಿ|ഫീസ്|അയയ്ക്കുക|فیس|بھیجیں|جمع)',
     caseSensitive: false);
