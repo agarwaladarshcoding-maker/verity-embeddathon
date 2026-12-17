@@ -47,6 +47,7 @@ class Flag {
   static const newNumber = 'R_NEW_NUMBER';
   static const jobBait = 'R_JOB_BAIT';
   static const disconnect = 'R_DISCONNECT_THREAT';
+  static const coercion = 'R_COERCION'; // digital arrest / contacts-blackmail style threats
   static const riskyTld = 'R_RISKY_TLD'; // link on a domain ending government sites never use
 }
 
@@ -69,15 +70,21 @@ class Claims {
 
 // ---------- keyword tables (multi-script; extend as the registry grows) ----------
 final _fee = RegExp(
-    r'(\bfees?\b|dene (honge|padenge|hain|hoga)|dena (hai|padega|hoga)|देने (होंगे|पड़ेंगे|हैं)|\bentry ?(fee|charges?)?:? ?(rs\.?|₹)? ?\d{3,}|bharein|bhej do|bhej de|bhej dijiye|भेज दो|भेज दीजिए|भेज दे|डाल दो|ट्रांसफर करें|\brecharge\b|रिचार्ज|\bcharges?\b|processing|registration|deposit|advance|\bpay\b|\bsend\b|transfer|bhejo|bhejiye|bhejein|bharo|bhariye|jama karo|jama kar|dena hoga|dena padega|dijiye|dedo|de do|'
+    r'(\bfees?\b|\d ?(rupaye|rupay|rupees|rs\.?|रुपये|रुपए|₹)? ?(lagenge|lagega|lagegi|लगेंगे|लगेगा|लगेगी)|dene (honge|padenge|hain|hoga)|dena (hai|padega|hoga)|देने (होंगे|पड़ेंगे|हैं)|\bentry ?(fee|charges?)?:? ?(rs\.?|₹)? ?\d{3,}|bharein|bhej do|bhej de|bhej dijiye|भेज दो|भेज दीजिए|भेज दे|डाल दो|ट्रांसफर करें|\brecharge\b|रिचार्ज|\bcharges?\b|processing|registration|deposit|advance|\bpay\b|\bsend\b|transfer|bhejo|bhejiye|bhejein|bharo|bhariye|jama karo|jama kar|dena hoga|dena padega|dijiye|dedo|de do|'
     r'फीस|शुल्क|भरो|भरें|भरिए|भेजो|भेजिए|भेजें|जमा (करें|करो|कराएं|करना)|देना होगा|देना पड़ेगा|दीजिए|दीजिये|रजिस्ट्रेशन|प्रोसेसिंग|'
     r'చెల్లించండి|செலுத்துங்கள்|செலுத்த|পরিশোধ|ચૂકવો|ಪಾವತಿಸಿ|അടയ്ക്കുക|ادا کریں|'
     r'ফি|পাঠান|জমা|கட்டணம்|அனுப்ப|రుసుము|పంపండి|భరించండి|ફી|મોકલો|ભરો|भरा|पाठवा|ଫି|ପଠାନ୍ତୁ|ਫੀਸ|ਭੇਜੋ|ಶುಲ್ಕ|ಕಳುಹಿಸಿ|ഫീസ്|അയയ്ക്കുക|فیس|بھیجیں|جمع)',
     caseSensitive: false);
+final _coerce = RegExp(
+    r'(digital(ly)? arrest|डिजिटल (अरेस्ट|गिरफ्त)|ডিজিটাল (অ্যারেস্ট|গ্রেপ্তার)|டிஜிட்டல் (அரெஸ்ட்|கைது)|డిజిటల్ అరెస్ట్|ડિજિટલ અરેસ્ટ|'
+    r'(cbi|narcotics|customs|ncb|trai|cyber ?crime branch|police|ed officer).{0,70}(parcel|arrest|warrant|drugs|illegal)|(parcel|पार्सल).{0,40}(seiz|pakda|पकड़ा|जब्त)|'
+    r'(send|forward|share|message|bhej|sent).{0,30}(all )?(your |tumhare |aapke )?contacts|contacts ko (message|bhej|sms)|(कॉन्टैक्ट|संपर्क)\w* को (मैसेज|भेज)|'
+    r'(video|वीडियो).{0,12}(call|कॉल).{0,30}(रहें|stay|रहो)|stay on (the )?(video )?call)',
+    caseSensitive: false);
 final _otp = RegExp(r'(\botp\b|(code|कोड).{0,25}(bata|बता|share|read out|sunao|bol\b|बोल)|(gave|shared|told|sent|read out) (him|her|them|someone|the caller|a man|a stranger).{0,20}(otp|pin|password|code)|ओटीपी (लेकर|ले लिया)|\b(6|six|4|four)[- ]?digit (code|number|pin)|(verification|security|confirmation) code|code (sent|received|that came|which came) (on|to) your (phone|mobile)|\bpin\b|\bcvv\b|password|ओटीपी|पिन|পিন|ஓடிபி|ఓటీపీ|ઓટીપી|ಓಟಿಪಿ|ഒടിപി|او ٹی پی|اوٹی پی|ওটিপি|ਓਟੀਪੀ|ଓଟିପି)', caseSensitive: false);
 final _feeWord = RegExp(r'(\bfees?\b|\bcharges?\b|processing|registration|verification|\btax\b|\bgst\b|insurance|stamp duty|शुल्क|फीस|चार्ज|टैक्स|कर जमा|ফি|கட்டணம்|రుసుము|ફી|ಶುಲ್ಕ|ഫീസ്|ਫੀਸ|ଫି|فیس)', caseSensitive: false);
 final _payChannel = RegExp(
-    r'((phone ?pe|फोन ?पे|ఫోన్\u200c?పే|ఫోన్ ?పే|ફોન ?પે|ফোন ?পে|ಫೋನ್ ?ಪೇ|ഫോൺ ?പേ|ਫੋਨ ?ਪੇ|google ?pay|gpay|paytm|पेटीएम|upi|यूपीआई) ?(kar|karo|karein|करा|करें|करो|कीजिए|पर|se|से|number|नंबर|no\.?|చేయండి|કરો|করুন|ಮಾಡಿ|ചെയ്യുക|ਕਰੋ)|(pay|send|transfer) (it )?(on|via|through|to) (phone ?pe|google ?pay|gpay|paytm|upi))',
+    r'((phone ?pe|गूगल ?पे|फोन ?पे|ఫోన్\u200c?పే|ఫోన్ ?పే|ફોન ?પે|ফোন ?পে|ಫೋನ್ ?ಪೇ|ഫോൺ ?പേ|ਫੋਨ ?ਪੇ|google ?pay|gpay|paytm|पेटीएम|upi|यूपीआई) ?(kar|karo|karein|करा|करें|करो|कीजिए|पर|se|से|number|नंबर|no\.?|చేయండి|કરો|করুন|ಮಾಡಿ|ചെയ്യുക|ਕਰੋ)|(pay|send|transfer) (it )?(on|via|through|to) (phone ?pe|google ?pay|gpay|paytm|upi))',
     caseSensitive: false);
 final _earn = RegExp(
     r'((earn|kamao|kamaye|कमाओ|कमाएं|कमाइए|சம்பாதியுங்கள்|సంపాదించండి|કમાઓ|ಗಳಿಸಿ|ਕਮਾਓ|উপার্জন করুন).{0,40}(daily|per day|a day|every day|roz|rozana|रोज|प्रतिदिन|दिन)|(daily|per day|roz|रोज).{0,25}(earn|kamao|कमाओ|कमाएं))',
@@ -95,19 +102,19 @@ final _urgent = RegExp(
     r'तुरंत|जल्दी|आज ही|अभी|फौरन|24 ?घंटे|तत्काल|এখনই|তাড়াতাড়ি|உடனடியாக|వెంటనే|તાત્કાલિક|ತಕ್ಷಣ|ഉടനെ|فوری)',
     caseSensitive: false);
 final _apk = RegExp(r'(\.apk\b|\bapk\b|install (the )?app|download (the )?app|anydesk|teamviewer|एपीके|ऐप इंस्टॉल|ऐप डाउनलोड)', caseSensitive: false);
-final _prize = RegExp(r'(lottery|\bbonus\b|cashback|बोनस|you (have )?won|prize|lucky draw|jackpot|kbc|लॉटरी|इनाम|जीते हैं|जीता है|पुरस्कार|লটারি|பரிசு|లాటరీ|લોટરી|ಲಾಟರಿ|ലോട്ടറി)', caseSensitive: false);
+final _prize = RegExp(r'(lottery|\bbonus\b|cashback|बोनस|বোনাস|போனஸ்|బోనస్|બોનસ|ಬೋನಸ್|ബോണസ്|you (have )?won|prize|lucky draw|jackpot|kbc|लॉटरी|इनाम|जीते हैं|जीता है|पुरस्कार|লটারি|பரிசு|లాటరీ|લોટરી|ಲಾಟರಿ|ലോട്ടറി)', caseSensitive: false);
 final _returnPromise = RegExp(
     r'(double|triple|guarantee[d]?|assured returns?|100% ?(safe|return)|wapas|vapas|'
     r'दोगुना|तिगुना|गारंटी|वापस|डबल|মুনাফা|দ্বিগুণ|இரட்டிப்பு|రెట్టింపు|બમણા|ದುಪ್ಪಟ್ಟು|ഇരട്ടി)',
     caseSensitive: false);
 final _contactUnofficial = RegExp(r'(whatsapp|telegram|wa\.me|t\.me|व्हाट्सएप|टेलीग्राम)', caseSensitive: false);
 final _lost = RegExp(
-    r'(nikal (liye|liya|gaye|gaya)|उड़ा (लिए|लिये|लिया)|ठगों ने|ठग ने|disappeared|vanished|wrong (bank )?account|(has|have) been (debited|deducted|withdrawn)|(debited|deducted) from my|without my (knowledge|consent|permission)|used my aadhaar|kisi ne .{0,25}(nikal|kat|le liye)|clicked a link and|(is|are|was|were) gone|cannot withdraw|can.?t withdraw|unable to withdraw|निकाल लिए|निकाल लिये|खाते से .{0,12}(निकल|कट)|गायब हो|cheated me|paid .{0,30}(fake|fraud)|(fake|fraud) .{0,20}(agent|company|person|caller)|not picking up|switched off his|took .{0,25} from my account|(money|amount|rs\.?|rupees).{0,25}(stolen|was taken|got taken|withdrawn without)|ठग लिया|ठग लिए|ठगी|(पैसे|रुपये|रुपए|रकम).{0,12}(चले गए|कट गए|उड़ गए|निकल गए)|পাঠিয়ে.{0,20}প্রতারিত|টাকা কেটে নিয়েছে|பணம் எடுக்கப்பட்டது|மோசடி செய்தனர்|డబ్బు తీసేశారు|మోసం చేశారు|पैसे गेले|फसवणूक झाली|પૈસા કપાઈ ગયા|છેતરપિંડી થઈ|'
+    r'((was|been|got|am|i was|were) (cheated|defrauded|duped|conned)|(took|taking|collected|taken) (rs\.?|rupees|₹)? ?\d[\d,]* from me|not answering (my )?calls|(रुपये|रुपए|रुपया|rupees|rs\.?|₹|টাকা|ரூபாய்|రూపాయలు|రూపాయ|રૂપિયા|ರೂಪಾಯಿ|രൂപ).{0,24}(काढले|काढून|काढ्या|કાઢી|કપાઈ|எடுக்கப்பட்|சரிய|పోయా|సరిగ్గా|সরিয়ে|তুলে|কেটে|ಹೋಗಿ|നഷ്ട|ਕਢਵਾ|نکال)|(खात्यातून|खाते से|ખાતામાંથી|கணக்கில் இருந்து|ఖాతా నుండి|অ্যাকাউন্ট থেকে|ব্যাংক থেকে|ಖಾತೆಯಿಂದ|അക്കൗണ്ടിൽ നിന്ന്).{0,30}(काढ|निकाल|कट|કાઢ|કપા|எடுக்க|పోయ|తీస|সরি|তুল|কেট|ತೆಗೆ|പോയ|എടുത്)|(withdrew|withdrawn|took|taken|transferred|debited|deducted|stolen|siphoned).{0,40}(from|out of) my (bank |jan dhan |savings |sbi |post office )?(account|wallet|card)|lost (rs\.?|₹|inr|rupees|\d)|नहीं उठाता|फोन नहीं उठा|nahi uthata|(chale|chala) (gaye|gaya|gayi)|mere naam se .{0,20}(loan|card|sim)|(loan|card|sim) .{0,20}in my name|তুলে নিয়েছে|তুলে নিল|প্রতারক|போய்விட்டது|போய்விட்டன|പണം പോയി|డబ్బులు పోయాయి|ಹಣ ಹೋಯಿತು|nikal (liye|liya|gaye|gaya)|उड़ा (लिए|लिये|लिया)|ठगों ने|ठग ने|disappeared|vanished|wrong (bank )?account|(has|have) been (debited|deducted|withdrawn)|(debited|deducted) from my|without my (knowledge|consent|permission)|used my aadhaar|kisi ne .{0,25}(nikal|kat|le liye)|clicked a link and|(is|are|was|were) gone|cannot withdraw|can.?t withdraw|unable to withdraw|निकाल लिए|निकाल लिये|खाते से .{0,12}(निकल|कट)|गायब हो|cheated me|paid .{0,30}(fake|fraud)|(fake|fraud) .{0,20}(agent|company|person|caller)|not picking up|switched off his|took .{0,25} from my account|(money|amount|rs\.?|rupees).{0,25}(stolen|was taken|got taken|withdrawn without)|ठग लिया|ठग लिए|ठगी|(पैसे|रुपये|रुपए|रकम).{0,12}(चले गए|कट गए|उड़ गए|निकल गए)|পাঠিয়ে.{0,20}প্রতারিত|টাকা কেটে নিয়েছে|பணம் எடுக்கப்பட்டது|மோசடி செய்தனர்|డబ్బు తీసేశారు|మోసం చేశారు|पैसे गेले|फसवणूक झाली|પૈસા કપાઈ ગયા|છેતરપિંડી થઈ|'
     r'sent .{0,30}(to|a) (a )?(scammer|fraudster|cheat)|scammer|fraudster|kat gaye|kat gaya|कट गए|कट गया|ठग ने|ठगा गया|lost (my )?money|money (is )?(gone|lost|debited|deducted)|got cheated|cheated|scammed|fraud (happened|with me)|paise (chale|kat) gaye|'
     r'पैसे चले गए|पैसे कट गए|ठगी हो गई|धोखा हो गया|पैसे कट|ঠকে গেছি|টাকা চলে গেছে|பணம் போய்விட்டது|డబ్బు పోయింది|પૈસા જતા રહ્યા|ಹಣ ಹೋಗಿದೆ|പണം നഷ്ടപ്പെട്ടു|پیسے چلے گئے)',
     caseSensitive: false);
 final _notReceived = RegExp(
-    r'(ruk gay[ai]|ruka hua|ruki hui|नाम काट|मना कर दिया|refus(ed|ing) to (treat|give|provide)|(manga|maanga|mangi|mangte) (hai|hain|rahe|raha)|wrong .{0,12}account|cancel+ed without|name (was )?(deleted|removed)|removed from the list|no (grain|ration)|aana band|aa nahi rah|आना बंद|नहीं आ रह|मिळालेले नाहीत|not (yet )?(received|credited|come)|(haven.?t|have not|has not|did not|didn.?t) (received|got|get|receive)|not been (credited|received|paid|released)|yet to (receive|be credited)|'
+    r'(not (yet )?(reached|arrived)|stopped (coming|paying|arriving)|has stopped|refus(es|ed|ing) to|not (giving|releasing|disbursing|paying)|charged me|pay (him|her|them) something|extra (money|paise|payment)|mang (raha|rahi|rahe)|nahi (aaye|aae|mili|mile|mila)|పడలేదు|(where|whom|who).{0,30}(complain|complaint|grievance|contact|report)|(complain|complaint|grievance).{0,20}(where|whom|kahan|kahaan)|which office|(शिकायत|तक्रार|ফিরিয়াদ|অভিযোগ|புகார்|ఫిర్యాదు|ફરિયાદ|ದೂರು|പരാതി|ਸ਼ਿਕਾਇਤ|شکایت|complaint).{0,22}(कहाँ|कहां|किसे|कुठे|कोणाला|কোথায়|কাকে|எங்கே|யாரிடம்|ఎక్కడ|ఎవరికి|ఎవరిని|ક્યાં|કોને|ಎಲ್ಲಿ|ಯಾರಿಗೆ|എവിടെ|ആരോട്|ਕਿੱਥੇ|کہاں|kahan|kahaan)|(कहाँ|कहां|कुठे|কোথায়|எங்கே|ఎక్కడ|ક્યાં|ಎಲ್ಲಿ|എവിടെ|ਕਿੱਥੇ|کہاں).{0,14}(शिकायत|तक्रार|অভিযোগ|புகார்|ఫిర్యాదు|ફરિયાદ|ದೂರು|പരാതി|ਸ਼ਿਕਾਇਤ|شکایت)|(ఎవరిని|யாரிடம்|कोणाला|किसे|किससे|ಯಾರನ್ನು) ?(అడగాలి|கேட்பது|विचारू|पूछूँ|पूछें|ಕೇಳಬೇಕು)|never (reached|arrived)|did not reach|bribe|\brishwat\b|\bghoos\b|रिश्वत|घूस|ঘুষ|லஞ்சம்|లంచం|લાંચ|ಲಂಚ|കൈക്കൂലി|लाच\b|(asking|asked|demanding|demanded) (for )?(money|cash|a bribe|extra)|(पैसे|रुपये) माँग|డబ్బులు అడుగ|డబ్బు అడుగ|টাকা চাইছে|பணம் கேட்கிறார்|entry (nahi|not)|nahi (hui|hua|hue)\b|नहीं (हुई|हुआ|हुए)\b|not (been )?updated|taal rahe|টাল|আসছে না|আসছেনা|வரவில்லை|வருவதில்லை|வரலை|വരുന്നില്ല|వస్తలేదు|రావట్లేదు|ruk gay[ai]|ruka hua|ruki hui|नाम काट|मना कर दिया|refus(ed|ing) to (treat|give|provide)|(manga|maanga|mangi|mangte) (hai|hain|rahe|raha)|wrong .{0,12}account|cancel+ed without|name (was )?(deleted|removed)|removed from the list|no (grain|ration)|aana band|aa nahi rah|आना बंद|नहीं आ रह|मिळालेले नाहीत|not (yet )?(received|credited|come)|(haven.?t|have not|has not|did not|didn.?t) (received|got|get|receive)|not been (credited|received|paid|released)|yet to (receive|be credited)|'
     r'जमा नहीं|नहीं मिल रह|नहीं मिले|नहीं आये|नहीं आए|नाम कट|नाम हट|'
     r'आले नाहीत|आले नाही|आला नाही|आली नाही|मिळाले नाहीत|मिळाले नाही|मिळाला नाही|मिळाली नाही|जमा झाले नाहीत|'
     r'আসেনি|পাইনি|পাচ্ছি না|জমা হয়নি|கிடைக்கவில்லை|வந்து சேரவில்லை|வரலை|జమ కాలేదు|అందలేదు|రావడం లేదు|'
@@ -118,7 +125,7 @@ final _notReceived = RegExp(
     r'(?<!समझ )(नहीं आई|नहीं आया)|नहीं मिला|नहीं मिली|अटकी|अटका|रुकी|रुका|पैसा नहीं|किस्त नहीं|আসেনি|வரவில்லை|రాలేదు|આવ્યા નથી|ಬಂದಿಲ್ಲ|വന്നില്ല)',
     caseSensitive: false);
 final _eligibility = RegExp(
-    r'(eligib|can i (get|apply)|milega|mil sakta|kaise (apply|milega)|how (to|do i) apply|kya .* milega|am i|'
+    r'(eligib|எப்படி|ఎలా |কীভাবে|કેવી રીતે|ಹೇಗೆ|എങ്ങനെ|ਕਿਵੇਂ|कैसे|कसे |can i (get|apply)|where (to|do i|can i) (apply|register|enroll)|kahan (apply|se apply|aavedan)|कहाँ (आवेदन|अप्लाई)|कहां (आवेदन|अप्लाई)|कुठे (अर्ज|अर्ज करायचा)|কোথায় (আবেদন|আবেদন করব)|எங்கே விண்ணப்ப|ఎక్కడ (దరఖాస్తు|అప్లై)|ક્યાં (અરજી|અપ્લાય)|ಎಲ್ಲಿ (ಅರ್ಜಿ|ಅಪ್ಲೈ)|എവിടെ (അപേക്ഷ|അപേക്ഷി)|ਕਿੱਥੇ (ਅਰਜ਼ੀ|ਅਪਲਾਈ)|milega|mil sakta|kaise (apply|milega)|how (to|do i) apply|kya .* milega|am i|'
     r'मिलेगा|मिल सकता|कैसे (मिलेगा|आवेदन)|पात्र|योग्य|क्या मुझे|আমি কি পাব|கிடைக்குமா|వస్తుందా|મળશે|ಸಿಗುತ್ತದೆ|കിട്ടുമോ)',
     caseSensitive: false);
 final _negation = RegExp(
@@ -206,6 +213,7 @@ Claims extractClaims(String raw) {
   if (_jobBait.hasMatch(t)) flags.add(Flag.jobBait);
   if (_disconnect.hasMatch(t)) flags.add(Flag.disconnect);
   if (_hasUnnegated(_otp, t)) flags.add(Flag.otpPin);
+  if (_hasUnnegated(_coerce, t)) flags.add(Flag.coercion);
   if (_urgent.hasMatch(t)) flags.add(Flag.urgency);
   if (_apk.hasMatch(t)) flags.add(Flag.apk);
   if (_prize.hasMatch(t)) flags.add(Flag.prize);

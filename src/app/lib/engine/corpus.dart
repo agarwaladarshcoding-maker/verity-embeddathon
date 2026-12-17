@@ -36,7 +36,7 @@ class Corpus {
       this.centred, this.dim, this._aliasIndex);
 
   static String normKey(String s) =>
-      s.toLowerCase().replaceAll(RegExp(r'[\s\-_.,:;()/\\]+'), '');
+      s.toLowerCase().replaceAll(RegExp(r'[\s\-_.,:;()/\\]+'), '').replaceAll('\u0D7B', '\u0D28').replaceAll('\u0D7D', '\u0D32');  // Malayalam chillu forms: match a stem inside a suffixed word
 
   static Future<Corpus> load(ReadText text, ReadBytes bytes, {bool centre = true}) async {
     Future<Map<String, dynamic>> j(String f) async => jsonDecode(await text('assets/data/$f.json'));
@@ -73,6 +73,25 @@ class Corpus {
     for (var d = 0; d < dim; d++) {
       mean[d] /= cnt;
     }
+    // complaint exemplars (optional asset): unit-length rows, centred with the same mean as everything else
+    try {
+      final gl = jsonDecode(await text('assets/data/grievance_vectors.json')) as List;
+      final gd = Float32List(gl.length * dim);
+      for (var r = 0; r < gl.length; r++) {
+        final raw = gl[r]['v'] as List;
+        var n = 0.0;
+        for (var d = 0; d < dim; d++) {
+          final x = (raw[d] as num).toDouble();
+          gd[r * dim + d] = x;
+          n += x * x;
+        }
+        n = math.sqrt(n);
+        for (var d = 0; d < dim; d++) {
+          gd[r * dim + d] /= n == 0 ? 1 : n;
+        }
+      }
+      vecs['grievance'] = VecSet([for (final g in gl) g['id'] as String], gd, dim);
+    } catch (_) {}
     if (centre) {
       for (final v in vecs.values) {
         for (var r = 0; r < v.n; r++) {

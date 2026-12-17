@@ -26,6 +26,7 @@ Future<Map<String, dynamic>> runSet(String file, {String mode = 'full', Threshol
     V got;
     String? scheme;
     List<String> why = const [];
+    var gs = 0.0, lt = 0.0;
     if (mode == 'keyword') {
       final lex = c.lexicalSchemes(cl.text);
       got = lex.isNotEmpty ? V.verified : V.cant;
@@ -38,11 +39,12 @@ Future<Map<String, dynamic>> runSet(String file, {String mode = 'full', Threshol
       got = d.v;
       scheme = d.schemeId;
       why = d.reasons;
+      gs = d.grievScore; lt = d.legitTop;
     }
     final want = lab[it['label']]!;
     final l = it['label'] as String, lg = (it['lang'] ?? 'en') as String;
     final good = got == want;
-    rows.add({'lang': lg, 'expected': want.name, 'got': got.name, 'ok': good, 'scheme': scheme ?? '', 'reasons': why.join('|'), 'text': text});
+    rows.add({'lang': lg, 'expected': want.name, 'got': got.name, 'ok': good, 'scheme': scheme ?? '', 'reasons': why.join('|'), 'gs': gs, 'lt': lt, 'text': text});
     byLabel.putIfAbsent(l, () => [0, 0]);
     byLang.putIfAbsent(lg, () => [0, 0]);
     byLabel[l]![1]++;
