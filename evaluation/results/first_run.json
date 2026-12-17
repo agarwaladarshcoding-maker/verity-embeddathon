@@ -1,0 +1,9 @@
+{
+ "_note": "Accuracy of the FULL engine (Param 2 + rules) the first time each set was run, before any change was made because of that set. Set A was run after the engine had been tuned only on dev_v1. Each later set was written after the previous set had been used for fixes. These are the numbers to quote as 'on messages it had not seen'.",
+ "sets": [
+  {"set": "heldout_a.json", "n": 133, "ok": 113, "falseVerified": 1, "fakes": 61, "note": "first unseen run"},
+  {"set": "heldout_b.json", "n": 145, "ok": 130, "falseVerified": 1, "fakes": 64, "note": "sealed, written after set A fixes"},
+  {"set": "heldout_c.json", "n": 171, "ok": 146, "falseVerified": 1, "fakes": 76, "note": "sealed, written after set B fixes"},
+  {"set": "heldout_d.json", "n": 139, "ok": 120, "falseVerified": 2, "fakes": 59, "note": "sealed, written after set C fixes"}
+ ]
+}

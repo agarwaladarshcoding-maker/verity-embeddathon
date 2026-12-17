@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# build output
+build/
+.dart_tool/
+.gradle/
+*.iml
+local.properties
+dist/
+*.apk
+# proxy cache and local scratch
+src/server/cache/
+__pycache__/
+.DS_Store

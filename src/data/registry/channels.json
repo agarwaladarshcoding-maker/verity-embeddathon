@@ -1,0 +1,487 @@
+{
+ "_note": "Grievance and help channels. phone is included only where the number is nationally published and well known; `checked` is false until each portal page has been re-opened and compared. Show the portal link first, the number second.",
+ "channels": [
+  {
+   "id": "c-cyber",
+   "name": "National Cyber Crime Reporting Portal and Helpline 1930",
+   "kind": "cyber_fraud",
+   "portal": "https://cybercrime.gov.in",
+   "phone": "1930",
+   "use_for": "Report online financial fraud, UPI fraud, OTP fraud, digital arrest, loan app harassment and any scam where money was lost. Call quickly: early reports help freeze the money.",
+   "intents": [
+    "I sent money to a scammer",
+    "my account was emptied",
+    "someone asked for OTP and money is gone",
+    "मेरे साथ ऑनलाइन ठगी हुई है",
+    "paisa kat gaya UPI fraud",
+    "cyber fraud complaint kahan karein"
+   ],
+   "checked": true,
+   "verified_via": "1930 per multiple sources; portal cybercrime.gov.in"
+  },
+  {
+   "id": "c-sanchar",
+   "name": "Sanchar Saathi (Chakshu) - report suspected fraud calls and messages",
+   "kind": "telecom",
+   "portal": "https://sancharsaathi.gov.in",
+   "phone": null,
+   "use_for": "Report suspicious calls, SMS and WhatsApp messages, check mobile connections taken in your name, and block a lost phone.",
+   "intents": [
+    "suspicious call or message",
+    "report fake SMS",
+    "SIM taken in my name",
+    "phone lost block IMEI",
+    "फर्जी कॉल की शिकायत"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-cpgrams",
+   "name": "CPGRAMS - Centralised Public Grievance Portal",
+   "kind": "government_grievance",
+   "portal": "https://pgportal.gov.in",
+   "phone": null,
+   "use_for": "File a grievance with any central ministry, department or public sector body, or a state department, and track its status. Use it when a scheme benefit was denied or delayed.",
+   "intents": [
+    "scheme money not received",
+    "my application was rejected unfairly",
+    "officer asking bribe",
+    "योजना का पैसा नहीं मिला शिकायत",
+    "sarkari vibhag shikayat kahan karu"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-consumer",
+   "name": "National Consumer Helpline 1915",
+   "kind": "consumer",
+   "portal": "https://consumerhelpline.gov.in",
+   "phone": "1915",
+   "use_for": "Complaints about refunds, defective goods, misleading ads, e-commerce, insurance and service providers.",
+   "intents": [
+    "refund not given",
+    "company cheated me online shopping",
+    "fake product delivered",
+    "उपभोक्ता शिकायत",
+    "refund nahi mila"
+   ],
+   "checked": true,
+   "verified_via": "number found on consumerhelpline.gov.in"
+  },
+  {
+   "id": "c-pmkisan",
+   "name": "PM-KISAN helpdesk",
+   "kind": "scheme_helpline",
+   "portal": "https://pmkisan.gov.in",
+   "phone": "155261",
+   "use_for": "Questions about PM-KISAN registration, beneficiary status, installment not received, Aadhaar or bank seeding errors.",
+   "intents": [
+    "PM Kisan installment not received",
+    "PM Kisan status check",
+    "Aadhaar seeding failed",
+    "पीएम किसान की किस्त नहीं आई",
+    "kisht nahi aayi"
+   ],
+   "scheme_ids": [
+    "pm-kisan"
+   ],
+   "checked": true,
+   "verified_via": "listed on pmkisan.gov.in (search snippet)"
+  },
+  {
+   "id": "c-kcc",
+   "name": "Kisan Call Centre",
+   "kind": "agri_advice",
+   "portal": "https://mkisan.gov.in",
+   "phone": "18001801551",
+   "use_for": "Free advice from agriculture experts on crops, pests, weather, inputs and schemes, in regional languages.",
+   "intents": [
+    "my crop has a pest",
+    "what to spray on cotton",
+    "fasal mein kida lag gaya",
+    "crop disease advice",
+    "खेती की सलाह चाहिए"
+   ],
+   "checked": true,
+   "verified_via": "ICAR / mKisan list 1800-180-1551"
+  },
+  {
+   "id": "c-pmfby",
+   "name": "Crop insurance (PMFBY) helpline and portal",
+   "kind": "scheme_helpline",
+   "portal": "https://pmfby.gov.in",
+   "phone": "14447",
+   "use_for": "Report crop loss, check insurance status, claim problems, or enrolment questions under crop insurance. Report loss quickly: there is a deadline after a calamity.",
+   "intents": [
+    "crop damaged by rain claim",
+    "fasal bima claim nahi mila",
+    "crop insurance complaint",
+    "फसल बीमा का पैसा",
+    "hailstorm destroyed my crop"
+   ],
+   "scheme_ids": [
+    "pmfby"
+   ],
+   "checked": true,
+   "verified_via": "DoT short-code letters assign 14447 to PMFBY helpline"
+  },
+  {
+   "id": "c-pmjay",
+   "name": "Ayushman Bharat PM-JAY helpline",
+   "kind": "scheme_helpline",
+   "portal": "https://pmjay.gov.in",
+   "phone": "14555",
+   "use_for": "Check Ayushman card eligibility, find empanelled hospitals, report hospital refusing cashless treatment or asking for money.",
+   "intents": [
+    "hospital refused Ayushman card",
+    "Ayushman card not made",
+    "hospital asking money despite card",
+    "आयुष्मान कार्ड",
+    "इलाज के लिए पैसे मांगे"
+   ],
+   "scheme_ids": [
+    "ab-pmjay"
+   ],
+   "checked": true,
+   "verified_via": "NHA toll-free 14555 per multiple sources"
+  },
+  {
+   "id": "c-eshram",
+   "name": "e-Shram helpline",
+   "kind": "scheme_helpline",
+   "portal": "https://eshram.gov.in",
+   "phone": "14434",
+   "use_for": "Registration of unorganised workers on e-Shram, card download, benefit questions. Registration is free.",
+   "intents": [
+    "e-Shram card registration",
+    "labour card problem",
+    "ई-श्रम कार्ड",
+    "shramik card kaise banega"
+   ],
+   "checked": true,
+   "verified_via": "eshram.gov.in/helpdesk lists 14434"
+  },
+  {
+   "id": "c-police",
+   "name": "Emergency Response Support System 112",
+   "kind": "emergency",
+   "portal": "https://www.112.gov.in",
+   "phone": "112",
+   "use_for": "Any emergency needing police, fire or ambulance. In immediate danger or if someone is threatening or blackmailing you, call 112.",
+   "intents": [
+    "someone is threatening me",
+    "I am in danger",
+    "blackmail video",
+    "मुझे धमकी मिल रही है",
+    "police madad chahiye"
+   ],
+   "checked": true,
+   "verified_via": "number found on 112.gov.in"
+  },
+  {
+   "id": "c-ambulance",
+   "name": "Ambulance 108 / 102",
+   "kind": "health_emergency",
+   "portal": null,
+   "phone": "108",
+   "use_for": "Medical emergencies, accidents and pregnancy transport. Numbers can vary slightly by state; 112 always works.",
+   "intents": [
+    "heart attack",
+    "accident emergency",
+    "pregnant woman needs hospital",
+    "एम्बुलेंस चाहिए",
+    "emergency medical"
+   ],
+   "checked": false,
+   "note": "108/102 is widely published; state-run, so shown as secondary to 112"
+  },
+  {
+   "id": "c-telemanas",
+   "name": "Tele-MANAS mental health helpline",
+   "kind": "health_support",
+   "portal": "https://telemanas.mohfw.gov.in",
+   "phone": "14416",
+   "use_for": "Free, confidential mental health support, available in many languages, including after fraud or blackmail distress.",
+   "intents": [
+    "I feel hopeless after losing money",
+    "stress anxiety help",
+    "depression counselling",
+    "मानसिक तनाव मदद"
+   ],
+   "checked": true,
+   "verified_via": "14416 per Tele-MANAS sources"
+  },
+  {
+   "id": "c-women",
+   "name": "Women Helpline 181",
+   "kind": "women_safety",
+   "portal": "https://ncw.gov.in",
+   "phone": "181",
+   "use_for": "Help for women facing violence, harassment or stalking, including online harassment and sextortion. Also 112 in danger.",
+   "intents": [
+    "husband beats me",
+    "online harassment of a woman",
+    "stalking",
+    "महिला हेल्पलाइन",
+    "gharelu hinsa"
+   ],
+   "checked": true,
+   "verified_via": "number found on ncw.gov.in"
+  },
+  {
+   "id": "c-child",
+   "name": "CHILDLINE 1098",
+   "kind": "child_protection",
+   "portal": "https://www.childlineindia.org",
+   "phone": "1098",
+   "use_for": "Children in distress, child labour, abuse, missing child. 24x7 free service.",
+   "intents": [
+    "child abuse",
+    "child labour",
+    "missing child",
+    "बच्चे की मदद"
+   ],
+   "checked": true,
+   "verified_via": "number found on childlineindia.org"
+  },
+  {
+   "id": "c-elder",
+   "name": "Elderline 14567",
+   "kind": "senior_support",
+   "portal": null,
+   "phone": "14567",
+   "use_for": "Information, guidance and support for senior citizens, including pension and fraud complaints.",
+   "intents": [
+    "senior citizen help",
+    "old age pension not received",
+    "elderly harassed",
+    "बुजुर्ग की मदद"
+   ],
+   "checked": true,
+   "verified_via": "14567 per DoT / state social welfare pages"
+  },
+  {
+   "id": "c-trai",
+   "name": "Do-Not-Disturb and telecom complaints (TRAI 1909)",
+   "kind": "telecom",
+   "portal": "https://trai.gov.in",
+   "phone": null,
+   "use_for": "Stop unwanted promotional calls and SMS and complain about telemarketers.",
+   "intents": [
+    "spam calls",
+    "stop promotional SMS",
+    "telemarketing complaint",
+    "स्पैम कॉल"
+   ],
+   "checked": false,
+   "note": "1909 could not be confirmed against an official page; number removed"
+  },
+  {
+   "id": "c-rbi",
+   "name": "RBI Integrated Ombudsman",
+   "kind": "banking",
+   "portal": "https://cms.rbi.org.in",
+   "phone": null,
+   "use_for": "Complain about banks, NBFCs and payment apps when your bank did not fix a problem within 30 days, or about unauthorised transactions.",
+   "intents": [
+    "bank did not refund unauthorised transaction",
+    "bank complaint ombudsman",
+    "loan app NBFC harassment",
+    "बैंक की शिकायत"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-sebi",
+   "name": "SEBI SCORES - investor complaints",
+   "kind": "investment",
+   "portal": "https://scores.sebi.gov.in",
+   "phone": null,
+   "use_for": "Complaints against stock brokers, listed companies and advisers. Check that an adviser is registered with SEBI before paying anyone for tips.",
+   "intents": [
+    "stock tips fraud",
+    "broker cheated me",
+    "trading group guaranteed returns",
+    "निवेश धोखाधड़ी"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-epfo",
+   "name": "EPFO grievance portal (EPFiGMS)",
+   "kind": "scheme_helpline",
+   "portal": "https://epfigms.gov.in",
+   "phone": null,
+   "use_for": "PF claim delays, pension issues, UAN problems. EPFO never asks for OTP, password or a fee for claims.",
+   "intents": [
+    "PF withdrawal stuck",
+    "pension not credited EPS",
+    "UAN activation",
+    "पीएफ क्लेम अटका"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-nrega",
+   "name": "MGNREGA grievance (NREGASoft)",
+   "kind": "scheme_helpline",
+   "portal": "https://nrega.nic.in",
+   "phone": null,
+   "use_for": "Job card issues, wages not paid, work not given within 15 days, and complaints about muster rolls.",
+   "intents": [
+    "MGNREGA wages not paid",
+    "job card not issued",
+    "मनरेगा मजदूरी नहीं मिली",
+    "NREGA kaam nahi mil raha"
+   ],
+   "scheme_ids": [
+    "mgnrega"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-nsp",
+   "name": "National Scholarship Portal (NSP) support",
+   "kind": "scheme_helpline",
+   "portal": "https://scholarships.gov.in",
+   "phone": null,
+   "use_for": "Apply for central scholarships and check status. Applications on the official portal are free; anyone asking for a fee is not official.",
+   "intents": [
+    "scholarship not credited",
+    "NSP login problem",
+    "scholarship status",
+    "छात्रवृत्ति का पैसा नहीं आया"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-rti",
+   "name": "RTI Online",
+   "kind": "transparency",
+   "portal": "https://rtionline.gov.in",
+   "phone": null,
+   "use_for": "File a Right to Information request to find out why an application was rejected or where a payment is stuck.",
+   "intents": [
+    "why was my application rejected",
+    "right to information",
+    "sarkari jankari chahiye",
+    "आरटीआई कैसे करें"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-cvc",
+   "name": "Central Vigilance Commission - corruption complaints",
+   "kind": "corruption",
+   "portal": "https://cvc.gov.in",
+   "phone": null,
+   "use_for": "Complain about corruption by central government employees, including officers demanding bribes for scheme benefits.",
+   "intents": [
+    "officer asked for bribe",
+    "pay money to get scheme benefit official demanded",
+    "रिश्वत मांगी"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-nfsa",
+   "name": "Food security / ration complaints",
+   "kind": "scheme_helpline",
+   "portal": "https://nfsa.gov.in",
+   "phone": null,
+   "use_for": "Ration card problems, shop owner refusing grain, portability of ration card across states. Complaint handling is also run by each state food department.",
+   "intents": [
+    "ration shop not giving grain",
+    "ration card cancelled",
+    "राशन नहीं मिल रहा",
+    "ration card problem"
+   ],
+   "scheme_ids": [
+    "pm-gkay"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-uidai",
+   "name": "UIDAI (Aadhaar) help",
+   "kind": "identity",
+   "portal": "https://uidai.gov.in",
+   "phone": "1947",
+   "use_for": "Aadhaar update, lock or unlock biometrics, and complaints about Aadhaar misuse. Only the official uidai.gov.in site and enrolment centres update Aadhaar.",
+   "intents": [
+    "Aadhaar update fake link",
+    "Aadhaar misuse",
+    "lock Aadhaar biometrics",
+    "आधार अपडेट"
+   ],
+   "checked": true,
+   "verified_via": "number found on uidai.gov.in"
+  },
+  {
+   "id": "c-itax",
+   "name": "Income Tax e-filing and phishing report",
+   "kind": "tax",
+   "portal": "https://www.incometax.gov.in",
+   "phone": null,
+   "use_for": "Check refunds and notices only on the official e-filing portal. The department does not ask for card or OTP details by SMS or email.",
+   "intents": [
+    "tax refund SMS link",
+    "income tax notice fake",
+    "PAN update link",
+    "इनकम टैक्स रिफंड मैसेज"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-echallan",
+   "name": "Official e-challan portal",
+   "kind": "transport",
+   "portal": "https://echallan.parivahan.gov.in",
+   "phone": null,
+   "use_for": "Check traffic challans only on the official Parivahan e-challan portal. Fake challan SMS use look-alike links.",
+   "intents": [
+    "e-challan SMS link",
+    "traffic fine message",
+    "चालान का मैसेज"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-lpg",
+   "name": "LPG and fuel complaints (distributor / oil company)",
+   "kind": "consumer",
+   "portal": "https://www.pmuy.gov.in",
+   "phone": null,
+   "use_for": "Ujjwala and LPG connection problems, subsidy not credited, fake gas agency or dealership offers that ask for fees.",
+   "intents": [
+    "LPG subsidy not received",
+    "fake gas agency",
+    "Ujjwala connection complaint",
+    "गैस सब्सिडी नहीं आई"
+   ],
+   "scheme_ids": [
+    "pmuy"
+   ],
+   "checked": false
+  },
+  {
+   "id": "c-housing",
+   "name": "PM Awas Yojana grievance",
+   "kind": "scheme_helpline",
+   "portal": "https://pmaymis.gov.in",
+   "phone": null,
+   "use_for": "Housing scheme application status, installment delays and complaints that an agent asked for money to approve your house.",
+   "intents": [
+    "PM Awas money not received",
+    "agent asked money for house approval",
+    "आवास योजना की किस्त",
+    "gharkul pending"
+   ],
+   "scheme_ids": [
+    "pmay-u",
+    "pmay-g"
+   ],
+   "checked": false
+  }
+ ]
+}

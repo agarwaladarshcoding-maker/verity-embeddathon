@@ -1,0 +1,383 @@
+{
+ "_note": "Hand-authored examples of genuine messages and genuine user questions. They keep the scam detector honest: a normal bank alert or a plain question about a scheme must not be called a scam. Written in the style of real notices; not copied from any one source.",
+ "exemplars": [
+  {
+   "id": "l001",
+   "kind": "bank_alert",
+   "lang": "en",
+   "text": "Rs 500 debited from A/c XX1234 on 12-Dec via UPI. If this was not you, call the bank number printed on your card. Never share OTP, PIN or CVV with anyone."
+  },
+  {
+   "id": "l002",
+   "kind": "otp_notice",
+   "lang": "en",
+   "text": "482913 is your OTP to log in. Do not share it with anyone, including bank staff. Valid for 10 minutes."
+  },
+  {
+   "id": "l003",
+   "kind": "otp_notice",
+   "lang": "hi",
+   "text": "482913 आपका लॉगिन OTP है। इसे किसी के साथ साझा न करें, बैंक कर्मचारी के साथ भी नहीं। 10 मिनट तक मान्य।"
+  },
+  {
+   "id": "l004",
+   "kind": "govt_advisory",
+   "lang": "en",
+   "text": "Do not share your OTP or UPI PIN with anyone. If you are a victim of cyber fraud, report it at cybercrime.gov.in or call 1930."
+  },
+  {
+   "id": "l005",
+   "kind": "govt_advisory",
+   "lang": "hi",
+   "text": "अपना OTP या UPI पिन किसी को न बताएं। साइबर ठगी होने पर cybercrime.gov.in पर शिकायत करें या 1930 पर कॉल करें।"
+  },
+  {
+   "id": "l006",
+   "kind": "scheme_notice",
+   "lang": "en",
+   "text": "Farmers can check their PM-KISAN beneficiary status on the official portal pmkisan.gov.in. No fee is charged for registration or for checking status."
+  },
+  {
+   "id": "l007",
+   "kind": "scheme_notice",
+   "lang": "hi",
+   "text": "किसान अपना पीएम-किसान लाभार्थी स्टेटस आधिकारिक पोर्टल pmkisan.gov.in पर देख सकते हैं। रजिस्ट्रेशन या स्टेटस देखने के लिए कोई शुल्क नहीं है।"
+  },
+  {
+   "id": "l008",
+   "kind": "scheme_notice",
+   "lang": "en",
+   "text": "Scholarship applications are accepted on scholarships.gov.in. The portal does not charge any application fee. Last date is mentioned on the portal."
+  },
+  {
+   "id": "l009",
+   "kind": "utility_bill",
+   "lang": "en",
+   "text": "Your electricity bill of Rs 842 for November is due on 20 December. Pay through the official app or website of your distribution company or at the nearest office."
+  },
+  {
+   "id": "l010",
+   "kind": "delivery",
+   "lang": "en",
+   "text": "Your parcel will be delivered today between 2 PM and 5 PM. Track it in the courier's official app. No payment is required at delivery."
+  },
+  {
+   "id": "l011",
+   "kind": "epfo_notice",
+   "lang": "en",
+   "text": "EPFO never asks for your UAN password, OTP or bank PIN. Claim, KYC and transfer services are free. Use unifiedportal-mem.epfindia.gov.in."
+  },
+  {
+   "id": "l012",
+   "kind": "bank_notice",
+   "lang": "en",
+   "text": "Periodic KYC update is due for your account. Visit your home branch with ID and address proof or use the bank's official app. The bank will not ask for OTP or a link by SMS."
+  },
+  {
+   "id": "l013",
+   "kind": "personal",
+   "lang": "en",
+   "text": "Reached home safely. Will call you in the evening after work."
+  },
+  {
+   "id": "l014",
+   "kind": "personal",
+   "lang": "hinglish",
+   "text": "Mummy main ghar pahunch gaya, shaam ko call karta hu."
+  },
+  {
+   "id": "l015",
+   "kind": "question",
+   "lang": "en",
+   "text": "I have 2 hectares of land in Bihar. Can I get PM-KISAN?"
+  },
+  {
+   "id": "l016",
+   "kind": "question",
+   "lang": "hinglish",
+   "text": "Mere paas 2 hectare zameen hai, kya mujhe PM Kisan ka paisa milega?"
+  },
+  {
+   "id": "l017",
+   "kind": "question",
+   "lang": "hi",
+   "text": "मैं 60 साल का किसान हूँ, मुझे पेंशन कैसे मिलेगी?"
+  },
+  {
+   "id": "l018",
+   "kind": "question",
+   "lang": "mr",
+   "text": "माझे वय ६५ आहे, मला कोणती पेन्शन योजना मिळू शकते?"
+  },
+  {
+   "id": "l019",
+   "kind": "question",
+   "lang": "ta",
+   "text": "என் மகளுக்கு கல்வி உதவித்தொகை எப்படி கிடைக்கும்?"
+  },
+  {
+   "id": "l020",
+   "kind": "question",
+   "lang": "bn",
+   "text": "আমি ছোট ব্যবসা শুরু করতে চাই, সরকারি ঋণ কীভাবে পাব?"
+  },
+  {
+   "id": "l021",
+   "kind": "question",
+   "lang": "te",
+   "text": "నేను ఒక రైతును, పంట బీమా ఎలా పొందాలి?"
+  },
+  {
+   "id": "l022",
+   "kind": "question",
+   "lang": "gu",
+   "text": "મારે નાનો ધંધો શરૂ કરવો છે, સરકારી લોન કેવી રીતે મળશે?"
+  },
+  {
+   "id": "l023",
+   "kind": "question",
+   "lang": "en",
+   "text": "My PM-KISAN installment has not arrived for three months. Whom should I contact?"
+  },
+  {
+   "id": "l024",
+   "kind": "question",
+   "lang": "hinglish",
+   "text": "Meri kisht 3 mahine se nahi aayi, kahan shikayat karu?"
+  },
+  {
+   "id": "l025",
+   "kind": "question",
+   "lang": "en",
+   "text": "Is this message about a free laptop scheme genuine? Please check."
+  },
+  {
+   "id": "l026",
+   "kind": "question",
+   "lang": "hi",
+   "text": "क्या ये योजना सच में है? मुझे व्हाट्सऐप पर मैसेज आया है।"
+  },
+  {
+   "id": "l027",
+   "kind": "policy_update",
+   "lang": "en",
+   "text": "The government has extended the last date for filing the form to 31 December. Details are available on the official website of the department."
+  },
+  {
+   "id": "l028",
+   "kind": "bank_alert",
+   "lang": "hi",
+   "text": "आपके खाते XX1234 में 2,000 रुपये जमा हुए हैं। यह राशि प्रत्यक्ष लाभ अंतरण के तहत प्राप्त हुई है।"
+  },
+  {
+   "id": "l029",
+   "kind": "health_notice",
+   "lang": "en",
+   "text": "Free health check-up camp at the primary health centre on Saturday from 10 AM to 2 PM. Bring your Ayushman card."
+  },
+  {
+   "id": "l030",
+   "kind": "school_notice",
+   "lang": "en",
+   "text": "Mid-day meal will be served to all students from Monday. Parents may visit the school office for questions."
+  },
+  {
+   "id": "l031",
+   "kind": "bank_alert",
+   "lang": "bn",
+   "text": "আপনার অ্যাকাউন্ট থেকে ৫০০ টাকা ইউপিআই-এ কাটা হয়েছে। আপনি না করলে কার্ডে ছাপা ব্যাংকের নম্বরে কল করুন। ওটিপি কাউকে বলবেন না।"
+  },
+  {
+   "id": "l032",
+   "kind": "scheme_notice",
+   "lang": "bn",
+   "text": "কৃষকরা সরকারি পোর্টালে নিজের স্থিতি দেখতে পারেন। নিবন্ধন বা স্থিতি দেখার জন্য কোনো ফি লাগে না।"
+  },
+  {
+   "id": "l033",
+   "kind": "question",
+   "lang": "bn",
+   "text": "আয়ুষ্মান ভারত কার্ড বানাতে কী কী কাগজ লাগে?"
+  },
+  {
+   "id": "l034",
+   "kind": "bank_alert",
+   "lang": "ta",
+   "text": "உங்கள் கணக்கிலிருந்து 500 ரூபாய் யுபிஐ வழியாக எடுக்கப்பட்டது. இது நீங்கள் இல்லையெனில் அட்டையில் உள்ள வங்கி எண்ணை அழைக்கவும். ஓடிபியை யாரிடமும் பகிர வேண்டாம்."
+  },
+  {
+   "id": "l035",
+   "kind": "scheme_notice",
+   "lang": "ta",
+   "text": "விவசாயிகள் அரசு இணையதளத்தில் தங்கள் நிலையைப் பார்க்கலாம். பதிவு செய்ய எந்தக் கட்டணமும் இல்லை."
+  },
+  {
+   "id": "l036",
+   "kind": "question",
+   "lang": "ta",
+   "text": "முதியோர் ஓய்வூதியத்துக்கு எப்படி விண்ணப்பிப்பது?"
+  },
+  {
+   "id": "l037",
+   "kind": "bank_alert",
+   "lang": "te",
+   "text": "మీ ఖాతా నుంచి 500 రూపాయలు యూపీఐ ద్వారా డెబిట్ అయ్యాయి. ఇది మీరు కాకపోతే కార్డుపై ఉన్న బ్యాంక్ నంబర్‌కు కాల్ చేయండి. ఓటీపీని ఎవరికీ చెప్పకండి."
+  },
+  {
+   "id": "l038",
+   "kind": "scheme_notice",
+   "lang": "te",
+   "text": "రైతులు ప్రభుత్వ పోర్టల్‌లో తమ స్థితిని చూడవచ్చు. నమోదుకు ఎలాంటి ఫీజు లేదు."
+  },
+  {
+   "id": "l039",
+   "kind": "question",
+   "lang": "te",
+   "text": "వృద్ధాప్య పింఛన్‌కు ఎలా దరఖాస్తు చేయాలి?"
+  },
+  {
+   "id": "l040",
+   "kind": "bank_alert",
+   "lang": "mr",
+   "text": "तुमच्या खात्यातून 500 रुपये यूपीआयने वजा झाले. हे तुम्ही केले नसल्यास कार्डवरील बँकेच्या नंबरवर कॉल करा. ओटीपी कोणालाही सांगू नका."
+  },
+  {
+   "id": "l041",
+   "kind": "scheme_notice",
+   "lang": "mr",
+   "text": "शेतकरी सरकारी पोर्टलवर आपली स्थिती पाहू शकतात. नोंदणीसाठी कोणतेही शुल्क नाही."
+  },
+  {
+   "id": "l042",
+   "kind": "question",
+   "lang": "mr",
+   "text": "वृद्धापकाळ पेन्शनसाठी अर्ज कसा करायचा?"
+  },
+  {
+   "id": "l043",
+   "kind": "bank_alert",
+   "lang": "gu",
+   "text": "તમારા ખાતામાંથી 500 રૂપિયા યુપીઆઈથી કપાયા. આ તમે ન કર્યું હોય તો કાર્ડ પરના બેંક નંબર પર કોલ કરો. ઓટીપી કોઈને ન કહો."
+  },
+  {
+   "id": "l044",
+   "kind": "scheme_notice",
+   "lang": "gu",
+   "text": "ખેડૂતો સરકારી પોર્ટલ પર પોતાની સ્થિતિ જોઈ શકે છે. નોંધણી માટે કોઈ ફી નથી."
+  },
+  {
+   "id": "l045",
+   "kind": "question",
+   "lang": "gu",
+   "text": "વૃદ્ધ પેન્શન માટે અરજી કેવી રીતે કરવી?"
+  },
+  {
+   "id": "l046",
+   "kind": "bank_alert",
+   "lang": "kn",
+   "text": "ನಿಮ್ಮ ಖಾತೆಯಿಂದ 500 ರೂಪಾಯಿ ಯುಪಿಐ ಮೂಲಕ ಕಡಿತವಾಗಿದೆ. ಇದು ನೀವಲ್ಲದಿದ್ದರೆ ಕಾರ್ಡ್‌ನಲ್ಲಿರುವ ಬ್ಯಾಂಕ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ. ಓಟಿಪಿಯನ್ನು ಯಾರಿಗೂ ಹೇಳಬೇಡಿ."
+  },
+  {
+   "id": "l047",
+   "kind": "scheme_notice",
+   "lang": "kn",
+   "text": "ರೈತರು ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತಮ್ಮ ಸ್ಥಿತಿ ನೋಡಬಹುದು. ನೋಂದಣಿಗೆ ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ."
+  },
+  {
+   "id": "l048",
+   "kind": "question",
+   "lang": "kn",
+   "text": "ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿಗೆ ಅರ್ಜಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?"
+  },
+  {
+   "id": "l049",
+   "kind": "bank_alert",
+   "lang": "ml",
+   "text": "നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് 500 രൂപ യുപിഐ വഴി കുറച്ചു. ഇത് നിങ്ങളല്ലെങ്കിൽ കാർഡിലെ ബാങ്ക് നമ്പറിൽ വിളിക്കുക. ഒടിപി ആരോടും പറയരുത്."
+  },
+  {
+   "id": "l050",
+   "kind": "scheme_notice",
+   "lang": "ml",
+   "text": "കർഷകർക്ക് സർക്കാർ പോർട്ടലിൽ അവരുടെ നില പരിശോധിക്കാം. രജിസ്ട്രേഷന് ഫീസ് ഇല്ല."
+  },
+  {
+   "id": "l051",
+   "kind": "question",
+   "lang": "ml",
+   "text": "വാർദ്ധക്യ പെൻഷന് എങ്ങനെ അപേക്ഷിക്കാം?"
+  },
+  {
+   "id": "l052",
+   "kind": "bank_alert",
+   "lang": "pa",
+   "text": "ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚੋਂ 500 ਰੁਪਏ ਯੂਪੀਆਈ ਰਾਹੀਂ ਕੱਟੇ ਗਏ। ਇਹ ਤੁਸੀਂ ਨਹੀਂ ਕੀਤਾ ਤਾਂ ਕਾਰਡ ਤੇ ਛਪੇ ਬੈਂਕ ਨੰਬਰ ਤੇ ਕਾਲ ਕਰੋ। ਓਟੀਪੀ ਕਿਸੇ ਨੂੰ ਨਾ ਦੱਸੋ।"
+  },
+  {
+   "id": "l053",
+   "kind": "scheme_notice",
+   "lang": "pa",
+   "text": "ਕਿਸਾਨ ਸਰਕਾਰੀ ਪੋਰਟਲ ਤੇ ਆਪਣੀ ਸਥਿਤੀ ਦੇਖ ਸਕਦੇ ਹਨ। ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਲਈ ਕੋਈ ਫੀਸ ਨਹੀਂ।"
+  },
+  {
+   "id": "l054",
+   "kind": "question",
+   "lang": "pa",
+   "text": "ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ ਲਈ ਅਰਜ਼ੀ ਕਿਵੇਂ ਦੇਣੀ ਹੈ?"
+  },
+  {
+   "id": "l055",
+   "kind": "bank_alert",
+   "lang": "or",
+   "text": "ଆପଣଙ୍କ ଖାତାରୁ 500 ଟଙ୍କା ୟୁପିଆଇ ଦ୍ୱାରା କଟିଛି। ଏହା ଆପଣ ନକଲେ କାର୍ଡରେ ଥିବା ବ୍ୟାଙ୍କ ନମ୍ବରକୁ କଲ କରନ୍ତୁ। ଓଟିପି କାହାକୁ କୁହନ୍ତୁ ନାହିଁ।"
+  },
+  {
+   "id": "l056",
+   "kind": "scheme_notice",
+   "lang": "or",
+   "text": "କୃଷକମାନେ ସରକାରୀ ପୋର୍ଟାଲରେ ନିଜ ସ୍ଥିତି ଦେଖିପାରିବେ। ପଞ୍ଜୀକରଣ ପାଇଁ କୌଣସି ଫି ନାହିଁ।"
+  },
+  {
+   "id": "l057",
+   "kind": "question",
+   "lang": "or",
+   "text": "ବାର୍ଦ୍ଧକ୍ୟ ଭତ୍ତା ପାଇଁ କିପରି ଆବେଦନ କରିବେ?"
+  },
+  {
+   "id": "l058",
+   "kind": "bank_alert",
+   "lang": "ur",
+   "text": "آپ کے اکاؤنٹ سے 500 روپے یو پی آئی کے ذریعے کٹے۔ یہ آپ نے نہیں کیا تو کارڈ پر چھپے بینک نمبر پر کال کریں۔ او ٹی پی کسی کو نہ بتائیں۔"
+  },
+  {
+   "id": "l059",
+   "kind": "scheme_notice",
+   "lang": "ur",
+   "text": "کسان سرکاری پورٹل پر اپنی حیثیت دیکھ سکتے ہیں۔ رجسٹریشن کے لیے کوئی فیس نہیں۔"
+  },
+  {
+   "id": "l060",
+   "kind": "question",
+   "lang": "ur",
+   "text": "بڑھاپے کی پنشن کے لیے درخواست کیسے دیں؟"
+  },
+  {
+   "id": "l061",
+   "kind": "bank_alert",
+   "lang": "as",
+   "text": "আপোনাৰ একাউণ্টৰ পৰা ৫০০ টকা ইউপিআইৰ জৰিয়তে কটা হৈছে। এইটো আপুনি নকৰিলে কাৰ্ডত থকা বেংক নম্বৰত ফোন কৰক। অ'টিপি কাকো নক'ব।"
+  },
+  {
+   "id": "l062",
+   "kind": "question",
+   "lang": "as",
+   "text": "বৃদ্ধ ভাতাৰ বাবে কেনেকৈ আবেদন কৰিম?"
+  },
+  {
+   "id": "l063",
+   "kind": "question",
+   "lang": "hinglish",
+   "text": "Mujhe kisi bhi sarkari scheme ke liye kuch bhi fees nahi deni hoti na? Official website kaun si hai?"
+  }
+ ]
+}

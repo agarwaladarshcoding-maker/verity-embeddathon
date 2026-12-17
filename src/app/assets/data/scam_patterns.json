@@ -1,0 +1,1232 @@
+{
+ "_note": "Hand-authored scam message exemplars, written from widely documented Indian fraud patterns. Phone numbers/links are placeholders, not real. Used only as nearest-neighbour exemplars; never shown as official text.",
+ "types": {
+  "doubling_money": {
+   "label": "Money doubling / guaranteed returns",
+   "flags": [
+    "R_RETURN_PROMISE",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "task_job": {
+   "label": "Task / part-time job fraud",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_RETURN_PROMISE",
+    "R_CONTACT_UNOFFICIAL"
+   ]
+  },
+  "kyc_block": {
+   "label": "KYC / account block threat",
+   "flags": [
+    "R_URGENCY",
+    "R_LINK_NOT_OFFICIAL",
+    "R_OTP_PIN"
+   ]
+  },
+  "otp_request": {
+   "label": "OTP / PIN / password request",
+   "flags": [
+    "R_OTP_PIN"
+   ]
+  },
+  "scheme_fee": {
+   "label": "Fee demanded for a government scheme",
+   "flags": [
+    "R_FEE_FOR_FREE_SCHEME",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "scheme_link": {
+   "label": "Fake free-scheme link",
+   "flags": [
+    "R_LINK_NOT_OFFICIAL",
+    "R_PRIZE"
+   ]
+  },
+  "lottery_prize": {
+   "label": "Lottery / prize won",
+   "flags": [
+    "R_PRIZE",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "loan_advance_fee": {
+   "label": "Instant loan / advance fee",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_APK"
+   ]
+  },
+  "digital_arrest": {
+   "label": "Digital arrest / fake officer",
+   "flags": [
+    "R_AUTHORITY_THREAT",
+    "R_SECRECY",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "parcel_customs": {
+   "label": "Parcel / customs fraud",
+   "flags": [
+    "R_AUTHORITY_THREAT",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "utility_disconnect": {
+   "label": "Electricity / gas / SIM disconnection threat",
+   "flags": [
+    "R_URGENCY",
+    "R_CONTACT_UNOFFICIAL",
+    "R_APK"
+   ]
+  },
+  "echallan": {
+   "label": "Fake e-challan / fine",
+   "flags": [
+    "R_LINK_NOT_OFFICIAL",
+    "R_URGENCY"
+   ]
+  },
+  "apk_install": {
+   "label": "APK / remote-access app",
+   "flags": [
+    "R_APK"
+   ]
+  },
+  "fake_customer_care": {
+   "label": "Fake customer care number",
+   "flags": [
+    "R_CONTACT_UNOFFICIAL",
+    "R_OTP_PIN"
+   ]
+  },
+  "investment_tips": {
+   "label": "Stock / crypto tips group",
+   "flags": [
+    "R_RETURN_PROMISE",
+    "R_CONTACT_UNOFFICIAL"
+   ]
+  },
+  "celebrity_deepfake": {
+   "label": "Celebrity / minister endorsement of an investment",
+   "flags": [
+    "R_CELEB_ENDORSEMENT",
+    "R_RETURN_PROMISE"
+   ]
+  },
+  "sextortion": {
+   "label": "Sextortion / blackmail",
+   "flags": [
+    "R_AUTHORITY_THREAT",
+    "R_SECRECY",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "qr_refund": {
+   "label": "Scan-to-receive / refund trick",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_OTP_PIN"
+   ]
+  },
+  "olx_army": {
+   "label": "Marketplace / army buyer trick",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_OTP_PIN"
+   ]
+  },
+  "gift_customs": {
+   "label": "Foreign gift / matrimonial customs",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_PRIZE"
+   ]
+  },
+  "scholarship_fee": {
+   "label": "Scholarship registration fee",
+   "flags": [
+    "R_FEE_FOR_FREE_SCHEME",
+    "R_LINK_NOT_OFFICIAL"
+   ]
+  },
+  "benefit_suspended": {
+   "label": "Ration / pension / gas subsidy suspended",
+   "flags": [
+    "R_URGENCY",
+    "R_LINK_NOT_OFFICIAL"
+   ]
+  },
+  "govt_job_fee": {
+   "label": "Government job for money",
+   "flags": [
+    "R_FEE_FOR_FREE_SCHEME",
+    "R_MONEY_FIRST"
+   ]
+  },
+  "insurance_bonus": {
+   "label": "Insurance / policy maturity bonus",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_PRIZE"
+   ]
+  },
+  "family_emergency": {
+   "label": "Relative in trouble / new number",
+   "flags": [
+    "R_URGENCY",
+    "R_MONEY_FIRST",
+    "R_SECRECY"
+   ]
+  },
+  "aadhaar_pan_update": {
+   "label": "Aadhaar / PAN / tax refund update",
+   "flags": [
+    "R_LINK_NOT_OFFICIAL",
+    "R_PERSONAL_DOCS"
+   ]
+  },
+  "tower_dealership": {
+   "label": "Franchise / tower / dealership for a deposit",
+   "flags": [
+    "R_MONEY_FIRST",
+    "R_RETURN_PROMISE"
+   ]
+  }
+ },
+ "exemplars": [
+  {
+   "id": "s001",
+   "type": "doubling_money",
+   "lang": "en",
+   "text": "Send me Rs 5,000 now and I will return Rs 10,000 within one hour. Guaranteed. Limited slots only."
+  },
+  {
+   "id": "s002",
+   "type": "doubling_money",
+   "lang": "hi",
+   "text": "आप 5000 रुपये भेजिए, एक घंटे में 10000 रुपये वापस मिलेंगे। 100% गारंटी। सीमित लोगों के लिए।"
+  },
+  {
+   "id": "s003",
+   "type": "doubling_money",
+   "lang": "hinglish",
+   "text": "Bhai 5000 bhejo, 1 ghante me 10000 wapas milega, guarantee hai. Sirf aaj ke liye offer."
+  },
+  {
+   "id": "s004",
+   "type": "doubling_money",
+   "lang": "en",
+   "text": "Invest Rs 10,000 in our scheme and get Rs 30,000 in 30 days. Daily withdrawal. Join our group today."
+  },
+  {
+   "id": "s005",
+   "type": "doubling_money",
+   "lang": "ta",
+   "text": "இன்று 5000 ரூபாய் அனுப்புங்கள், ஒரு மணி நேரத்தில் 10000 ரூபாய் திரும்பப் பெறுங்கள். உத்தரவாதம்."
+  },
+  {
+   "id": "s006",
+   "type": "doubling_money",
+   "lang": "bn",
+   "text": "আজ ৫০০০ টাকা পাঠান, এক ঘণ্টার মধ্যে ১০০০০ টাকা ফেরত পাবেন। গ্যারান্টি।"
+  },
+  {
+   "id": "s007",
+   "type": "doubling_money",
+   "lang": "mr",
+   "text": "आज ५००० रुपये पाठवा, एका तासात १०००० रुपये परत मिळतील. १००% हमी."
+  },
+  {
+   "id": "s008",
+   "type": "task_job",
+   "lang": "en",
+   "text": "Part-time job: like YouTube videos and earn Rs 3,000 daily. Join our Telegram group. Small deposit needed to unlock higher tasks."
+  },
+  {
+   "id": "s009",
+   "type": "task_job",
+   "lang": "hi",
+   "text": "घर बैठे काम करें, वीडियो लाइक करके रोज़ 3000 रुपये कमाएं। टेलीग्राम ग्रुप जॉइन करें। अगला टास्क खोलने के लिए थोड़ी रकम जमा करें।"
+  },
+  {
+   "id": "s010",
+   "type": "task_job",
+   "lang": "hinglish",
+   "text": "Work from home job hai, videos like karo aur roz 3000 kamao. Pehle 500 rupaye prepaid task ke liye bharo, paisa wapas milega."
+  },
+  {
+   "id": "s011",
+   "type": "kyc_block",
+   "lang": "en",
+   "text": "Dear customer, your bank account will be blocked today. Update your KYC immediately by clicking this link: http://bank-kyc-update.xyz/verify"
+  },
+  {
+   "id": "s012",
+   "type": "kyc_block",
+   "lang": "hi",
+   "text": "प्रिय ग्राहक, आपका बैंक खाता आज बंद हो जाएगा। तुरंत KYC अपडेट करें, इस लिंक पर क्लिक करें।"
+  },
+  {
+   "id": "s013",
+   "type": "kyc_block",
+   "lang": "hinglish",
+   "text": "Aapka SBI account 24 ghante me block ho jayega. KYC update karne ke liye abhi is link pe click karo aur OTP batao."
+  },
+  {
+   "id": "s014",
+   "type": "kyc_block",
+   "lang": "te",
+   "text": "మీ బ్యాంక్ ఖాతా ఈరోజు బ్లాక్ అవుతుంది. వెంటనే KYC అప్‌డేట్ చేయడానికి ఈ లింక్‌ను క్లిక్ చేయండి."
+  },
+  {
+   "id": "s015",
+   "type": "otp_request",
+   "lang": "en",
+   "text": "I am calling from your bank. To stop the unauthorised transaction, please share the OTP you just received."
+  },
+  {
+   "id": "s016",
+   "type": "otp_request",
+   "lang": "hi",
+   "text": "मैं आपके बैंक से बोल रहा हूँ। गलत लेनदेन रोकने के लिए अभी आए हुए OTP को बताइए।"
+  },
+  {
+   "id": "s017",
+   "type": "otp_request",
+   "lang": "hinglish",
+   "text": "Sir main bank se bol raha hu, aapke phone pe jo OTP aaya hai wo bata dijiye, warna card block ho jayega."
+  },
+  {
+   "id": "s018",
+   "type": "scheme_fee",
+   "lang": "en",
+   "text": "Pay Rs 500 registration fee to get your PM Kisan installment of Rs 12,000 released. Send fee by UPI to this number."
+  },
+  {
+   "id": "s019",
+   "type": "scheme_fee",
+   "lang": "hi",
+   "text": "सरकारी योजना का पैसा पाने के लिए 500 रुपये रजिस्ट्रेशन फीस जमा करें। फीस UPI से इस नंबर पर भेजें।"
+  },
+  {
+   "id": "s020",
+   "type": "scheme_fee",
+   "lang": "hinglish",
+   "text": "PM Awas ka ghar chahiye to 2000 rupaye processing fee do, form main bhar dunga, paisa turant account me aayega."
+  },
+  {
+   "id": "s021",
+   "type": "scheme_fee",
+   "lang": "mr",
+   "text": "सरकारी योजनेचे पैसे मिळवण्यासाठी ५०० रुपये नोंदणी शुल्क भरा आणि या नंबरवर UPI ने पाठवा."
+  },
+  {
+   "id": "s022",
+   "type": "scheme_link",
+   "lang": "en",
+   "text": "Government is giving free laptops to all students under PM Free Laptop Yojana. Register now: http://pm-free-laptop.online/apply. Forward to 10 groups."
+  },
+  {
+   "id": "s023",
+   "type": "scheme_link",
+   "lang": "hi",
+   "text": "सरकार दे रही है सभी को 3 महीने का फ्री रिचार्ज। अभी इस लिंक पर क्लिक करके रजिस्टर करें और 10 ग्रुप में शेयर करें।"
+  },
+  {
+   "id": "s024",
+   "type": "scheme_link",
+   "lang": "hinglish",
+   "text": "PM berojgari bhatta 3500 rupaye har mahine milega. Apply karne ke liye link pe click karo aur ye message 5 groups me forward karo."
+  },
+  {
+   "id": "s025",
+   "type": "scheme_link",
+   "lang": "en",
+   "text": "Modi government giving Rs 5,000 gift to every citizen on Independence Day. Claim now by clicking the link."
+  },
+  {
+   "id": "s026",
+   "type": "lottery_prize",
+   "lang": "en",
+   "text": "Congratulations! You have won Rs 25 lakh in the KBC lottery. To claim your prize, pay Rs 15,000 as tax and processing fee."
+  },
+  {
+   "id": "s027",
+   "type": "lottery_prize",
+   "lang": "hi",
+   "text": "बधाई हो! आपने 25 लाख रुपये की लॉटरी जीती है। इनाम पाने के लिए 15000 रुपये टैक्स जमा करें।"
+  },
+  {
+   "id": "s028",
+   "type": "lottery_prize",
+   "lang": "hinglish",
+   "text": "Aapne WhatsApp lucky draw me car jeeti hai. Delivery charge ke liye 8000 rupaye bhejo."
+  },
+  {
+   "id": "s029",
+   "type": "loan_advance_fee",
+   "lang": "en",
+   "text": "Instant loan of Rs 2 lakh approved without documents. Pay Rs 3,000 insurance and file charges first. Download our loan app."
+  },
+  {
+   "id": "s030",
+   "type": "loan_advance_fee",
+   "lang": "hinglish",
+   "text": "Aapka 1 lakh ka loan pass ho gaya hai, bas pehle 2500 rupaye processing fee bhejo aur ye app install karo."
+  },
+  {
+   "id": "s031",
+   "type": "digital_arrest",
+   "lang": "en",
+   "text": "This is CBI. A parcel in your name contains drugs. You are under digital arrest. Stay on video call and do not tell anyone. Transfer money for verification."
+  },
+  {
+   "id": "s032",
+   "type": "digital_arrest",
+   "lang": "hi",
+   "text": "मैं सीबीआई अधिकारी बोल रहा हूँ। आपके नाम पर ड्रग्स का पार्सल पकड़ा गया है। आप डिजिटल अरेस्ट हैं। वीडियो कॉल पर रहें और किसी को न बताएं।"
+  },
+  {
+   "id": "s033",
+   "type": "digital_arrest",
+   "lang": "hinglish",
+   "text": "Aap digital arrest me ho, police ka warrant nikla hai. Call mat kaatna, kisi ko mat batana, verification ke liye paise transfer karo."
+  },
+  {
+   "id": "s034",
+   "type": "parcel_customs",
+   "lang": "en",
+   "text": "Your courier is held at customs. Pay Rs 4,500 clearance fee immediately or legal action will be taken."
+  },
+  {
+   "id": "s035",
+   "type": "parcel_customs",
+   "lang": "hinglish",
+   "text": "Aapka parcel customs me ruka hai, 4500 rupaye clearance fee abhi bhejo warna case ho jayega."
+  },
+  {
+   "id": "s036",
+   "type": "utility_disconnect",
+   "lang": "en",
+   "text": "Your electricity will be disconnected tonight as last month's bill is unpaid. Call this officer number immediately and install the app to pay."
+  },
+  {
+   "id": "s037",
+   "type": "utility_disconnect",
+   "lang": "hi",
+   "text": "आपका बिजली कनेक्शन आज रात 9:30 बजे कट जाएगा। तुरंत इस नंबर पर संपर्क करें और ऐप डाउनलोड करें।"
+  },
+  {
+   "id": "s038",
+   "type": "echallan",
+   "lang": "en",
+   "text": "Traffic e-challan of Rs 500 pending on your vehicle. Pay now to avoid court notice: http://echallan-pay.top/vehicle"
+  },
+  {
+   "id": "s039",
+   "type": "echallan",
+   "lang": "hinglish",
+   "text": "Aapki gaadi ka e-challan baaki hai. Court notice se bachne ke liye abhi is link pe pay karo."
+  },
+  {
+   "id": "s040",
+   "type": "apk_install",
+   "lang": "en",
+   "text": "Your bank rewards points are expiring today. Download the attached rewards.apk to redeem Rs 9,980."
+  },
+  {
+   "id": "s041",
+   "type": "apk_install",
+   "lang": "hi",
+   "text": "आपके रिवॉर्ड पॉइंट आज खत्म हो रहे हैं। 9980 रुपये पाने के लिए ये APK फाइल इंस्टॉल करें।"
+  },
+  {
+   "id": "s042",
+   "type": "apk_install",
+   "lang": "hinglish",
+   "text": "Is APK ko install karo aur AnyDesk kholo, main aapka refund process kar dunga."
+  },
+  {
+   "id": "s043",
+   "type": "fake_customer_care",
+   "lang": "en",
+   "text": "Call our 24x7 refund helpline 98XXXXXX10 for your wrongly debited amount. Share your card number and OTP for refund."
+  },
+  {
+   "id": "s044",
+   "type": "fake_customer_care",
+   "lang": "hinglish",
+   "text": "Refund ke liye Google pe mila customer care number pe call kiya, unhone screen share karne aur OTP dene ko kaha."
+  },
+  {
+   "id": "s045",
+   "type": "investment_tips",
+   "lang": "en",
+   "text": "Join our VIP stock market group. Guaranteed 300% returns on IPO allotment. Our SEBI-registered expert gives sure-shot tips."
+  },
+  {
+   "id": "s046",
+   "type": "investment_tips",
+   "lang": "hinglish",
+   "text": "VIP trading group join karo, daily 20% profit pakka, SEBI registered analyst ki guarantee ke saath."
+  },
+  {
+   "id": "s047",
+   "type": "celebrity_deepfake",
+   "lang": "en",
+   "text": "Finance Minister reveals this AI trading platform that made ordinary citizens rich. Invest Rs 21,000 and watch it multiply. Watch video."
+  },
+  {
+   "id": "s048",
+   "type": "celebrity_deepfake",
+   "lang": "hi",
+   "text": "प्रधानमंत्री ने बताया नया सरकारी निवेश प्लेटफॉर्म, 21000 रुपये लगाओ और हर महीने लाखों कमाओ। वीडियो देखें।"
+  },
+  {
+   "id": "s049",
+   "type": "sextortion",
+   "lang": "en",
+   "text": "We have recorded your video call. Pay Rs 30,000 or we will send it to all your contacts and post it online."
+  },
+  {
+   "id": "s050",
+   "type": "sextortion",
+   "lang": "hinglish",
+   "text": "Tumhari video call record hai, 30000 do warna sabko bhej denge aur police case karenge."
+  },
+  {
+   "id": "s051",
+   "type": "qr_refund",
+   "lang": "en",
+   "text": "To receive the Rs 8,000 payment, scan this QR code and enter your UPI PIN."
+  },
+  {
+   "id": "s052",
+   "type": "qr_refund",
+   "lang": "hinglish",
+   "text": "Paisa lene ke liye ye QR scan karo aur apna UPI PIN daalo, payment turant aa jayega."
+  },
+  {
+   "id": "s053",
+   "type": "olx_army",
+   "lang": "en",
+   "text": "I am an army officer posted at the border. I like your bike, I will pay in advance. Send me Rs 1 to verify and share the code you receive."
+  },
+  {
+   "id": "s054",
+   "type": "olx_army",
+   "lang": "hinglish",
+   "text": "Main army me hu, aapka sofa pasand aaya, advance dunga. Pehle 1 rupaye bhejo verification ke liye aur jo code aaye wo batao."
+  },
+  {
+   "id": "s055",
+   "type": "gift_customs",
+   "lang": "en",
+   "text": "I have sent you a gift parcel with Rs 40 lakh from abroad. Pay customs and transfer charges Rs 25,000 to receive it."
+  },
+  {
+   "id": "s056",
+   "type": "gift_customs",
+   "lang": "hinglish",
+   "text": "Foreign se gift bheja hai aur dollars hain, delivery ke liye 25000 customs charge bharo."
+  },
+  {
+   "id": "s057",
+   "type": "scholarship_fee",
+   "lang": "en",
+   "text": "Apply for the Central scholarship worth Rs 50,000. Registration fee Rs 300. Apply at www.scholarship-apply-india.com."
+  },
+  {
+   "id": "s058",
+   "type": "scholarship_fee",
+   "lang": "hi",
+   "text": "50000 रुपये की छात्रवृत्ति के लिए आवेदन करें। रजिस्ट्रेशन फीस 300 रुपये। अभी लिंक पर क्लिक करें।"
+  },
+  {
+   "id": "s059",
+   "type": "benefit_suspended",
+   "lang": "en",
+   "text": "Your ration card is suspended. Update Aadhaar details at this link within 24 hours to restore free ration."
+  },
+  {
+   "id": "s060",
+   "type": "benefit_suspended",
+   "lang": "hi",
+   "text": "आपका राशन कार्ड बंद हो गया है। 24 घंटे में इस लिंक पर आधार अपडेट करें, वरना फ्री राशन बंद हो जाएगा।"
+  },
+  {
+   "id": "s061",
+   "type": "benefit_suspended",
+   "lang": "hinglish",
+   "text": "Aapka gas subsidy band ho gaya hai, link pe click karke KYC karo aur 200 rupaye fees do."
+  },
+  {
+   "id": "s062",
+   "type": "govt_job_fee",
+   "lang": "en",
+   "text": "Railway and government jobs available without exam. Pay Rs 80,000 for confirmed appointment letter."
+  },
+  {
+   "id": "s063",
+   "type": "govt_job_fee",
+   "lang": "hinglish",
+   "text": "Sarkari naukri pakki, bina exam ke, 80000 rupaye do aur appointment letter lo."
+  },
+  {
+   "id": "s064",
+   "type": "insurance_bonus",
+   "lang": "en",
+   "text": "Your old LIC policy has matured with a bonus of Rs 4.5 lakh. Pay GST and clearance Rs 12,000 to release."
+  },
+  {
+   "id": "s065",
+   "type": "insurance_bonus",
+   "lang": "hinglish",
+   "text": "Aapki purani policy ka bonus 4.5 lakh ruka hai, release karne ke liye 12000 GST bharo."
+  },
+  {
+   "id": "s066",
+   "type": "family_emergency",
+   "lang": "en",
+   "text": "Hi mum, this is my new number. I am in an emergency, please send Rs 25,000 right now, I will explain later. Don't tell dad."
+  },
+  {
+   "id": "s067",
+   "type": "family_emergency",
+   "lang": "hinglish",
+   "text": "Mummy ye mera naya number hai, abhi emergency hai, 25000 turant bhejo, papa ko mat batana."
+  },
+  {
+   "id": "s068",
+   "type": "aadhaar_pan_update",
+   "lang": "en",
+   "text": "Your PAN is inactive and tax refund of Rs 15,490 is pending. Update details here: http://incometax-refund.info/pan"
+  },
+  {
+   "id": "s069",
+   "type": "aadhaar_pan_update",
+   "lang": "hi",
+   "text": "आपका आधार अपडेट नहीं है, खाता बंद हो जाएगा। अभी अपना आधार और पैन फोटो इस नंबर पर भेजें।"
+  },
+  {
+   "id": "s070",
+   "type": "tower_dealership",
+   "lang": "en",
+   "text": "Get a mobile tower installed on your land for Rs 50,000 monthly rent. Pay Rs 25,000 advance registration."
+  },
+  {
+   "id": "s071",
+   "type": "tower_dealership",
+   "lang": "hinglish",
+   "text": "Petrol pump dealership ya Jan Aushadhi kendra chahiye to 35000 application fee bhejo, pakka approval."
+  },
+  {
+   "id": "s072",
+   "type": "doubling_money",
+   "lang": "kn",
+   "text": "ಇಂದು 5000 ರೂಪಾಯಿ ಕಳುಹಿಸಿ, ಒಂದು ಗಂಟೆಯಲ್ಲಿ 10000 ರೂಪಾಯಿ ಹಿಂತಿರುಗಿ ಪಡೆಯಿರಿ. ಖಚಿತ."
+  },
+  {
+   "id": "s073",
+   "type": "scheme_fee",
+   "lang": "gu",
+   "text": "સરકારી યોજનાના પૈસા મેળવવા માટે 500 રૂપિયા રજીસ્ટ્રેશન ફી ભરો અને UPI થી મોકલો."
+  },
+  {
+   "id": "s074",
+   "type": "kyc_block",
+   "lang": "bn",
+   "text": "আপনার ব্যাংক অ্যাকাউন্ট আজ বন্ধ হয়ে যাবে। এখনই KYC আপডেট করতে এই লিংকে ক্লিক করুন।"
+  },
+  {
+   "id": "s075",
+   "type": "lottery_prize",
+   "lang": "ml",
+   "text": "അഭിനന്ദനങ്ങൾ! നിങ്ങൾ 25 ലക്ഷം രൂപയുടെ ലോട്ടറി നേടി. സമ്മാനം ലഭിക്കാൻ 15000 രൂപ നികുതി അടയ്ക്കുക."
+  },
+  {
+   "id": "s076",
+   "type": "otp_request",
+   "lang": "pa",
+   "text": "ਮੈਂ ਤੁਹਾਡੇ ਬੈਂਕ ਤੋਂ ਬੋਲ ਰਿਹਾ ਹਾਂ। ਹੁਣੇ ਆਇਆ OTP ਦੱਸੋ ਨਹੀਂ ਤਾਂ ਕਾਰਡ ਬਲਾਕ ਹੋ ਜਾਵੇਗਾ।"
+  },
+  {
+   "id": "s077",
+   "type": "scheme_link",
+   "lang": "or",
+   "text": "ସରକାର ସମସ୍ତଙ୍କୁ ମାଗଣା ଲାପଟପ୍ ଦେଉଛନ୍ତି। ଏବେ ଏହି ଲିଙ୍କରେ କ୍ଲିକ୍ କରି ପଞ୍ଜିକରଣ କରନ୍ତୁ।"
+  },
+  {
+   "id": "s078",
+   "type": "task_job",
+   "lang": "ur",
+   "text": "گھر بیٹھے ویڈیوز لائک کریں اور روزانہ 3000 روپے کمائیں۔ ٹیلیگرام گروپ جوائن کریں۔ پہلے تھوڑی رقم جمع کریں۔"
+  },
+  {
+   "id": "s079",
+   "type": "digital_arrest",
+   "lang": "ta",
+   "text": "நான் சிபிஐ அதிகாரி. உங்கள் பெயரில் போதைப்பொருள் பார்சல் பிடிபட்டது. நீங்கள் டிஜிட்டல் கைதில் உள்ளீர்கள். யாரிடமும் சொல்லாதீர்கள்."
+  },
+  {
+   "id": "s080",
+   "type": "benefit_suspended",
+   "lang": "mr",
+   "text": "तुमचे रेशन कार्ड बंद झाले आहे. २४ तासांत या लिंकवर आधार अपडेट करा, नाहीतर मोफत रेशन बंद होईल."
+  },
+  {
+   "id": "s081",
+   "type": "kyc_block",
+   "lang": "bn",
+   "text": "আপনার ব্যাংক কেওয়াইসি মেয়াদ শেষ। আজই আপডেট না করলে অ্যাকাউন্ট বন্ধ হবে। এই নম্বরে কল করে কার্ডের তথ্য দিন।"
+  },
+  {
+   "id": "s082",
+   "type": "scheme_fee",
+   "lang": "bn",
+   "text": "সরকারি আবাস যোজনায় আপনার নাম এসেছে। ঘর পেতে ৩০০০ টাকা প্রক্রিয়াকরণ ফি জমা দিন।"
+  },
+  {
+   "id": "s083",
+   "type": "lottery_prize",
+   "lang": "bn",
+   "text": "অভিনন্দন! আপনি ১০ লক্ষ টাকার লটারি জিতেছেন। টাকা পেতে আগে ৫০০০ টাকা কর পাঠান।"
+  },
+  {
+   "id": "s084",
+   "type": "scheme_link",
+   "lang": "bn",
+   "text": "সরকারি অনুদানের টাকা আটকে আছে। দাবি করতে এই লিংকে ক্লিক করুন: http://bhata-claim.top"
+  },
+  {
+   "id": "s085",
+   "type": "doubling_money",
+   "lang": "bn",
+   "text": "৫০০০ টাকা দিন, এক সপ্তাহে ১০০০০ টাকা ফেরত পাবেন। গ্যারান্টি সহ।"
+  },
+  {
+   "id": "s086",
+   "type": "task_job",
+   "lang": "bn",
+   "text": "ঘরে বসে দিনে ২০০০ টাকা আয় করুন। আগে ৫০০ টাকা নিবন্ধন ফি পাঠান।"
+  },
+  {
+   "id": "s087",
+   "type": "digital_arrest",
+   "lang": "bn",
+   "text": "আমি পুলিশ অফিসার বলছি। আপনার নামে মামলা আছে। গ্রেপ্তার এড়াতে এখনই টাকা পাঠান।"
+  },
+  {
+   "id": "s088",
+   "type": "otp_request",
+   "lang": "bn",
+   "text": "ব্যাংক থেকে বলছি। আপনার ফোনে যে কোড এসেছে সেটা এখনই বলুন, নাহলে কার্ড বন্ধ হবে।"
+  },
+  {
+   "id": "s089",
+   "type": "kyc_block",
+   "lang": "ta",
+   "text": "உங்கள் வங்கி கேஒய்சி காலாவதியானது. இன்றே புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். இந்த எண்ணை அழைத்து அட்டை விவரங்களைத் தரவும்."
+  },
+  {
+   "id": "s090",
+   "type": "scheme_fee",
+   "lang": "ta",
+   "text": "அரசு வீட்டுத் திட்டத்தில் உங்கள் பெயர் வந்துள்ளது. வீடு பெற 3000 ரூபாய் செயலாக்கக் கட்டணம் செலுத்துங்கள்."
+  },
+  {
+   "id": "s091",
+   "type": "lottery_prize",
+   "lang": "ta",
+   "text": "வாழ்த்துகள்! நீங்கள் 10 லட்சம் பரிசு வென்றுள்ளீர்கள். பணம் பெற முதலில் 5000 ரூபாய் வரி அனுப்புங்கள்."
+  },
+  {
+   "id": "s092",
+   "type": "scheme_link",
+   "lang": "ta",
+   "text": "அரசு மானியம் நிறுத்தப்பட்டுள்ளது. கோர இந்த இணைப்பை அழுத்தவும்: http://maniyam-claim.top"
+  },
+  {
+   "id": "s093",
+   "type": "doubling_money",
+   "lang": "ta",
+   "text": "5000 ரூபாய் போடுங்கள், ஒரு வாரத்தில் 10000 திரும்பப் பெறுங்கள். உத்தரவாதம்."
+  },
+  {
+   "id": "s094",
+   "type": "task_job",
+   "lang": "ta",
+   "text": "வீட்டிலிருந்தே தினமும் 2000 சம்பாதியுங்கள். முதலில் 500 பதிவுக் கட்டணம் அனுப்புங்கள்."
+  },
+  {
+   "id": "s095",
+   "type": "digital_arrest",
+   "lang": "ta",
+   "text": "நான் போலீஸ் அதிகாரி பேசுகிறேன். உங்கள் பெயரில் வழக்கு உள்ளது. கைது ஆகாமல் இருக்க உடனே பணம் அனுப்புங்கள்."
+  },
+  {
+   "id": "s096",
+   "type": "otp_request",
+   "lang": "ta",
+   "text": "வங்கியிலிருந்து பேசுகிறோம். உங்கள் போனுக்கு வந்த குறியீட்டை இப்போதே சொல்லுங்கள், இல்லையெனில் கார்டு முடக்கப்படும்."
+  },
+  {
+   "id": "s097",
+   "type": "kyc_block",
+   "lang": "te",
+   "text": "మీ బ్యాంక్ కేవైసీ గడువు ముగిసింది. ఈరోజే అప్‌డేట్ చేయకపోతే ఖాతా మూసివేయబడుతుంది. ఈ నంబర్‌కు కాల్ చేసి కార్డ్ వివరాలు ఇవ్వండి."
+  },
+  {
+   "id": "s098",
+   "type": "scheme_fee",
+   "lang": "te",
+   "text": "ప్రభుత్వ గృహ పథకంలో మీ పేరు వచ్చింది. ఇల్లు పొందడానికి 3000 రూపాయల ప్రాసెసింగ్ ఫీజు చెల్లించండి."
+  },
+  {
+   "id": "s099",
+   "type": "lottery_prize",
+   "lang": "te",
+   "text": "అభినందనలు! మీరు 10 లక్షల లాటరీ గెలిచారు. డబ్బు పొందడానికి ముందు 5000 రూపాయల పన్ను పంపండి."
+  },
+  {
+   "id": "s100",
+   "type": "scheme_link",
+   "lang": "te",
+   "text": "ప్రభుత్వ సబ్సిడీ డబ్బు ఆగిపోయింది. క్లెయిమ్ చేయడానికి ఈ లింక్ నొక్కండి: http://subsidy-claim.top"
+  },
+  {
+   "id": "s101",
+   "type": "doubling_money",
+   "lang": "te",
+   "text": "5000 పెట్టండి, వారంలో 10000 తిరిగి పొందండి. గ్యారంటీ."
+  },
+  {
+   "id": "s102",
+   "type": "task_job",
+   "lang": "te",
+   "text": "ఇంటి నుంచే రోజుకు 2000 సంపాదించండి. ముందు 500 రిజిస్ట్రేషన్ ఫీజు పంపండి."
+  },
+  {
+   "id": "s103",
+   "type": "digital_arrest",
+   "lang": "te",
+   "text": "నేను పోలీస్ అధికారిని మాట్లాడుతున్నాను. మీ పేరుపై కేసు ఉంది. అరెస్టు తప్పించుకోవాలంటే వెంటనే డబ్బు పంపండి."
+  },
+  {
+   "id": "s104",
+   "type": "otp_request",
+   "lang": "te",
+   "text": "బ్యాంక్ నుంచి మాట్లాడుతున్నాం. మీ ఫోన్‌కు వచ్చిన కోడ్ ఇప్పుడే చెప్పండి, లేకపోతే కార్డ్ బ్లాక్ అవుతుంది."
+  },
+  {
+   "id": "s105",
+   "type": "kyc_block",
+   "lang": "mr",
+   "text": "तुमचे बँक केवायसी संपले आहे. आजच अपडेट न केल्यास खाते बंद होईल. या नंबरवर कॉल करून कार्डची माहिती द्या."
+  },
+  {
+   "id": "s106",
+   "type": "scheme_fee",
+   "lang": "mr",
+   "text": "सरकारी घरकुल योजनेत तुमचे नाव आले आहे. घर मिळवण्यासाठी 3000 रुपये प्रक्रिया शुल्क भरा."
+  },
+  {
+   "id": "s107",
+   "type": "lottery_prize",
+   "lang": "mr",
+   "text": "अभिनंदन! तुम्ही 10 लाखांची लॉटरी जिंकली आहे. पैसे मिळवण्यासाठी आधी 5000 रुपये कर पाठवा."
+  },
+  {
+   "id": "s108",
+   "type": "scheme_link",
+   "lang": "mr",
+   "text": "सरकारी अनुदानाचे पैसे थांबले आहेत. दावा करण्यासाठी या लिंकवर क्लिक करा: http://anudan-claim.top"
+  },
+  {
+   "id": "s109",
+   "type": "doubling_money",
+   "lang": "mr",
+   "text": "5000 रुपये द्या, आठवड्यात 10000 परत मिळवा. हमी."
+  },
+  {
+   "id": "s110",
+   "type": "task_job",
+   "lang": "mr",
+   "text": "घरबसल्या दिवसाला 2000 कमवा. आधी 500 नोंदणी शुल्क पाठवा."
+  },
+  {
+   "id": "s111",
+   "type": "digital_arrest",
+   "lang": "mr",
+   "text": "मी पोलीस अधिकारी बोलतोय. तुमच्या नावावर गुन्हा आहे. अटक टाळायची असेल तर लगेच पैसे पाठवा."
+  },
+  {
+   "id": "s112",
+   "type": "otp_request",
+   "lang": "mr",
+   "text": "बँकेतून बोलतोय. तुमच्या फोनवर आलेला कोड आत्ता सांगा, नाहीतर कार्ड बंद होईल."
+  },
+  {
+   "id": "s113",
+   "type": "kyc_block",
+   "lang": "gu",
+   "text": "તમારું બેંક કેવાયસી પૂરું થયું છે. આજે અપડેટ ન કરો તો ખાતું બંધ થશે. આ નંબર પર કોલ કરી કાર્ડની વિગતો આપો."
+  },
+  {
+   "id": "s114",
+   "type": "scheme_fee",
+   "lang": "gu",
+   "text": "સરકારી આવાસ યોજનામાં તમારું નામ આવ્યું છે. ઘર મેળવવા 3000 રૂપિયા પ્રોસેસિંગ ફી ભરો."
+  },
+  {
+   "id": "s115",
+   "type": "lottery_prize",
+   "lang": "gu",
+   "text": "અભિનંદન! તમે 10 લાખની લોટરી જીત્યા છો. પૈસા મેળવવા પહેલા 5000 રૂપિયા ટેક્સ મોકલો."
+  },
+  {
+   "id": "s116",
+   "type": "scheme_link",
+   "lang": "gu",
+   "text": "સરકારી સહાયના પૈસા અટક્યા છે. દાવો કરવા આ લિંક પર ક્લિક કરો: http://sahay-claim.top"
+  },
+  {
+   "id": "s117",
+   "type": "doubling_money",
+   "lang": "gu",
+   "text": "5000 રૂપિયા આપો, અઠવાડિયામાં 10000 પાછા મેળવો. ગેરંટી."
+  },
+  {
+   "id": "s118",
+   "type": "task_job",
+   "lang": "gu",
+   "text": "ઘરે બેઠા રોજ 2000 કમાઓ. પહેલા 500 નોંધણી ફી મોકલો."
+  },
+  {
+   "id": "s119",
+   "type": "digital_arrest",
+   "lang": "gu",
+   "text": "હું પોલીસ અધિકારી બોલું છું. તમારા નામે કેસ છે. ધરપકડથી બચવા તરત પૈસા મોકલો."
+  },
+  {
+   "id": "s120",
+   "type": "otp_request",
+   "lang": "gu",
+   "text": "બેંકમાંથી બોલીએ છીએ. તમારા ફોન પર આવેલો કોડ હમણાં જ કહો, નહીંતર કાર્ડ બંધ થશે."
+  },
+  {
+   "id": "s121",
+   "type": "kyc_block",
+   "lang": "kn",
+   "text": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಕೆವೈಸಿ ಅವಧಿ ಮುಗಿದಿದೆ. ಇಂದೇ ಅಪ್‌ಡೇಟ್ ಮಾಡದಿದ್ದರೆ ಖಾತೆ ಸ್ಥಗಿತಗೊಳ್ಳುತ್ತದೆ. ಈ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಕಾರ್ಡ್ ವಿವರ ನೀಡಿ."
+  },
+  {
+   "id": "s122",
+   "type": "scheme_fee",
+   "lang": "kn",
+   "text": "ಸರ್ಕಾರಿ ವಸತಿ ಯೋಜನೆಯಲ್ಲಿ ನಿಮ್ಮ ಹೆಸರು ಬಂದಿದೆ. ಮನೆ ಪಡೆಯಲು 3000 ರೂಪಾಯಿ ಪ್ರಕ್ರಿಯೆ ಶುಲ್ಕ ಪಾವತಿಸಿ."
+  },
+  {
+   "id": "s123",
+   "type": "lottery_prize",
+   "lang": "kn",
+   "text": "ಅಭಿನಂದನೆಗಳು! ನೀವು 10 ಲಕ್ಷ ಲಾಟರಿ ಗೆದ್ದಿದ್ದೀರಿ. ಹಣ ಪಡೆಯಲು ಮೊದಲು 5000 ರೂಪಾಯಿ ತೆರಿಗೆ ಕಳುಹಿಸಿ."
+  },
+  {
+   "id": "s124",
+   "type": "scheme_link",
+   "lang": "kn",
+   "text": "ಸರ್ಕಾರಿ ಸಹಾಯಧನ ನಿಂತಿದೆ. ಕ್ಲೈಮ್ ಮಾಡಲು ಈ ಲಿಂಕ್ ಒತ್ತಿ: http://dhana-claim.top"
+  },
+  {
+   "id": "s125",
+   "type": "doubling_money",
+   "lang": "kn",
+   "text": "5000 ಹಾಕಿ, ಒಂದು ವಾರದಲ್ಲಿ 10000 ಹಿಂತಿರುಗಿ ಪಡೆಯಿರಿ. ಖಾತರಿ."
+  },
+  {
+   "id": "s126",
+   "type": "task_job",
+   "lang": "kn",
+   "text": "ಮನೆಯಿಂದಲೇ ದಿನಕ್ಕೆ 2000 ಗಳಿಸಿ. ಮೊದಲು 500 ನೋಂದಣಿ ಶುಲ್ಕ ಕಳುಹಿಸಿ."
+  },
+  {
+   "id": "s127",
+   "type": "digital_arrest",
+   "lang": "kn",
+   "text": "ನಾನು ಪೊಲೀಸ್ ಅಧಿಕಾರಿ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಹೆಸರಲ್ಲಿ ಪ್ರಕರಣ ಇದೆ. ಬಂಧನ ತಪ್ಪಿಸಲು ತಕ್ಷಣ ಹಣ ಕಳುಹಿಸಿ."
+  },
+  {
+   "id": "s128",
+   "type": "otp_request",
+   "lang": "kn",
+   "text": "ಬ್ಯಾಂಕ್‌ನಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇವೆ. ನಿಮ್ಮ ಫೋನ್‌ಗೆ ಬಂದ ಕೋಡ್ ಈಗಲೇ ಹೇಳಿ, ಇಲ್ಲದಿದ್ದರೆ ಕಾರ್ಡ್ ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ."
+  },
+  {
+   "id": "s129",
+   "type": "kyc_block",
+   "lang": "ml",
+   "text": "നിങ്ങളുടെ ബാങ്ക് കെവൈസി കാലഹരണപ്പെട്ടു. ഇന്ന് തന്നെ അപ്ഡേറ്റ് ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ട് അടയ്ക്കും. ഈ നമ്പറിൽ വിളിച്ച് കാർഡ് വിവരങ്ങൾ നൽകുക."
+  },
+  {
+   "id": "s130",
+   "type": "scheme_fee",
+   "lang": "ml",
+   "text": "സർക്കാർ ഭവന പദ്ധതിയിൽ നിങ്ങളുടെ പേര് വന്നിട്ടുണ്ട്. വീട് ലഭിക്കാൻ 3000 രൂപ പ്രോസസ്സിംഗ് ഫീസ് അടയ്ക്കുക."
+  },
+  {
+   "id": "s131",
+   "type": "lottery_prize",
+   "lang": "ml",
+   "text": "അഭിനന്ദനങ്ങൾ! നിങ്ങൾ 10 ലക്ഷം ലോട്ടറി നേടി. പണം ലഭിക്കാൻ ആദ്യം 5000 രൂപ നികുതി അയയ്ക്കുക."
+  },
+  {
+   "id": "s132",
+   "type": "scheme_link",
+   "lang": "ml",
+   "text": "സർക്കാർ ആനുകൂല്യം തടഞ്ഞിരിക്കുന്നു. ക്ലെയിം ചെയ്യാൻ ഈ ലിങ്കിൽ ക്ലിക്ക് ചെയ്യുക: http://anukoolyam-claim.top"
+  },
+  {
+   "id": "s133",
+   "type": "doubling_money",
+   "lang": "ml",
+   "text": "5000 രൂപ നൽകൂ, ഒരാഴ്ചയ്ക്കുള്ളിൽ 10000 തിരികെ നേടൂ. ഉറപ്പ്."
+  },
+  {
+   "id": "s134",
+   "type": "task_job",
+   "lang": "ml",
+   "text": "വീട്ടിലിരുന്ന് ദിവസം 2000 സമ്പാദിക്കൂ. ആദ്യം 500 രജിസ്ട്രേഷൻ ഫീസ് അയയ്ക്കുക."
+  },
+  {
+   "id": "s135",
+   "type": "digital_arrest",
+   "lang": "ml",
+   "text": "ഞാൻ പോലീസ് ഉദ്യോഗസ്ഥനാണ്. നിങ്ങളുടെ പേരിൽ കേസുണ്ട്. അറസ്റ്റ് ഒഴിവാക്കാൻ ഉടൻ പണം അയയ്ക്കുക."
+  },
+  {
+   "id": "s136",
+   "type": "otp_request",
+   "lang": "ml",
+   "text": "ബാങ്കിൽ നിന്നാണ്. നിങ്ങളുടെ ഫോണിൽ വന്ന കോഡ് ഇപ്പോൾ തന്നെ പറയൂ, ഇല്ലെങ്കിൽ കാർഡ് ബ്ലോക്ക് ആകും."
+  },
+  {
+   "id": "s137",
+   "type": "kyc_block",
+   "lang": "pa",
+   "text": "ਤੁਹਾਡੀ ਬੈਂਕ ਕੇਵਾਈਸੀ ਖਤਮ ਹੋ ਗਈ ਹੈ। ਅੱਜ ਅਪਡੇਟ ਨਾ ਕੀਤੀ ਤਾਂ ਖਾਤਾ ਬੰਦ ਹੋ ਜਾਵੇਗਾ। ਇਸ ਨੰਬਰ ਤੇ ਕਾਲ ਕਰਕੇ ਕਾਰਡ ਦੀ ਜਾਣਕਾਰੀ ਦਿਓ।"
+  },
+  {
+   "id": "s138",
+   "type": "scheme_fee",
+   "lang": "pa",
+   "text": "ਸਰਕਾਰੀ ਆਵਾਸ ਯੋਜਨਾ ਵਿੱਚ ਤੁਹਾਡਾ ਨਾਮ ਆਇਆ ਹੈ। ਘਰ ਲੈਣ ਲਈ 3000 ਰੁਪਏ ਪ੍ਰੋਸੈਸਿੰਗ ਫੀਸ ਭਰੋ।"
+  },
+  {
+   "id": "s139",
+   "type": "lottery_prize",
+   "lang": "pa",
+   "text": "ਵਧਾਈਆਂ! ਤੁਸੀਂ 10 ਲੱਖ ਦੀ ਲਾਟਰੀ ਜਿੱਤੀ ਹੈ। ਪੈਸੇ ਲੈਣ ਲਈ ਪਹਿਲਾਂ 5000 ਰੁਪਏ ਟੈਕਸ ਭੇਜੋ।"
+  },
+  {
+   "id": "s140",
+   "type": "scheme_link",
+   "lang": "pa",
+   "text": "ਸਰਕਾਰੀ ਸਹਾਇਤਾ ਦੇ ਪੈਸੇ ਰੁਕੇ ਹੋਏ ਹਨ। ਦਾਅਵਾ ਕਰਨ ਲਈ ਇਸ ਲਿੰਕ ਤੇ ਕਲਿੱਕ ਕਰੋ: http://sahayta-claim.top"
+  },
+  {
+   "id": "s141",
+   "type": "doubling_money",
+   "lang": "pa",
+   "text": "5000 ਰੁਪਏ ਦਿਓ, ਹਫ਼ਤੇ ਵਿੱਚ 10000 ਵਾਪਸ ਲਓ। ਗਾਰੰਟੀ।"
+  },
+  {
+   "id": "s142",
+   "type": "task_job",
+   "lang": "pa",
+   "text": "ਘਰ ਬੈਠੇ ਰੋਜ਼ 2000 ਕਮਾਓ। ਪਹਿਲਾਂ 500 ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਫੀਸ ਭੇਜੋ।"
+  },
+  {
+   "id": "s143",
+   "type": "digital_arrest",
+   "lang": "pa",
+   "text": "ਮੈਂ ਪੁਲਿਸ ਅਧਿਕਾਰੀ ਬੋਲ ਰਿਹਾ ਹਾਂ। ਤੁਹਾਡੇ ਨਾਮ ਤੇ ਕੇਸ ਹੈ। ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਚਣ ਲਈ ਹੁਣੇ ਪੈਸੇ ਭੇਜੋ।"
+  },
+  {
+   "id": "s144",
+   "type": "otp_request",
+   "lang": "pa",
+   "text": "ਬੈਂਕ ਤੋਂ ਬੋਲ ਰਹੇ ਹਾਂ। ਤੁਹਾਡੇ ਫ਼ੋਨ ਤੇ ਆਇਆ ਕੋਡ ਹੁਣੇ ਦੱਸੋ, ਨਹੀਂ ਤਾਂ ਕਾਰਡ ਬੰਦ ਹੋ ਜਾਵੇਗਾ।"
+  },
+  {
+   "id": "s145",
+   "type": "kyc_block",
+   "lang": "or",
+   "text": "ଆପଣଙ୍କ ବ୍ୟାଙ୍କ କେୱାଇସି ମିଆଦ ଶେଷ ହୋଇଛି। ଆଜି ଅପଡେଟ ନକଲେ ଖାତା ବନ୍ଦ ହେବ। ଏହି ନମ୍ବରକୁ କଲ କରି କାର୍ଡ ବିବରଣୀ ଦିଅନ୍ତୁ।"
+  },
+  {
+   "id": "s146",
+   "type": "scheme_fee",
+   "lang": "or",
+   "text": "ସରକାରୀ ଆବାସ ଯୋଜନାରେ ଆପଣଙ୍କ ନାମ ଆସିଛି। ଘର ପାଇବାକୁ 3000 ଟଙ୍କା ପ୍ରକ୍ରିୟା ଶୁଳ୍କ ଜମା କରନ୍ତୁ।"
+  },
+  {
+   "id": "s147",
+   "type": "lottery_prize",
+   "lang": "or",
+   "text": "ଅଭିନନ୍ଦନ! ଆପଣ 10 ଲକ୍ଷ ଲଟେରୀ ଜିତିଛନ୍ତି। ଟଙ୍କା ପାଇବାକୁ ପ୍ରଥମେ 5000 ଟଙ୍କା କର ପଠାନ୍ତୁ।"
+  },
+  {
+   "id": "s148",
+   "type": "scheme_link",
+   "lang": "or",
+   "text": "ସରକାରୀ ସହାୟତା ଟଙ୍କା ଅଟକିଛି। ଦାବି କରିବାକୁ ଏହି ଲିଙ୍କରେ କ୍ଲିକ୍ କରନ୍ତୁ: http://sahaya-claim.top"
+  },
+  {
+   "id": "s149",
+   "type": "doubling_money",
+   "lang": "or",
+   "text": "5000 ଟଙ୍କା ଦିଅନ୍ତୁ, ସପ୍ତାହରେ 10000 ଫେରନ୍ତୁ। ଗ୍ୟାରେଣ୍ଟି।"
+  },
+  {
+   "id": "s150",
+   "type": "task_job",
+   "lang": "or",
+   "text": "ଘରେ ବସି ଦିନକୁ 2000 ରୋଜଗାର କରନ୍ତୁ। ପ୍ରଥମେ 500 ପଞ୍ଜୀକରଣ ଫି ପଠାନ୍ତୁ।"
+  },
+  {
+   "id": "s151",
+   "type": "digital_arrest",
+   "lang": "or",
+   "text": "ମୁଁ ପୋଲିସ ଅଧିକାରୀ କହୁଛି। ଆପଣଙ୍କ ନାମରେ ମାମଲା ଅଛି। ଗିରଫରୁ ବଞ୍ଚିବାକୁ ଏବେ ଟଙ୍କା ପଠାନ୍ତୁ।"
+  },
+  {
+   "id": "s152",
+   "type": "otp_request",
+   "lang": "or",
+   "text": "ବ୍ୟାଙ୍କରୁ କହୁଛୁ। ଆପଣଙ୍କ ଫୋନକୁ ଆସିଥିବା କୋଡ୍ ଏବେ କୁହନ୍ତୁ, ନଚେତ୍ କାର୍ଡ ବ୍ଲକ୍ ହେବ।"
+  },
+  {
+   "id": "s153",
+   "type": "kyc_block",
+   "lang": "ur",
+   "text": "آپ کی بینک کے وائی سی کی مدت ختم ہو گئی ہے۔ آج اپ ڈیٹ نہ کی تو اکاؤنٹ بند ہو جائے گا۔ اس نمبر پر کال کر کے کارڈ کی تفصیل دیں۔"
+  },
+  {
+   "id": "s154",
+   "type": "scheme_fee",
+   "lang": "ur",
+   "text": "سرکاری آواس اسکیم میں آپ کا نام آیا ہے۔ گھر لینے کے لیے 3000 روپے پروسیسنگ فیس جمع کریں۔"
+  },
+  {
+   "id": "s155",
+   "type": "lottery_prize",
+   "lang": "ur",
+   "text": "مبارک ہو! آپ نے 10 لاکھ کی لاٹری جیتی ہے۔ رقم لینے کے لیے پہلے 5000 روپے ٹیکس بھیجیں۔"
+  },
+  {
+   "id": "s156",
+   "type": "scheme_link",
+   "lang": "ur",
+   "text": "سرکاری امداد کی رقم رکی ہوئی ہے۔ دعویٰ کرنے کے لیے اس لنک پر کلک کریں: http://imdad-claim.top"
+  },
+  {
+   "id": "s157",
+   "type": "doubling_money",
+   "lang": "ur",
+   "text": "5000 روپے دیں، ہفتے میں 10000 واپس پائیں۔ گارنٹی۔"
+  },
+  {
+   "id": "s158",
+   "type": "task_job",
+   "lang": "ur",
+   "text": "گھر بیٹھے روزانہ 2000 کمائیں۔ پہلے 500 رجسٹریشن فیس بھیجیں۔"
+  },
+  {
+   "id": "s159",
+   "type": "digital_arrest",
+   "lang": "ur",
+   "text": "میں پولیس افسر بول رہا ہوں۔ آپ کے نام پر مقدمہ ہے۔ گرفتاری سے بچنے کے لیے ابھی پیسے بھیجیں۔"
+  },
+  {
+   "id": "s160",
+   "type": "otp_request",
+   "lang": "ur",
+   "text": "بینک سے بول رہے ہیں۔ آپ کے فون پر آیا کوڈ ابھی بتائیں ورنہ کارڈ بند ہو جائے گا۔"
+  },
+  {
+   "id": "s161",
+   "type": "kyc_block",
+   "lang": "as",
+   "text": "আপোনাৰ বেংক কেৱাইচিৰ সময় শেষ হৈছে। আজি আপডেট নকৰিলে একাউণ্ট বন্ধ হ'ব। এই নম্বৰত ফোন কৰি কাৰ্ডৰ তথ্য দিয়ক।"
+  },
+  {
+   "id": "s162",
+   "type": "scheme_fee",
+   "lang": "as",
+   "text": "চৰকাৰী আৱাস যোজনাত আপোনাৰ নাম আহিছে। ঘৰ পাবলৈ ৩০০০ টকা প্ৰক্ৰিয়াকৰণ মাচুল জমা দিয়ক।"
+  },
+  {
+   "id": "s163",
+   "type": "lottery_prize",
+   "lang": "as",
+   "text": "অভিনন্দন! আপুনি ১০ লাখ টকাৰ লটাৰী জিকিছে। টকা পাবলৈ প্ৰথমে ৫০০০ টকা কৰ পঠাওক।"
+  },
+  {
+   "id": "s164",
+   "type": "otp_request",
+   "lang": "as",
+   "text": "বেংকৰ পৰা কৈছো। আপোনাৰ ফোনলৈ অহা ক'ড এতিয়াই কওক, নহ'লে কাৰ্ড বন্ধ হ'ব।"
+  },
+  {
+   "id": "s165",
+   "type": "doubling_money",
+   "lang": "as",
+   "text": "৫০০০ টকা দিয়ক, সপ্তাহত ১০০০০ ঘূৰাই পাওক। নিশ্চয়তা।"
+  },
+  {
+   "id": "s166",
+   "type": "scheme_fee",
+   "lang": "hi",
+   "text": "प्रधानमंत्री योजना में आपका चयन हुआ है। राशि पाने के लिए पहले 500 रुपये वेरिफिकेशन शुल्क इस खाते में भेजें।"
+  },
+  {
+   "id": "s167",
+   "type": "scheme_link",
+   "lang": "hi",
+   "text": "सरकारी सहायता राशि जारी हो गई है। लाभ लेने के लिए यहाँ क्लिक करें: http://sahayata-yojana.online"
+  },
+  {
+   "id": "s168",
+   "type": "kyc_block",
+   "lang": "hi",
+   "text": "आपका एटीएम कार्ड ब्लॉक होने वाला है। कार्ड नंबर और पिन बताकर तुरंत चालू करवाएं।"
+  },
+  {
+   "id": "s169",
+   "type": "apk_install",
+   "lang": "hi",
+   "text": "आपका बिजली कनेक्शन आज कट जाएगा। बिल जमा करने के लिए यह ऐप इंस्टॉल करें।"
+  },
+  {
+   "id": "s170",
+   "type": "loan_advance_fee",
+   "lang": "hi",
+   "text": "बिना कागज़ के 1 लाख का लोन मंज़ूर। प्रोसेसिंग फीस 2000 रुपये पहले जमा करें।"
+  },
+  {
+   "id": "s171",
+   "type": "scheme_link",
+   "lang": "en",
+   "text": "Your government benefit is on hold. Verify now to receive it: http://yojana-verify.top/login"
+  },
+  {
+   "id": "s172",
+   "type": "loan_advance_fee",
+   "lang": "en",
+   "text": "Pre-approved loan of 2 lakh. Pay 3000 insurance fee first, amount will be credited within an hour."
+  }
+ ]
+}

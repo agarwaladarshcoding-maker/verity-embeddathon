@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- The speech_to_text plugin adds the microphone permission; this build removes it. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove"/>
+</manifest>

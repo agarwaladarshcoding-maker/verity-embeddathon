@@ -1,0 +1,905 @@
+{
+ "_note": "Fact-checked claims. Only title, a short excerpt and the link are stored; full articles stay on the fact-checker's site. Sources: Newschecker, Fact Crescendo, Factly (public WordPress REST APIs), accessed 2026-12-17.",
+ "claims": [
+  {
+   "id": "f001",
+   "site": "newschecker",
+   "title": "PM Modi Announces Free LPG Cylinders Under Ujjwala Yojana Amid West Asia Conflict? No, Viral Video Is Doctored",
+   "excerpt": "The viral video claiming that Prime Minister Narendra Modi announced free LPG cylinders under the Ujjwala Yojana is fake.",
+   "date": "2026-03-13",
+   "link": "https://newschecker.in/fact-check/pm-modi-announces-free-lpg-cylinders-under-ujjwala-yojana-amid-west-asia-conflict-no-viral-video-is-doctored/",
+   "lang": "en"
+  },
+  {
+   "id": "f002",
+   "site": "newschecker",
+   "title": "Free Motorbikes For Every Home? Deepfakes Of PM Modi Are Spinning A Costly Scam",
+   "excerpt": "It began with a video that went viral ahead of Chhath Puja celebrations, one where Prime Minister Narendra Modi, standing at a podium, can be seen announcing a government scheme that assured every Indian household a free",
+   "date": "2025-11-18",
+   "link": "https://newschecker.in/scam-checker/free-motorbikes-for-every-home-deepfakes-of-pm-modi-are-spinning-a-costly-scam/",
+   "lang": "en"
+  },
+  {
+   "id": "f003",
+   "site": "newschecker",
+   "title": "PM Modi-Led Govt Offering ₹5,000 I-Day Cash Gifts To Citizens? No, Viral Link Is A Scam",
+   "excerpt": "Claim The PM Narendra Modi-led Central government is offering ₹5,000 cash rewards to citizens, on the occasion of Rakshabandhan (August 9) and Independence Day (August 15), upon clicking an external link. The archived ve",
+   "date": "2025-08-06",
+   "link": "https://newschecker.in/fact-check/pm-modi-led-govt-offering-%e2%82%b95000-i-day-cash-gifts-to-citizens-no-viral-link-is-a-scam/",
+   "lang": "en"
+  },
+  {
+   "id": "f004",
+   "site": "newschecker",
+   "title": "Is Government Giving 4000 Rupees Under ‘Pradhan Mantri Ramban Suraksha Yojana’? No, Viral Message Is Spam",
+   "excerpt": "Message Promising 4000 Rupees To Youth Under Pradhan Mantri Ramban Suraksha Yojana Went Viral. The Message Is Fabricated With A Link To A Phishing Website.",
+   "date": "2021-10-27",
+   "link": "https://newschecker.in/fact-check/did-government-announce-4000-rupees-to-youth-under-pradhan-mantri-ramban-suraksha-yojana/",
+   "lang": "en"
+  },
+  {
+   "id": "f005",
+   "site": "newschecker",
+   "title": "Scam Alert! Viral ‘Reports’ On Abhinav Bindra Being Attacked Afer Launching AI Investment Platform Are Fake",
+   "excerpt": "A series of targeted advertisements on Meta platforms have been circulating purported news reports claiming that Indian Olympic gold medallist and shooter Abhinav Bindra was attacked after announcing an AI-powered invest",
+   "date": "2026-12-04",
+   "link": "https://newschecker.in/fact-check/scam-alert-viral-reports-on-abhinav-bindra-launching-ai-investment-platform-are-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f006",
+   "site": "newschecker",
+   "title": "PIB Calls Out Fake Notification Announcing Merger Of Public Sector Banks",
+   "excerpt": "The viral document claiming that the Ministry of Finance has notified the merger of nine public sector banks into three entities is fake.",
+   "date": "2026-09-18",
+   "link": "https://newschecker.in/fact-check/pib-calls-out-fake-notification-announcing-merger-of-public-sector-banks/",
+   "lang": "en"
+  },
+  {
+   "id": "f007",
+   "site": "newschecker",
+   "title": "Scam Alert: Nirmala Sitharaman Did Not Promote This AI-Powered Investment Scheme, Viral Video Is A Deepfake",
+   "excerpt": "The viral video allegedly showing Nirmala Sitharaman promoting a dubious investment scheme was found to be AI-manipulated.",
+   "date": "2026-02-09",
+   "link": "https://newschecker.in/fact-check/scam-alert-nirmala-sitharaman-did-not-promote-this-ai-powered-investment-scheme-viral-video-is-a-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f008",
+   "site": "newschecker",
+   "title": "Viral Video Of S Jaishankar Promoting Dubious Investment Opportunity Is Deepfake",
+   "excerpt": "The viral clip falsely portray External Affairs Minister Dr S Jaishankar endorsing an investment scheme. It is part of a broader scam network that exploits the likeness of prominent public figures to deceive people into ",
+   "date": "2026-01-23",
+   "link": "https://newschecker.in/fact-check/viral-video-of-s-jaishankar-promoting-dubious-investment-opportunity-is-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f009",
+   "site": "newschecker",
+   "title": "Did Amit Shah Announce This Financial Scheme During A Rally? No, Viral Video Is Doctored",
+   "excerpt": "The viral video is manipulated, and Amit Shah did not promote or endorse any investment scheme. The content appears to be part of a suspected scam operation.",
+   "date": "2025-12-23",
+   "link": "https://newschecker.in/fact-check/viral-video-showing-amit-shah-announcing-an-investment-scheme-during-a-rally-is-doctored/",
+   "lang": "en"
+  },
+  {
+   "id": "f010",
+   "site": "newschecker",
+   "title": "No, PM Modi Has Not Announced 3 Months Of Free Mobile Recharge, Viral Video Is AI-Manipulated",
+   "excerpt": "Claim Video claiming to show PM Narendra Modi announcing three months of free mobile recharge to all Indian users. The archived version of the post can be seen here. Fact Newschecker noticed that the audio, apart from so",
+   "date": "2025-11-08",
+   "link": "https://newschecker.in/ai-deepfake/no-pm-modi-has-not-announced-3-months-of-free-mobile-recharge-viral-video-is-ai-manipulated/",
+   "lang": "en"
+  },
+  {
+   "id": "f011",
+   "site": "newschecker",
+   "title": "Did PM Narendra Modi Announce A Free-Bike Scheme For Chhath Puja? No, Viral Video Is AI-Manipulated",
+   "excerpt": "Claim Video claiming to show PM Narendra Modi announcing a special government scheme for Chhath Puja where citizens can get a Splendor motorcycle for free. The PM purportedly urges everyone to like the video and to fill ",
+   "date": "2025-10-28",
+   "link": "https://newschecker.in/ai-deepfake/did-pm-narendra-modi-announce-a-free-bike-scheme-for-chhath-puja-no-viral-video-is-ai-manipulated/",
+   "lang": "en"
+  },
+  {
+   "id": "f012",
+   "site": "newschecker",
+   "title": "Did PM Modi Announce A ₹10,000 Cash Gift for Diwali? Here’s What We Found",
+   "excerpt": "The claim that PM Modi announced a ₹10,000 cash gift for Diwali is false. The video is a mix of repurposed content and AI-manipulated footage.",
+   "date": "2025-10-15",
+   "link": "https://newschecker.in/fact-check/pm-modi-announced-a-%e2%82%b910000-diwali-cash-gift-no-viral-claim-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f013",
+   "site": "newschecker",
+   "title": "Viral ‘Report’ On ‘Revolutionary’ Investment Platform by Nirmala Sitharaman, Narayana Murthy Is Fake",
+   "excerpt": "The alleged “Times Of India” report on an investment platform by Nirmala Sitharaman and Narayana Murthy is fake.",
+   "date": "2025-06-12",
+   "link": "https://newschecker.in/fact-check/viral-report-on-revolutionary-investment-platform-by-nirmala-sitharaman-narayana-murthy-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f014",
+   "site": "newschecker",
+   "title": "Government Giving Free Laptops To All Students? Viral Claim Is False",
+   "excerpt": "Viral claim that the Ministry of Education in India is providing free laptops to students as part of a Government scheme was verified to be a scam.",
+   "date": "2022-07-18",
+   "link": "https://newschecker.in/fact-check/government-free-laptops/",
+   "lang": "en"
+  },
+  {
+   "id": "f015",
+   "site": "newschecker",
+   "title": "Message Claiming “Ministry Of Education Is Giving Free Laptops To Families” Is Fake",
+   "excerpt": "The Ministry of Education is NOT giving free laptops to families to support virtual learning amid the ongoing COVID-19 pandemic. The message circulating on Whatsapp with a clickable link is fake.",
+   "date": "2021-08-10",
+   "link": "https://newschecker.in/fact-check/message-claiming-ministry-of-education-is-giving-free-laptops-to-families-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f016",
+   "site": "newschecker",
+   "title": "Jio Offering Free Recharge To Celebrate Mukesh Ambani’s Birthday? No, Viral Link Is Fake",
+   "excerpt": "Claim Mukesh Ambani-owned Jio is offering free recharge for one month to celebrate Ambani’s birthday. Fact Newschecker started by inspecting the link provided in the Facebook post, which brought us to a website, stating ",
+   "date": "2024-03-08",
+   "link": "https://newschecker.in/fact-check/jio-offering-free-recharge-to-celebrate-mukesh-ambanis-birthday-no-viral-link-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f017",
+   "site": "newschecker",
+   "title": "No, RBI Did Not Announce Every Saturday As A Bank Holiday",
+   "excerpt": "Viral social media posts and online articles claim that the Reserve Bank of India (RBI) has issued a new rule declaring all Saturdays and Sundays as bank holidays, instead of the current practice of banks being closed on",
+   "date": "2025-09-17",
+   "link": "https://newschecker.in/fact-check/no-rbi-did-not-announce-every-saturday-as-a-bank-holiday/",
+   "lang": "en"
+  },
+  {
+   "id": "f018",
+   "site": "newschecker",
+   "title": "Deepfake Video Of S Jaishankar Promoting Dubious Investment Platform Goes Viral",
+   "excerpt": "Viral video found to be a deepfake, platform found to be untrustworthy.",
+   "date": "2025-03-26",
+   "link": "https://newschecker.in/ai-deepfake/deepfake-video-of-s-jaishankar-promoting-dubious-investment-platform-goes-viral/",
+   "lang": "en"
+  },
+  {
+   "id": "f019",
+   "site": "newschecker",
+   "title": "Deepfake Video Of Nirmala Sitharaman and Shaktikanta Das Promoting Investment Scheme Goes Viral",
+   "excerpt": "Viral video found to be a deepfake.",
+   "date": "2024-11-21",
+   "link": "https://newschecker.in/ai-deepfake/deepfake-video-of-nirmala-sitharaman-and-shaktikanta-das-promoting-investment-scheme-goes-viral/",
+   "lang": "en"
+  },
+  {
+   "id": "f020",
+   "site": "newschecker",
+   "title": "Viral Video Of Manmohan Singh Promoting Investment Scheme Is A Deepfake",
+   "excerpt": "Video was found to be AI-manipulated",
+   "date": "2024-10-03",
+   "link": "https://newschecker.in/ai-deepfake/viral-video-of-manmohan-singh-promoting-investment-scheme-is-a-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f021",
+   "site": "newschecker",
+   "title": "Scammers At It Again! Viral Video Of Gautam Adani Promoting Investment Platform Is Deepfake",
+   "excerpt": "Viral video claiming to show business tycoon Gautam Adani promoting an investment platform is a deepfake.",
+   "date": "2024-09-26",
+   "link": "https://newschecker.in/fact-check/viral-video-of-gautam-adani-promoting-investment-platform-is-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f022",
+   "site": "newschecker",
+   "title": "New ₹1000 Currency Note Issued? No, Viral Claim Is False",
+   "excerpt": "The viral images claiming to show a new ₹1000 currency note issued in India are false.",
+   "date": "2026-10-30",
+   "link": "https://newschecker.in/fact-check/new-%e2%82%b91000-currency-note-issued-no-viral-claim-is-false/",
+   "lang": "en"
+  },
+  {
+   "id": "f023",
+   "site": "newschecker",
+   "title": "Viral ‘Gazette’ Declaring Every Saturday A Holiday For Public Sector Banks Is Fake",
+   "excerpt": "The alleged gazette claiming that the Central government has declared every Saturday a public holiday for public sector banks, including SBI, is fake.",
+   "date": "2026-10-05",
+   "link": "https://newschecker.in/fact-check/gazette-declaring-every-saturday-a-holiday-for-public-sector-banks-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f024",
+   "site": "newschecker",
+   "title": "Did PM Modi Ask Women To Sell Gold, Deposit Money In Banks? No, Viral ‘Navbharat Times’ Graphic Is Fake",
+   "excerpt": "The viral NBT graphic claiming that PM Narendra Modi asked women to sell gold and deposit the money in banks is fabricated.",
+   "date": "2026-06-09",
+   "link": "https://newschecker.in/fact-check/did-pm-modi-ask-women-to-sell-gold-deposit-money-in-banks-no-viral-navbharat-times-graphic-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f025",
+   "site": "newschecker",
+   "title": "NEET 2026 Row: Old Video Of Rajnath Singh Falsely Linked To Dharmendra Pradhan Resignation Demand",
+   "excerpt": "A 2015 video of Rajnath Singh is being falsely shared as his response to demands for Education Minister Dharmendra Pradhan’s resignation over the alleged NEET 2026 paper leak.",
+   "date": "2026-05-14",
+   "link": "https://newschecker.in/fact-check/neet-2026-paper-leak-row-old-video-of-rajnath-singh-falsely-linked-to-dharmendra-pradhan-resignation-demand/",
+   "lang": "en"
+  },
+  {
+   "id": "f026",
+   "site": "newschecker",
+   "title": "Whatsapp Message On COVID-19 Vaccine Registration For Elderly On Co-WIN Is False",
+   "excerpt": "Press Information Bureau Fact-check verified the Whatsapp message on COVID-19 vaccine registration for the elderly on Co-WIN app to be false.",
+   "date": "2021-02-25",
+   "link": "https://newschecker.in/fact-check/whatsapp-message-on-covid-19-vaccine-registration-for-elderly-on-co-win-is-false/",
+   "lang": "en"
+  },
+  {
+   "id": "f027",
+   "site": "newschecker",
+   "title": "Agnipath Scheme Relaunched? No, Viral Document Claiming Changes In Armed Forces Recruitment Is Fake",
+   "excerpt": "Several social media users shared a document purportedly announcing the “relaunch” of Agnipath scheme for the recruitment to…",
+   "date": "2024-06-17",
+   "link": "https://newschecker.in/fact-check/agnipath-scheme-relaunched-no-viral-document-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f028",
+   "site": "newschecker",
+   "title": "Congress To Seize Two-Thirds Of Your Assets Under ‘Jawaharlal Nehru National Wealth Redistribution Scheme’? No Such Promise In Manifesto",
+   "excerpt": "ClaimCongress will confiscate two-thirds of assets belonging to salaried class, professionals and business owners for redistribution to the poor under the Jawaharlal Nehru National Wealth Redistribution Scheme, according",
+   "date": "2024-04-24",
+   "link": "https://newschecker.in/election-watch/congress-to-seize-two-thirds-of-your-assets-under-jawaharlal-nehru-national-wealth-redistribution-scheme-no-such-promise-in-manifesto/",
+   "lang": "en"
+  },
+  {
+   "id": "f029",
+   "site": "newschecker",
+   "title": "Old Photo From Northern Ireland Falsely Linked To Baltimore Bridge Collapse",
+   "excerpt": "Claim Car submerged in water following the collapse of Baltimore bridge. Fact2022 photograph of a mishap in Northern Ireland. At least two people died, and four were presumed dead after the Baltimore’s Francis Scott Key ",
+   "date": "2024-03-28",
+   "link": "https://newschecker.in/fact-check/old-photo-from-northern-ireland-falsely-linked-to-baltimore-bridge-collapse/",
+   "lang": "en"
+  },
+  {
+   "id": "f030",
+   "site": "newschecker",
+   "title": "Fake Message Claims Government Is Giving Rs. 2000 As Relief Funds To Citizens",
+   "excerpt": "Claim A Whatsapp message claims that the government is giving Rs.2000 as relief funds to all citizens. The message includes a link through which one can allegedly claim this amount instantly. Further, a note states that ",
+   "date": "2020-07-17",
+   "link": "https://newschecker.in/fact-check/fake-message-claims-rs-2000-given-as-relief-funds/",
+   "lang": "en"
+  },
+  {
+   "id": "f031",
+   "site": "newschecker",
+   "title": "Did WHO recommend a lockdown of the country to the Government of India? Fake Audio Clip Goes Viral",
+   "excerpt": "Claim : Seeing the rise of novel coronavirus in India, the World Health Organization (WHO) has recommended the government of India to lockdown the country from April 15 to June 15. Verification : Even as the whole countr",
+   "date": "2020-03-21",
+   "link": "https://newschecker.in/fact-check/did-who-recommend-a-lockdown-of-the-country-to-the-government-of-india-fake-audio-clip-goes-viral/",
+   "lang": "en"
+  },
+  {
+   "id": "f032",
+   "site": "newschecker",
+   "title": "Will Dual-SIM Users Have To Pay Penalty? Here’s Truth Behind Viral Claim Over New ‘TRAI Rule’",
+   "excerpt": "ClaimTRAI going to charge users having two SIMs in one phone. FactNo such rule, misleading claim based on proposals put forward by a recent TRAI consultation paper on phone number resources. Would you have to pay extra j",
+   "date": "2024-06-14",
+   "link": "https://newschecker.in/fact-check/dual-sim-users-will-have-to-pay-a-penalty-heres-truth-behind-viral-claim-over-new-trai-rule/",
+   "lang": "en"
+  },
+  {
+   "id": "f033",
+   "site": "newschecker",
+   "title": "Fake News Alert: Indian Government is not distributing free masks",
+   "excerpt": "Claim: As coronavirus outbreak surges, PM Narendra Modi has decided to facilitate fellow countrymen with free masks under the ‘Swacch Bharat’ scheme. You can also order your free mask using the link below: Pm mask Yojna ",
+   "date": "2020-03-18",
+   "link": "https://newschecker.in/coronavirus/mask/",
+   "lang": "en"
+  },
+  {
+   "id": "f034",
+   "site": "newschecker",
+   "title": "Free Travel For Sr Citizens To Occupancy Tax, Web Of Dodgy ‘News sites’ Push False News On Government Schemes",
+   "excerpt": "The viral news is false. The websites that published the claim were found to be dodgy and unreliable. The text on the websites were found to be AI generated.",
+   "date": "2025-05-22",
+   "link": "https://newschecker.in/fact-check/free-travel-for-sr-citizens-to-occupancy-tax-web-of-dodgy-news-sites-push-false-news-on-government-schemes/",
+   "lang": "en"
+  },
+  {
+   "id": "f035",
+   "site": "newschecker",
+   "title": "Centre To Impose GST On UPI Transactions Over ₹2,000? No, Fake AI-Generated Report Goes Viral",
+   "excerpt": "Claim The Centre set to impose GST on UPI transactions exceeding ₹2,000. The archived versions of the X post and news report can be seen here and here. Fact Newschecker first noticed that the “report”, although stating t",
+   "date": "2025-04-22",
+   "link": "https://newschecker.in/ai-deepfake/centre-to-impose-gst-on-upi-transactions-over-%e2%82%b92000-no-fake-ai-generated-report-goes-viral/",
+   "lang": "en"
+  },
+  {
+   "id": "f036",
+   "site": "newschecker",
+   "title": "Deepfake Video Of Nirmala Sitharaman Announcing Dubious Investment Project Goes Viral",
+   "excerpt": "A purported 3-minute 10-second “TimesNow” news report by veteran journalist Rajdeep Sardesai, claiming to show Union finance minister Nirmala Sitharaman endorsing an investment platform, has gone viral across social medi",
+   "date": "2025-04-03",
+   "link": "https://newschecker.in/fact-check/deepfake-video-of-nirmala-sitharaman-announcing-investment-project-goes-viral/",
+   "lang": "en"
+  },
+  {
+   "id": "f037",
+   "site": "newschecker",
+   "title": "Job Scam Alert: Fake Govt Organisation Runs Ads Using Rural Development Ministry’s Name",
+   "excerpt": "No such organisation, clarifies ministry official; ads looking to extract money from unsuspecting job applicants.",
+   "date": "2025-02-06",
+   "link": "https://newschecker.in/fact-check/mass-recruitment-in-telangana-and-ap-by-national-rural-development-recreation-mission-viral-ad-calling-for-job-applications-is-a-scam/",
+   "lang": "en"
+  },
+  {
+   "id": "f038",
+   "site": "newschecker",
+   "title": "Viral Videos Of Sundar Pichai and Sudha Murty Endorsing Investment Platforms Found To Be Deepfakes",
+   "excerpt": "Claim Separate videos show Rajya Sabha MP Sudha Murty and Google CEO Sundar Pichai endorsing their investment platforms. Fact Newschecker noticed that the lip movements of both Murty and Pichai seemed unnatural and did n",
+   "date": "2024-11-21",
+   "link": "https://newschecker.in/ai-deepfake/viral-videos-of-sundar-pichai-and-sudha-murty-endorsing-investment-platforms-found-to-be-deepfakes/",
+   "lang": "en"
+  },
+  {
+   "id": "f039",
+   "site": "factcrescendo",
+   "title": "Fake Alert: Fraudulent Data Gathering Site: http://sarkari-yojana.club",
+   "excerpt": "Recently on various WhatsApp groups, a fake text is being shared a lot. It is written to create urgency in people to click on the link shared and update their personal data. *प्रधानमंत्री आयुष्मान भारत योजना 2018* 13 से ",
+   "date": "2018-11-29",
+   "link": "https://factcrescendo.com/fake-alert-fraudulent-data-gathering-site-http-sarkari-yojana-club/",
+   "lang": "en"
+  },
+  {
+   "id": "f040",
+   "site": "factcrescendo",
+   "title": "सेना में भर्ती न होने के कारण आत्महत्या करने वाले युवक की खबर पुरानी; अग्निपथ योजना से नहीं कोई संबंध",
+   "excerpt": "तस्वीर में बतायी गयी खबर अग्निपथ योजना की घोषणा के पहले घटी थी। इसका अग्निपथ योजना से कोई संबन्ध नहीं है। हाल ही में केंद्रीय सरकार ने अग्निपथ योजना की घोषणा की है। इसके खिलाफ देश भर में छात्र विरोध प्रदर्शन कर रहे है। ऐ",
+   "date": "2022-06-20",
+   "link": "https://factcrescendo.com/old-news-about-army-aspirant-committing-suicide-linked-to-agnipath-protest/",
+   "lang": "indic"
+  },
+  {
+   "id": "f041",
+   "site": "factly",
+   "title": "Viral video of PM Modi announcing Free LPG cylinders under the Ujjwala scheme is fake",
+   "excerpt": "According to reports, the ongoing conflict between the joint forces of Israel and the USA with Iran has triggered a significant disruption in the supply chain of crude oil through the Strait of Hormuz, the narrow sea lan",
+   "date": "2026-03-13",
+   "link": "https://factly.in/viral-video-of-pm-modi-announcing-free-lpg-cylinders-under-ujjwala-scheme-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f042",
+   "site": "factly",
+   "title": "PM Modi did not announce any free smartphone scheme; the viral videos are fake",
+   "excerpt": "Multiple posts are going viral on social media platforms claiming that the Government of India has announced a free smartphone scheme. Alongside these posts (here, here, and here), several purported videos are also being",
+   "date": "2025-11-24",
+   "link": "https://factly.in/pm-modi-did-not-announce-any-free-smartphone-scheme-the-viral-videos-are-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f043",
+   "site": "factly",
+   "title": "PM Modi did not announce a free bike scheme for Chhath Puja 2025; the viral video is fake",
+   "excerpt": "As India celebrates Chhath Puja 2025 (here, here, here, and here), a purported video claiming to show Prime Minister Modi announcing a free bike scheme for the occasion is going viral on social media platforms (here, her",
+   "date": "2025-10-27",
+   "link": "https://factly.in/pm-modi-did-not-announce-a-free-bike-scheme-for-chhath-puja-2025-the-viral-video-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f044",
+   "site": "factly",
+   "title": "This ‘Kaushal Bharat Kushal Bharat Yojana’ website inviting applications using the name of Ministry of Skill Development is fraudulent",
+   "excerpt": "A widely circulated website, ‘kbkbygov.online,’ is asking individuals to register for a free application to allegedly access the benefits of a government scheme named ‘Kaushal Bharat Kushal Bharat Yojana.’ The website cl",
+   "date": "2023-11-13",
+   "link": "https://factly.in/this-kaushal-bharat-kushal-bharat-yojana-website-inviting-applications-using-the-name-of-ministry-of-skill-development-is-fraudulent/",
+   "lang": "en"
+  },
+  {
+   "id": "f045",
+   "site": "factly",
+   "title": "This registration link alluring free smartphones in the name of a government scheme is a fraudulent one",
+   "excerpt": "A registration link is being shared on social media claiming that the Government of India has introduced a new application portal for providing free smartphones to financially backward students. This post claims that in ",
+   "date": "2022-04-20",
+   "link": "https://factly.in/this-registration-link-alluring-free-smartphones-in-the-name-of-a-government-scheme-is-a-fraudulent-one/",
+   "lang": "en"
+  },
+  {
+   "id": "f046",
+   "site": "factly",
+   "title": "Government has nothing to do with this cash deposit SMS, it’s fake",
+   "excerpt": "A post accompanying a screenshot of a mobile message which says a particular amount has been deposited into a bank account under a Government Yojana is being shared widely. Further, the message asks to click a URL provid",
+   "date": "2021-09-09",
+   "link": "https://factly.in/government-is-not-associated-with-this-cash-deposit-sms-its-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f047",
+   "site": "factly",
+   "title": "PM Modi’s AI-altered video is falsely shared as an announcement of three months of free mobile recharge",
+   "excerpt": "After the Delimitation Bill passed both Houses of Parliament, a video purportedly showing Prime Minister Narendra Modi announcing three months of free mobile recharge is being widely shared on social media (here, here, h",
+   "date": "2026-12-14",
+   "link": "https://factly.in/pm-modis-ai-altered-video-is-falsely-shared-as-an-announcement-of-three-months-of-free-mobile-recharge/",
+   "lang": "en"
+  },
+  {
+   "id": "f048",
+   "site": "factly",
+   "title": "Finance Ministry did not declare a 5-day workweek for banks; viral gazette notification is fake",
+   "excerpt": "Indian bank employee unions have recently intensified their long-standing demand for a five-day workweek. In September 2026, the United Forum of Bank Unions (UFBU) launched nationwide protests pushing for this change alo",
+   "date": "2026-10-01",
+   "link": "https://factly.in/finance-ministry-did-not-declare-a-5-day-workweek-for-banks-viral-gazette-notification-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f049",
+   "site": "factly",
+   "title": "Viral notification regarding the merger of nine public sector banks is fake",
+   "excerpt": "A document circulating on social media, purportedly issued by the Ministry of Finance, claims that the Central Government has notified a scheme for the merger of nine Public Sector Banks into three entities. Let’s verify",
+   "date": "2026-09-17",
+   "link": "https://factly.in/viral-notification-regarding-the-merger-of-nine-public-sector-banks-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f050",
+   "site": "factly",
+   "title": "Viral video falsely claims a ₹4,000 PM-KISAN payout for farmers on Raksha Bandhan",
+   "excerpt": "A video is circulating on social media claiming that, on the occasion of Raksha Bandhan, farmers across the country will receive ₹4,000 under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme. Let’s verify the clai",
+   "date": "2026-08-26",
+   "link": "https://factly.in/viral-video-falsely-claims-a-%e2%82%b94000-pm-kisan-payout-for-farmers-on-raksha-bandhan/",
+   "lang": "en"
+  },
+  {
+   "id": "f051",
+   "site": "factly",
+   "title": "This viral video of Nirmala Sitharaman, endorsing a hyper-profitable investment project, is a deepfake",
+   "excerpt": "A video circulating on social media claims to show journalist Arnab Goswami reporting that Union Finance Minister Nirmala Sitharaman has launched a highly profitable investment platform in which an investment of ₹21,000 ",
+   "date": "2026-02-13",
+   "link": "https://factly.in/this-viral-video-of-nirmala-sitharaman-endorsing-a-hyper-profitable-investment-project-is-a-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f052",
+   "site": "factly",
+   "title": "A Deepfake video is being shared as visuals of Om Birla announcing ₹12,000 aid for poor families",
+   "excerpt": "A video (here, here, here, here, and here) featuring Lok Sabha Speaker Om Birla is being widely shared on social media with the claim that he announced a new central government scheme to give ₹12,000 to families earning ",
+   "date": "2025-12-12",
+   "link": "https://factly.in/a-deepfake-video-is-being-shared-as-visuals-of-om-birla-announcing-%e2%82%b912000-aid-for-poor-families/",
+   "lang": "en"
+  },
+  {
+   "id": "f053",
+   "site": "factly",
+   "title": "ప్రధాని మోదీ పలు ఉచిత పథకాలను ప్రకటించారని చెబుతూ AI ద్వారా రూపొందించిన వీడియోలను తప్పుగా షేర్ చేస్తున్నారు",
+   "excerpt": "ప్రధాని మోదీ దేశ ప్రజలకు ఉచిత బంగారం, స్మార్ట్‌ఫోన్‌లు, ఎలక్ట్రిక్ సైకిళ్లు, బైక్‌లు, కోచింగ్ తీసుకుంటున్న విద్యార్థులకు డబ్బు (ఆర్థిక సాయం), ఆధార్, రేషన్ కార్డుదారులకు పలు ఉచిత పథకాలను ప్రకటించారని పేర్కొంటూ అనేక పోస్ట్",
+   "date": "2025-12-10",
+   "link": "https://factly.in/telugu-these-viral-videos-claiming-to-show-pm-modi-announcing-multiple-free-schemes-for-citizens-are-fake-no-such-schemes-exist/",
+   "lang": "indic"
+  },
+  {
+   "id": "f054",
+   "site": "factly",
+   "title": "This viral video claiming to show Sudha Murty promoting an AI-based investment platform is a deepfake",
+   "excerpt": "A video circulating on social media claims to show author and Rajya Sabha member Sudha Murty promoting an AI-based investment opportunity, allegedly assuring viewers that they can earn a large amount of money by investin",
+   "date": "2025-12-09",
+   "link": "https://factly.in/this-viral-video-claiming-to-show-sudha-murty-promoting-an-ai-based-investment-platform-is-a-deepfake/",
+   "lang": "en"
+  },
+  {
+   "id": "f055",
+   "site": "factly",
+   "title": "These viral videos claiming to show PM Modi announcing multiple free schemes for citizens are fake; no such schemes exist",
+   "excerpt": "Several social media posts (here, here, here, here, here, here, and here) are claiming that PM Modi announced free gold, smartphones, electric cycles, bikes, money to students taking coaching, as well as benefits for Aad",
+   "date": "2025-12-04",
+   "link": "https://factly.in/these-viral-videos-claiming-to-show-pm-modi-announcing-multiple-free-schemes-for-citizens-are-fake-no-such-schemes-exist/",
+   "lang": "en"
+  },
+  {
+   "id": "f056",
+   "site": "factly",
+   "title": "కేంద్ర ప్రభుత్వం విద్యార్థులకు ఉచిత ఎలక్ట్రిక్ సైకిళ్ల పథకాన్ని ప్రకటించలేదు; ఈ వైరల్ వీడియోలు ఫేక్",
+   "excerpt": "కేంద్ర ప్రభుత్వం విద్యార్థులకు ఉచితంగా ఎలక్ట్రిక్ సైకిళ్లను (Free Electric Cycles) అందిస్తోంది అంటూ ప్రధాని మోదీ మాట్లాడుతున్న పలు వీడియోలు సోషల్ మీడియాలో వైరల్ అవుతున్నాయి (ఇక్కడ, ఇక్కడ, & ఇక్కడ). ఈ వీడియోలలో ప్రధాని మో",
+   "date": "2025-11-24",
+   "link": "https://factly.in/telugu-the-government-of-india-has-not-launched-any-free-electric-cycle-scheme/",
+   "lang": "indic"
+  },
+  {
+   "id": "f057",
+   "site": "factly",
+   "title": "ప్రధాని నరేంద్ర మోదీ ఉచిత బైక్ పథకాన్ని ప్రకటించలేదు; ఈ వైరల్ వీడియో ఫేక్",
+   "excerpt": "ప్రధానమంత్రి నరేంద్ర మోదీ ఉచిత స్ప్లెండర్ బైక్ (Splendor Bike) పథకాన్ని ప్రకటించారు అని చెప్తూ ఉన్న పోస్ట్ ఒకటి సోషల్ మీడియాలో వైరల్ అవుతోంది. ఇందుకు మద్దతుగా ప్రధాని మోదీ వీడియో ఒకటి జత చేసి షేర్ చేస్తున్నారు. ఈ వీడియోల",
+   "date": "2025-11-05",
+   "link": "https://factly.in/telugu-pm-modi-did-not-announce-a-free-bike-scheme-the-viral-video-is-fake/",
+   "lang": "indic"
+  },
+  {
+   "id": "f058",
+   "site": "factly",
+   "title": "ఇండియా ఫ్రీ ల్యాప్‌టాప్ స్కీమ్ 2026 ద్వారా కేంద్ర ప్రభుత్వం ఉచిత ల్యాప్‌టాప్‌లను అందించడం లేదు, ఈ వైరల్ లింక్ ఫేక్",
+   "excerpt": "కేంద్ర ప్రభుత్వం ‘ఇండియా ఫ్రీ ల్యాప్‌టాప్ స్కీమ్ 2026 ‘పేరుతో ఉచిత ల్యాప్‌టాప్‌లు అందిస్తోంది అని క్లెయిమ్ చేస్తు ఒక వెబ్‌సైట్ లింక్‌ను సోషల్ మీడియాలో షేర్ చేస్తున్నారు. ఇది నిజమా కాదా అని నిర్ధారించాలంటూ మా వాట్సాప్ టిప",
+   "date": "2026-01-29",
+   "link": "https://factly.in/telugu-the-central-government-is-not-providing-free-laptops-through-the-india-free-laptop-scheme-2026-this-viral-web-link-is-fake/",
+   "lang": "indic"
+  },
+  {
+   "id": "f059",
+   "site": "factly",
+   "title": "These websites offering 50 GB free data plans amid the FIFA World Cup 2022 are fraudulent",
+   "excerpt": "In the wake of the ongoing FIFA World Cup 2022 in Qatar, several websites are offering free 50 GB data plans for all mobile networks to stream the World Cup matches with no interruption. A few such websites can be seen h",
+   "date": "2022-11-23",
+   "link": "https://factly.in/these-dubious-websites-alluring-50-gb-free-data-plans-amid-the-fifa-world-cup-2022-are-fraudulent/",
+   "lang": "en"
+  },
+  {
+   "id": "f060",
+   "site": "factly",
+   "title": "There is no ‘PM Berojgaari Bhatta Yojna – 2021’ scheme providing a monthly unemployment allowance.",
+   "excerpt": "A registration link (archived) is being shared widely on social media asking people to fill up so that they can get a monthly unemployment allowance of up to Rs. 3800 (according to age) being provided by the government u",
+   "date": "2021-01-25",
+   "link": "https://factly.in/there-is-no-pm-berojgaari-bhatta-yojna2021-scheme-providing-monthly-unemployment-allowance/",
+   "lang": "en"
+  },
+  {
+   "id": "f061",
+   "site": "factly",
+   "title": "Fake messages and websites now offer non-existent smartphone employment from the Government",
+   "excerpt": "A message is being shared on social media with a claim that the government is going to provide employment to people with smartphones, on the occasion of Navaratri as unemployment is rising in the country. It is being cla",
+   "date": "2020-10-13",
+   "link": "https://factly.in/fake-messages-and-websites-now-offer-non-existent-smartphone-employment-from-the-government/",
+   "lang": "en"
+  },
+  {
+   "id": "f062",
+   "site": "factly",
+   "title": "ప్రభుత్వం ఉచితంగా స్మార్ట్ ఫోన్లు, లాప్ టాప్లు, స్కాలర్షిప్ లు అందిస్తున్నట్టు చెప్తున్న ఫేక్ వెబ్ సైట్లకు దూరంగా ఉండండి.",
+   "excerpt": "పోస్ట్ లో ఇచ్చిన రిజిస్ట్రేషన్ లింక్ లో తమ వివరాలు ఇవ్వడం ద్వారా ప్రభుత్వం నుండి ఉచితంగా లాప్ టాప్ పొందవచ్చని ఒక మెసేజ్ ని సోషల్ మీడియాలో చాలా మంది షేర్ చేస్తున్నారు. కోవిడ్-19 కారణంగా పాఠశాలలు, కాలేజీలు మూసి ఉండడంతో విద",
+   "date": "2020-09-24",
+   "link": "https://factly.in/telugu-government-is-not-distributing-free-laptops-smartphones-dont-register-on-unknown-links/",
+   "lang": "indic"
+  },
+  {
+   "id": "f063",
+   "site": "factly",
+   "title": "ఆంధ్రప్రదేశ్ సీఎం చంద్రబాబు నాయుడు అందరికీ 3 నెలల మొబైల్ రీఛార్జ్ ఉచితంగా అందించడం లేదు; ఈ వైరల్ మెసేజ్ ఫేక్",
+   "excerpt": "“2025 నూతన సంవత్సరం సందర్భంగా ఆంధ్రప్రదేశ్ సీఎం నారా చంద్రబాబు నాయుడు ప్రతి ఒక్కరికీ 3 నెలల రీఛార్జ్‌‌ ₹749 పూర్తిగా ఉచితంగా ఇస్తున్నారు” అని చెప్తూ ఉన్న పోస్ట్ ఒకటి సోషల్ మీడియాలో వైరల్ అవుతోంది (ఇక్కడ, ఇక్కడ, & ఇక్కడ).",
+   "date": "2025-01-15",
+   "link": "https://factly.in/telugu-this-viral-message-claiming-that-ap-cm-chandrababu-naidu-is-offering-3-months-of-free-mobile-recharge-to-everyone-on-the-occasion-of-the-2025-new-year-is-fake/",
+   "lang": "indic"
+  },
+  {
+   "id": "f064",
+   "site": "factly",
+   "title": "TRAI Is Not Offering Free Mobile Recharges: Stay Cautious of Fraudulent Messages",
+   "excerpt": "A social media post accompanying the web address of the TRAI portal is doing rounds, suggesting that TRAI is offering free mobile recharge and urging the public to take advantage of the same. The post includes a link to ",
+   "date": "2024-07-23",
+   "link": "https://factly.in/trai-is-not-offering-free-mobile-recharges-stay-cautious-of-fraudulent-messages/",
+   "lang": "en"
+  },
+  {
+   "id": "f065",
+   "site": "factly",
+   "title": "These links sent via SMS and WhatsApp asking for payment of pending traffic challan are fake and fraudulent",
+   "excerpt": "Traffic challan links (here, here, here, and here) are being circulated on instant messaging platforms such as WhatsApp and through SMS. These messages appear like official traffic police notifications and claim that a t",
+   "date": "2026-01-12",
+   "link": "https://factly.in/pending-traffic-challan-links-sent-via-sms-and-whatsapp-are-fake-and-fraudulent/",
+   "lang": "en"
+  },
+  {
+   "id": "f066",
+   "site": "factly",
+   "title": "Deepfake visuals are being falsely shared as Gautam Adani promoting a highly profitable investment scheme",
+   "excerpt": "A video (here, here) showing Indian industrialist and billionaire Gautam Adani promoting an investment scheme is being widely shared on social media. The video purportedly shows Adani urging Indian citizens to invest ₹21",
+   "date": "2025-07-10",
+   "link": "https://factly.in/deepfake-visuals-are-being-falsely-shared-as-gautam-adani-promoting-a-highly-profitable-investment-scheme/",
+   "lang": "en"
+  },
+  {
+   "id": "f067",
+   "site": "factly",
+   "title": "An AI-generated video is falsely shared as visuals of PM Modi and Shah Rukh Khan promoting a Crypto trading scheme",
+   "excerpt": "A video that appears like a news clip is being widely shared on social media. In the video, we can see Bollywood actor Shah Rukh Khan (SRK) talk about a passive income platform developed by Mukesh Ambani, which is allege",
+   "date": "2025-06-06",
+   "link": "https://factly.in/an-ai-generated-video-is-falsely-shared-as-visuals-of-pm-modi-and-shah-rukh-khan-promoting-a-crypto-trading-scheme/",
+   "lang": "en"
+  },
+  {
+   "id": "f068",
+   "site": "factly",
+   "title": "Deepfake videos falsely shared as Modi, President Murmu, and others promoting investment schemes",
+   "excerpt": "Multiple videos (here, here, and here) featuring prominent personalities such as the President of India, Droupadi Murmu, Prime Minister Narendra Modi, Union Finance Minister Nirmala Sitharaman, Reliance Industries Chairm",
+   "date": "2025-04-02",
+   "link": "https://factly.in/deepfake-videos-falsely-shared-as-modi-president-murmu-and-others-promoting-investment-schemes/",
+   "lang": "en"
+  },
+  {
+   "id": "f069",
+   "site": "factly",
+   "title": "A digitally edited video of a UPI advertisement featuring Pankaj Tripathi is falsely shared as him mocking BJP",
+   "excerpt": "A video going viral on social media (here, here, and here) features actor Pankaj Tripathi portraying a peanut seller who is allegedly mocking the Bhartiya Janata Party (BJP). The video shows him criticising their campaig",
+   "date": "2024-12-06",
+   "link": "https://factly.in/a-digitally-edited-video-of-a-upi-advertisement-featuring-pankaj-tripathi-is-falsely-shared-as-he-is-mocking-bjp/",
+   "lang": "en"
+  },
+  {
+   "id": "f070",
+   "site": "factly",
+   "title": "Deepfake video shared as Nirmala Sitharaman and Shaktikanta Das endorsing a hyper-profitable investment project",
+   "excerpt": "A video featuring Indian Finance Minister Nirmala Sitharaman and RBI Governor Shaktikanta Das promoting the Government’s ‘income-generating platform’ is being widely shared on social media. The video purportedly shows th",
+   "date": "2024-11-20",
+   "link": "https://factly.in/deepfake-video-shared-as-nirmala-sitharaman-and-shaktikanta-das-endorsing-a-hyper-profitable-investment-project/",
+   "lang": "en"
+  },
+  {
+   "id": "f071",
+   "site": "factly",
+   "title": "Explainer: Government Launches ‘Chakshu’ to Report SMS, Call or WhatsApp Messages Attempting to Commit Fraud",
+   "excerpt": "With the penetration of smartphones and increasingly sophisticated scam techniques, phone fraud is now one of the most common types of financial crime. The government has now launched Chakshu that allows citizens to repo",
+   "date": "2024-07-30",
+   "link": "https://factly.in/explainer-government-launches-chakshu-to-report-sms-call-or-whatsapp-messages-attempting-to-commit-fraud/",
+   "lang": "en"
+  },
+  {
+   "id": "f072",
+   "site": "factly",
+   "title": "The viral message about KYC suspension attributed to BSNL is fake",
+   "excerpt": "A social media post containing a notice purportedly from BSNL, stating that TRAI has suspended customers’ SIM KYC and that their SIM cards will be blocked within 24 hours, is being shared widely. The notice also provides",
+   "date": "2024-08-01",
+   "link": "https://factly.in/the-viral-message-about-kyc-suspension-attributed-to-bsnl-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f073",
+   "site": "factly",
+   "title": "Messages offering 25 lakh rupees lottery prize from KBC are fraudulent",
+   "excerpt": "Update (11 July 2022): Another similar message promising 25 lakh lottery prize money to WhatsApp users is also being widely shared. In order to avail the prize money, the message insists on communicating only through Wha",
+   "date": "2022-07-11",
+   "link": "https://factly.in/messages-offering-25-lakh-rupees-lottery-prize-from-kbc-are-fraudulent/",
+   "lang": "en"
+  },
+  {
+   "id": "f074",
+   "site": "factly",
+   "title": "This message about KBC and Reliance Jio jointly offering a lottery worth 25 lakh rupees is fake",
+   "excerpt": "A message is being widely shared on social media claiming that KBC-Jio Department is organizing a lottery of 25 lakh rupees. Let us fact-check the claim made in the post. Claim: KBC and Reliance Jio offers 25 lakh rupees",
+   "date": "2021-12-06",
+   "link": "https://factly.in/this-message-about-kbc-and-reliance-jio-jointly-offering-a-lottery-worth-25-lakh-rupees-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f075",
+   "site": "factly",
+   "title": "Fake website falsely claims that workers will receive benefits of Rs. 80,000 from EPFO",
+   "excerpt": "A post with a website link is being widely shared on social media with a claim that workers who worked between 1990 and 2019 and find their name in the list on the website are eligible for benefits of Rs. 80,000 by Emplo",
+   "date": "2019-10-31",
+   "link": "https://factly.in/fake-website-falsely-claims-that-workers-will-receive-benefits-of-rs-80000-from-epfo/",
+   "lang": "en"
+  },
+  {
+   "id": "f076",
+   "site": "factly",
+   "title": "Why India’s Banking Fraud Amounts Rose Despite Fewer Incidents",
+   "excerpt": "TL;DR India reported fewer banking fraud cases in 2024–25 than in the previous year, but the total money involved rose sharply. The number of frauds fell from about 36,000 in 2023–24 to nearly 24,000 in 2024–25, a declin",
+   "date": "2026-01-06",
+   "link": "https://factly.in/why-indias-banking-fraud-amounts-rose-despite-fewer-incidents/",
+   "lang": "en"
+  },
+  {
+   "id": "f077",
+   "site": "factly",
+   "title": "Review: Supreme Court Rules that Pension is a Constitutional Right & Can’t be Reduced Without a Proper Procedure",
+   "excerpt": "In this edition of court judgements review, we look into the Supreme Court’s judgement on Pension as a Constitutional Right, and on false cases on in-laws, Allahabad High Court’s remarks on technology and adolescence, Gu",
+   "date": "2025-07-30",
+   "link": "https://factly.in/review-supreme-court-rules-that-pension-is-a-constitutional-right-cant-be-reduced-without-a-proper-procedure/",
+   "lang": "en"
+  },
+  {
+   "id": "f078",
+   "site": "factly",
+   "title": "Another dubious website revives the old false claim of government providing relief fund to each citizen",
+   "excerpt": "Update (25 May 2022):Another message is being shared claiming that the government is providing a financial benefit of Rs. 30,628 to citizens of the country due to the surge in prices. The post shares a link where one can",
+   "date": "2022-05-25",
+   "link": "https://factly.in/another-dubious-website-revives-the-old-false-claim-of-%e2%82%b9-5000-relief-fund-to-each-citizen/",
+   "lang": "en"
+  },
+  {
+   "id": "f079",
+   "site": "factly",
+   "title": "Fraudulent websites in the name of ‘SBI’ and ‘Amul’ claim to gift money on their anniversary",
+   "excerpt": "These purported online websites (here and here) of State Bank of India (SBI) and Amul are conducting online contests claiming to offer 50,000 rupees and 6,000 rupees each, on their 200th and 75th anniversary respectively",
+   "date": "2021-10-11",
+   "link": "https://factly.in/fraudulent-websites-in-the-name-of-sbi-and-amul-claim-to-gift-money-on-their-anniversary/",
+   "lang": "en"
+  },
+  {
+   "id": "f080",
+   "site": "factly",
+   "title": "Website offering free gift cards on 20th anniversary of D-Mart is fake",
+   "excerpt": "A post that shares the link of a website that claims to be offering free gifts by D-Mart as the organisation is celebrating its 20th anniversary, is being widely shared across social media platforms. Through this article",
+   "date": "2021-08-23",
+   "link": "https://factly.in/website-offering-free-gift-cards-on-20th-anniversary-of-d-mart-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f081",
+   "site": "factly",
+   "title": "There is no scheme with the name ‘PM Kisan Tractor Yojana’",
+   "excerpt": "A post claiming that the central government is providing tractors to farmers with 50% subsidy through the ‘PM Kisan Tractor Yojana’ is being widely shared on social media. A video explaining the scheme is also shared in ",
+   "date": "2020-08-22",
+   "link": "https://factly.in/there-is-no-such-scheme-called-pm-kisan-tractor-yojana/",
+   "lang": "en"
+  },
+  {
+   "id": "f082",
+   "site": "factly",
+   "title": "This Viral Govt Order Announcing ₹10–₹12.50 Fuel Price Hike Is Fake",
+   "excerpt": "An order (here & here) dated 29 April 2026, allegedly issued by the Ministry of Petroleum and Natural Gas, claims that petrol and diesel prices have been increased by ₹10 and ₹12.50 per litre, respectively. Let’s verify ",
+   "date": "2026-04-30",
+   "link": "https://factly.in/this-viral-govt-order-announcing-%e2%82%b910-%e2%82%b912-50-fuel-price-hike-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f083",
+   "site": "factly",
+   "title": "Government of India Has Not Declared 06 June 2025 (Friday) a Public Holiday; Viral Post is Fake",
+   "excerpt": "A post (here, here, and here) is being widely shared on social media, claiming that the Government of India has declared 06 June 2025 (Friday) as a national public holiday, resulting in the closure of banks, schools, and",
+   "date": "2025-06-05",
+   "link": "https://factly.in/government-of-india-has-not-declared-06-june-2025-friday-a-public-holiday-viral-post-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f084",
+   "site": "factly",
+   "title": "These social media posts on free giveaways of damaged goods for commenting below them are fake",
+   "excerpt": "Update (14 March 2023): Sharing a picture of American television host Oprah Winfrey with her partner Stedman Graham, a post is being circulated on social media claiming that the couple is giving away 300 Honda civic cars",
+   "date": "2023-03-14",
+   "link": "https://factly.in/the-palam-metro-station-in-new-delhi-did-not-make-any-announcement-about-the-donation-of-minorly-damaged-refrigerators-and-ovens/",
+   "lang": "en"
+  },
+  {
+   "id": "f085",
+   "site": "factly",
+   "title": "Edited video falsely shared as Alia Bhatt endorsing Priyanka Gandhi’s manifesto promise to distribute free scooters",
+   "excerpt": "A video is being shared on social media claiming it as visuals of Bollywood actor Alia Bhatt endorsing Congress National General Secretary Priyanka Gandhi’s new manifesto promise to distribute free scooters to girls in U",
+   "date": "2021-10-27",
+   "link": "https://factly.in/edited-video-falsely-shared-as-alia-bhatt-endorsing-priyanka-gandhis-manifesto-promise-to-distribute-free-scooters/",
+   "lang": "en"
+  },
+  {
+   "id": "f086",
+   "site": "factly",
+   "title": "Viral document claiming that the government has relaunched the Agnipath scheme as the Sainik Samman scheme with multiple changes is fake",
+   "excerpt": "A post accompanying a document allegedly claiming that the government has relaunched the Agnipath scheme as the Sainik Samman scheme with multiple changes is being widely shared across social media platforms (here, here,",
+   "date": "2024-06-18",
+   "link": "https://factly.in/viral-document-claiming-that-the-government-has-relaunched-the-agnipath-scheme-as-the-sainik-saman-scheme-with-multiple-changes-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f087",
+   "site": "factly",
+   "title": "Data: While Amount Involved in ‘Advances’ Related Banking Frauds Decreases, Those Involved in ‘Card/Internet’ Increases",
+   "excerpt": "The Report on ‘Trend and Progress of Banking in India 2022-23’ is an annual performance report released by the RBI that offers a comprehensive analysis of the Indian banking sector, covering SCBs, NBFCs among others. The",
+   "date": "2024-03-04",
+   "link": "https://factly.in/data-while-amount-involved-in-advances-related-banking-frauds-decreases-those-involved-in-card-internet-increases/",
+   "lang": "en"
+  },
+  {
+   "id": "f088",
+   "site": "factly",
+   "title": "The Gramin Rojgar Kalyan Sansthan (grks.org) website offering jobs is a fake one",
+   "excerpt": "A Facebook post displaying the multiple job vacancies on the website -‘www.grks.org‘, is being widely shared on social media claiming that the ‘Gramin Rojgar Kalyan Sansthan’ is a government organisation. Let’s verify th",
+   "date": "2022-12-08",
+   "link": "https://factly.in/the-gramin-rojgar-kalyan-sansthan-grks-org-website-offering-jobs-is-a-fake-one/",
+   "lang": "en"
+  },
+  {
+   "id": "f089",
+   "site": "factly",
+   "title": "These Social Media posts and Websites offering Nataraj pencil/pen packing jobs are fraudulent",
+   "excerpt": "A post is being circulated on social media claiming that the Nataraj manufacturing company is offering pencil or pen packing jobs for work from home, with a salary of Rs. 30,000 per month. A purported website of Nataraj ",
+   "date": "2022-12-05",
+   "link": "https://factly.in/social-media-posts-and-websites-alluring-nataraj-pencil-pen-packing-jobs-are-fraudulent/",
+   "lang": "en"
+  },
+  {
+   "id": "f090",
+   "site": "factly",
+   "title": "There is no such scheme called ‘Ek Parivar Ek Naukri’ providing one job to every family pan India",
+   "excerpt": "A post with a video claiming that ‘Ek Parivar Ek Naukri Yojana’ is being implemented in Sikkim and that it is going to be implemented pan India is being shared on social media. The video also explains the details and app",
+   "date": "2020-11-10",
+   "link": "https://factly.in/there-is-no-such-scheme-called-ek-parivar-ek-naukari-providing-one-job-to-one-family-pan-india/",
+   "lang": "en"
+  },
+  {
+   "id": "f091",
+   "site": "factly",
+   "title": "‘Urbancroptc.org’ is a dubious organization and the ‘central government job offers’ from them are fake",
+   "excerpt": "A screenshot of an offer letter from ‘Urbancroptc.org’ was received on FACTLY’s WhatsApp helpline number. The sender asked us to check the authenticity of the letter as they were issuing the job offers in the name of Agr",
+   "date": "2019-09-05",
+   "link": "https://factly.in/urbancroptc-org-is-a-dubious-organization-and-the-central-government-job-offers-from-them-are-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f092",
+   "site": "factly",
+   "title": "South Central Coalfields Limited (SCCLCIL) Recruitment notification offering 88,585 jobs is fake",
+   "excerpt": "A job notification is being shared widely on social media with a claim that South Central Coalfields Limited (SCCLCIL), a subsidiary of Coal India Limited, has announced recruitment for 88,585 vacancies. Let’s try to fin",
+   "date": "2019-08-20",
+   "link": "https://factly.in/south-central-coalfields-limited-scclcil-recruitment-notification-offering-88585-jobs-is-fake/",
+   "lang": "en"
+  },
+  {
+   "id": "f093",
+   "site": "factly",
+   "title": "Rs 500/- denomination banknotes with a ‘star’ mark in the number panel are legal tender & valid",
+   "excerpt": "Update (28 July 2023): As the message that Rs. 500 notes with a ‘star’ mark in the number panel are fake went recently viral again, RBI through a press release on 27 July 2023 has clarified that a banknote with a Star (*",
+   "date": "2023-04-24",
+   "link": "https://factly.in/rs-500-denomination-banknotes-with-a-star-mark-in-the-number-panel-are-legal-tender-valid/",
+   "lang": "en"
+  },
+  {
+   "id": "f094",
+   "site": "factly",
+   "title": "RBI did not issue any new guidelines to banks to treat scribbled notes as invalid",
+   "excerpt": "A post is being shared on social media claiming that the Reserve Bank of India (RBI) has issued new guidelines to banks to treat new bank notes with writings on them as invalid. This post claims that any writings on curr",
+   "date": "2023-01-12",
+   "link": "https://factly.in/rbi-did-not-issue-any-new-guidelines-to-banks-to-treat-scribbled-notes-as-invalid/",
+   "lang": "en"
+  },
+  {
+   "id": "f095",
+   "site": "factly",
+   "title": "Fake notice claims that NPR document is mandatory to withdraw money from banks starting 01 April 2020",
+   "excerpt": "The photo of a notice is being shared widely on social media that NPR (National Population Register) document needs to be mandatorily submitted in banks. The post also claims that if the document is not submitted, the ba",
+   "date": "2020-03-12",
+   "link": "https://factly.in/fake-notice-claims-that-npr-document-is-mandatory-to-withdraw-money-from-banks-starting-01-april-2020/",
+   "lang": "en"
+  },
+  {
+   "id": "f096",
+   "site": "factly",
+   "title": "Review: Kerala HC Rules That Giving Occasional Hand Loans Doesn’t Qualify as Money Lending Business",
+   "excerpt": "In this edition of the Court judgments review, we look at SC’s order ruling that the doctor and hospital are liable for medical negligence for conducting the surgery on the wrong foot of a patient, Bombay HC’s ruling tha",
+   "date": "2024-12-11",
+   "link": "https://factly.in/review-kerala-hc-rules-that-giving-occasional-hand-loans-dont-qualify-as-money-lending-business/",
+   "lang": "en"
+  },
+  {
+   "id": "f097",
+   "site": "factly",
+   "title": "There is no ‘Pradhan Mantri Solar Panel Yojana’ scheme providing free solar panels",
+   "excerpt": "A post with a link claiming to be that of PM free solar panel scheme is doing rounds on social media. Through this article let’s fact-check the claim made in the post. Claim: Free solar panels are provided by the governm",
+   "date": "2020-09-22",
+   "link": "https://factly.in/there-is-no-pradhan-mantri-solar-panel-yojana-scheme-providing-free-solar-panels/",
+   "lang": "en"
+  },
+  {
+   "id": "f098",
+   "site": "factly",
+   "title": "Fact Checking Government claims about Pradhan Mantri Krishi Sinchai Yojana",
+   "excerpt": "The BJP government has uploaded an infographic on their 48-months portal that makes five claims about the Pradhan Mantri Krishi Sinchai Yojana (PMKSY). This article is a fact check of the claims. [orc] The BJP government",
+   "date": "2019-02-23",
+   "link": "https://factly.in/fact-checking-government-claims-about-pradhan-mantri-krishi-sinchai-yojana/",
+   "lang": "en"
+  },
+  {
+   "id": "f099",
+   "site": "factly",
+   "title": "The ‘Laila Rao’ alluring investment scheme offering high profits to women through social media is a financial scam",
+   "excerpt": "A video shared on a Facebook account under the name ‘Laila Rao’ claims that Laila Rao is assisting women in achieving financial independence by facilitating the growth of their capital through her investment project. The",
+   "date": "2023-12-04",
+   "link": "https://factly.in/the-laila-rao-alluring-investment-scheme-offering-high-profits-to-women-through-social-media-is-a-financial-scam/",
+   "lang": "en"
+  },
+  {
+   "id": "f100",
+   "site": "factly",
+   "title": "A fraudulent web link is being shared in the guise of an Aaj Tak news report on Penirun capsule",
+   "excerpt": "A link is being shared on social media which redirects to an alleged Aaj Tak news article on the Penirun capsule, touted as a solution for erectile dysfunction. Let’s verify this through this article. Claim: Aaj Tak news",
+   "date": "2022-10-07",
+   "link": "https://factly.in/a-fraudulent-web-link-is-being-shared-in-the-guise-of-an-aaj-tak-news-report-on-penirun-capsule/",
+   "lang": "en"
+  }
+ ]
+}

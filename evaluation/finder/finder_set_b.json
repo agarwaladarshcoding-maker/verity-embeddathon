@@ -1,0 +1,346 @@
+[
+ {
+  "lang": "en",
+  "text": "My husband is a daily wage labourer and we have no savings for old age",
+  "accept": [
+   "pm-sym",
+   "apy",
+   "e-shram",
+   "nsap-ignoaps"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want to open a bank account for my family but I have no money to keep as balance",
+  "accept": [
+   "pmjdy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I own a small farm and want a cheap loan to buy a tractor",
+  "accept": [
+   "kcc",
+   "pmmy",
+   "agri-infra-fund",
+   "ky-smsp"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "How can a poor household get a toilet and a pucca house built",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "svc-pmay"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "Insurance for my family if I die suddenly, I cannot pay much",
+  "accept": [
+   "pmjjby",
+   "pmsby",
+   "aaby"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a street vendor and the pandemic ruined my business",
+  "accept": [
+   "pm-svanidhi",
+   "pmmy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "Government support for a girl child born in a poor family",
+  "accept": [
+   "sukanya",
+   "beti-bachao",
+   "cmkuy",
+   "ksy",
+   "abhb",
+   "dlbs"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a tribal and want a house and basic facilities",
+  "accept": [
+   "pm-janman",
+   "pmjvm",
+   "pmay-g"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want a job under apprenticeship after 12th pass",
+  "accept": [
+   "naps",
+   "pmkvy-sp",
+   "pmvbry"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I need a loan for my dairy farm with two cows",
+  "accept": [
+   "kcc",
+   "pmmy",
+   "eebdrp",
+   "ppe",
+   "pmegp"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "Free ration for poor families every month",
+  "accept": [
+   "pm-gkay",
+   "nfsmcss"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a student going abroad for masters and need funding",
+  "accept": [
+   "nos-swd",
+   "ppma",
+   "els",
+   "pmyasasvipmsobcebcdnts"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a woman entrepreneur and want a business loan",
+  "accept": [
+   "pmmy",
+   "sui",
+   "pmegp",
+   "lakhpati-didi",
+   "vcf-sc"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "खेती के लिए ट्रैक्टर खरीदना है, सस्ता कर्ज कहाँ मिलेगा",
+  "accept": [
+   "kcc",
+   "pmmy",
+   "agri-infra-fund",
+   "ky-smsp"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "मेरे पास कोई बैंक खाता नहीं है, खाता खुलवाना है",
+  "accept": [
+   "pmjdy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "बिजली का बिल कम करना है, छत पर सोलर लगवाना है",
+  "accept": [
+   "pmsgmb",
+   "pm-kusum"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "गर्भवती महिला को सरकार से पैसे कैसे मिलते हैं",
+  "accept": [
+   "pmmvy",
+   "jsy1",
+   "suman"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "बुढ़ापे के लिए हर महीने पेंशन चाहिए, मजदूर हूँ",
+  "accept": [
+   "apy",
+   "pm-sym",
+   "nsap-ignoaps",
+   "e-shram"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "बच्चों को मुफ्त खाना स्कूल में मिलता है क्या",
+  "accept": [
+   "pm-poshan"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "कारीगर हूँ, औज़ार और प्रशिक्षण के लिए मदद चाहिए",
+  "accept": [
+   "pmv",
+   "pm-daksh",
+   "pmkvy-sp"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "kisan ke liye har saal sarkar kitna paisa deti hai",
+  "accept": [
+   "pm-kisan"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "meri beti 5 saal ki hai uske naam pe account kholna hai",
+  "accept": [
+   "sukanya"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "operation ke liye 5 lakh tak ka kharcha sarkar uthati hai kya",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "hmdg",
+   "affdf-serious-disease-treatment"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "mujhe apna bijli ka kaam shuru karna hai, loan chahiye",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "pm-lvm"
+  ]
+ },
+ {
+  "lang": "bn",
+  "text": "আমার বৃদ্ধ মায়ের জন্য পেনশন দরকার",
+  "accept": [
+   "nsap-ignoaps",
+   "scss",
+   "pm-sym",
+   "apy"
+  ]
+ },
+ {
+  "lang": "bn",
+  "text": "বিনামূল্যে চিকিৎসার কার্ড কীভাবে পাব",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "nhis"
+  ]
+ },
+ {
+  "lang": "ta",
+  "text": "எனக்கு தொழில் தொடங்க கடன் வேண்டும்",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "sui",
+   "pm-lvm"
+  ]
+ },
+ {
+  "lang": "ta",
+  "text": "முதியோர் ஓய்வூதியம் பெற என்ன செய்ய வேண்டும்",
+  "accept": [
+   "nsap-ignoaps",
+   "scss",
+   "apy",
+   "pm-sym"
+  ]
+ },
+ {
+  "lang": "te",
+  "text": "నాకు ఇల్లు కట్టుకోవడానికి సహాయం కావాలి",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "svc-pmay"
+  ]
+ },
+ {
+  "lang": "te",
+  "text": "రైతు బీమా పంట నష్టం పరిహారం",
+  "accept": [
+   "pmfby"
+  ]
+ },
+ {
+  "lang": "mr",
+  "text": "मला लघुउद्योगासाठी कर्ज हवे आहे",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "pm-lvm",
+   "sui"
+  ]
+ },
+ {
+  "lang": "mr",
+  "text": "गर्भवती महिलांना सरकारी मदत",
+  "accept": [
+   "pmmvy",
+   "jsy1",
+   "suman"
+  ]
+ },
+ {
+  "lang": "gu",
+  "text": "મને વૃદ્ધાવસ્થા પેન્શન જોઈએ છે",
+  "accept": [
+   "nsap-ignoaps",
+   "scss",
+   "apy",
+   "pm-sym"
+  ]
+ },
+ {
+  "lang": "kn",
+  "text": "ನನ್ನ ಮಗಳ ಶಿಕ್ಷಣಕ್ಕೆ ಉಳಿತಾಯ ಮಾಡಬೇಕು",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "ml",
+  "text": "എനിക്ക് സ്വന്തമായി വീട് വയ്ക്കാൻ സഹായം വേണം",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "svc-pmay"
+  ]
+ },
+ {
+  "lang": "pa",
+  "text": "ਮੈਨੂੰ ਖੇਤੀ ਲਈ ਕਰਜ਼ਾ ਚਾਹੀਦਾ ਹੈ",
+  "accept": [
+   "kcc",
+   "pmmy",
+   "ky-smsp",
+   "agri-infra-fund"
+  ]
+ },
+ {
+  "lang": "or",
+  "text": "ମୋତେ ମୁଦ୍ରା ଋଣ ବିଷୟରେ ଜାଣିବାକୁ ଅଛି",
+  "accept": [
+   "pmmy"
+  ]
+ },
+ {
+  "lang": "ur",
+  "text": "مجھے علاج کے لیے مدد چاہیے",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "hmdg",
+   "nhis"
+  ]
+ }
+]

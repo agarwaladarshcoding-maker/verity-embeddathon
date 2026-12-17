@@ -1,0 +1,450 @@
+[
+ {
+  "lang": "en",
+  "text": "I am a small farmer with two acres and need money for seeds and fertiliser",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a widow with two young children and no income",
+  "accept": [
+   "ignwps",
+   "nsap-ignoaps",
+   "spy",
+   "pmmvy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want to save for my daughter's education and marriage",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want to start a small tailoring shop and need a loan without collateral",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "sui",
+   "pm-lvm"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "My family cannot afford hospital treatment, we need health insurance",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "pm-jay-vay-vandana",
+   "nhis",
+   "hmdg"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I sell vegetables from a cart and need working capital",
+  "accept": [
+   "pm-svanidhi",
+   "pmmy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "There is no work in my village, I need guaranteed wages",
+  "accept": [
+   "mgnrega",
+   "ddugku"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I cook on firewood and want a free gas connection",
+  "accept": [
+   "pmuy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am 65 and have no pension",
+  "accept": [
+   "nsap-ignoaps",
+   "pmkmdy",
+   "apy",
+   "pm-sym",
+   "scss"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "My son is from a scheduled caste and needs a scholarship for college",
+  "accept": [
+   "pmsfss",
+   "pre-st",
+   "nsp",
+   "csss-cus",
+   "tce-sc",
+   "shreyas"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want solar panels on my roof to cut the electricity bill",
+  "accept": [
+   "pmsgmb",
+   "pm-kusum"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am part of a women self help group and want to earn more",
+  "accept": [
+   "lakhpati-didi",
+   "day-nrlm"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a fisherman and need a boat and nets",
+  "accept": [
+   "pmmsy"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "My crop was destroyed by unseasonal rain, is there insurance",
+  "accept": [
+   "pmfby",
+   "pm-kisan"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am a carpenter and want training and tools",
+  "accept": [
+   "pmv",
+   "pmkvy-sp",
+   "pm-daksh"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I lost my job and want to learn a new skill",
+  "accept": [
+   "pmkvy-sp",
+   "pm-daksh",
+   "ddugku",
+   "naps",
+   "pmvbry"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I have a disability and need monthly support",
+  "accept": [
+   "igndps",
+   "sadppfaa",
+   "nhis"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I am pregnant and need financial help for delivery",
+  "accept": [
+   "pmmvy",
+   "jsy1",
+   "suman"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I want to build a pucca house, my house is a hut",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "svc-pmay"
+  ]
+ },
+ {
+  "lang": "en",
+  "text": "I run a startup and need seed funding",
+  "accept": [
+   "sisfs-fs",
+   "cgss",
+   "sui",
+   "vcf-sc"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "मैं गरीब किसान हूँ, खेती के लिए पैसे चाहिए",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "मेरे पति की मौत हो गई, दो बच्चे हैं, कोई कमाई नहीं",
+  "accept": [
+   "ignwps",
+   "nsap-ignoaps",
+   "spy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "बेटी की पढ़ाई और शादी के लिए बचत करनी है",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "छोटी दुकान खोलने के लिए बिना गारंटी का लोन चाहिए",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "pm-lvm",
+   "sui"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "इलाज के लिए पैसे नहीं हैं, अस्पताल का खर्च कैसे उठाएँ",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "hmdg",
+   "nhis"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "ठेले पर सब्ज़ी बेचता हूँ, कारोबार के लिए कर्ज चाहिए",
+  "accept": [
+   "pm-svanidhi",
+   "pmmy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "गाँव में काम नहीं मिल रहा, रोज़गार चाहिए",
+  "accept": [
+   "mgnrega",
+   "ddugku"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "बुजुर्ग माँ को पेंशन दिलानी है",
+  "accept": [
+   "nsap-ignoaps",
+   "scss",
+   "apy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "गैस सिलेंडर कनेक्शन मुफ्त में चाहिए",
+  "accept": [
+   "pmuy"
+  ]
+ },
+ {
+  "lang": "hi",
+  "text": "मुझे दिव्यांग पेंशन के बारे में बताओ",
+  "accept": [
+   "igndps",
+   "sadppfaa"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "mere paas khet hai aur fasal kharab ho gayi, bima milega kya",
+  "accept": [
+   "pmfby",
+   "pm-kisan"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "ghar banane ke liye sarkar se paisa chahiye gaon mein",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "svc-pmay"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "ladki ke liye bachat yojana batao",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "mujhe business ke liye loan chahiye bina collateral ke",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "pm-lvm",
+   "sui"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "garib parivar ka free ilaaj kahan hota hai",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "nhis"
+  ]
+ },
+ {
+  "lang": "hinglish",
+  "text": "student ke liye scholarship chahiye OBC category",
+  "accept": [
+   "nsp",
+   "pmyasasvipmsobcebcdnts",
+   "pmsfss",
+   "csss-cus"
+  ]
+ },
+ {
+  "lang": "bn",
+  "text": "আমি ছোট কৃষক, চাষের জন্য সাহায্য দরকার",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "bn",
+  "text": "আমার মেয়ের পড়াশোনার জন্য সঞ্চয় করতে চাই",
+  "accept": [
+   "sukanya",
+   "beti-bachao",
+   "wbkanyashree"
+  ]
+ },
+ {
+  "lang": "ta",
+  "text": "நான் ஒரு சிறு விவசாயி, விதை வாங்க பணம் வேண்டும்",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "ta",
+  "text": "என் மகளின் படிப்புக்காக சேமிக்க வேண்டும்",
+  "accept": [
+   "sukanya",
+   "beti-bachao",
+   "wbkanyashree",
+   "pudhumai-penn-scheme"
+  ]
+ },
+ {
+  "lang": "te",
+  "text": "నేను చిన్న రైతును, పంట పెట్టుబడికి డబ్బు కావాలి",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "te",
+  "text": "నా కూతురి చదువు కోసం పొదుపు చేయాలి",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "mr",
+  "text": "मी लहान शेतकरी आहे, शेतीसाठी पैसे हवेत",
+  "accept": [
+   "pm-kisan",
+   "kcc",
+   "pmkmdy"
+  ]
+ },
+ {
+  "lang": "mr",
+  "text": "मुलीच्या शिक्षणासाठी बचत करायची आहे",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "gu",
+  "text": "મારે નાની દુકાન શરૂ કરવા લોન જોઈએ છે",
+  "accept": [
+   "pmmy",
+   "pmegp",
+   "pm-lvm",
+   "sui"
+  ]
+ },
+ {
+  "lang": "kn",
+  "text": "ನನಗೆ ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಬೇಕು",
+  "accept": [
+   "pmuy"
+  ]
+ },
+ {
+  "lang": "ml",
+  "text": "എനിക്ക് ചികിത്സയ്ക്ക് സഹായം വേണം",
+  "accept": [
+   "ab-pmjay",
+   "pm-jay",
+   "hmdg",
+   "nhis",
+   "affdf-serious-disease-treatment"
+  ]
+ },
+ {
+  "lang": "pa",
+  "text": "ਮੈਂ ਬਜ਼ੁਰਗ ਹਾਂ, ਮੈਨੂੰ ਪੈਨਸ਼ਨ ਚਾਹੀਦੀ ਹੈ",
+  "accept": [
+   "nsap-ignoaps",
+   "scss",
+   "apy",
+   "pm-sym"
+  ]
+ },
+ {
+  "lang": "ur",
+  "text": "مجھے اپنی بیٹی کی تعلیم کے لیے بچت کرنی ہے",
+  "accept": [
+   "sukanya",
+   "beti-bachao"
+  ]
+ },
+ {
+  "lang": "or",
+  "text": "ମୋତେ ଘର ତିଆରି କରିବା ପାଇଁ ସାହାଯ୍ୟ ଦରକାର",
+  "accept": [
+   "pmay-g",
+   "pmay-u",
+   "subhadra"
+  ]
+ }
+]

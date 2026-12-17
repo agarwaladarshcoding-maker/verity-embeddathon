@@ -1,0 +1,933 @@
+[
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "How much money does a farmer get every year under PM Kisan?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Can a 45 year old person join Atal Pension Yojana?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "What is the minimum yearly deposit in a Sukanya Samriddhi account?",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Who is eligible for a free LPG connection under Ujjwala?",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "How do I apply for a Mudra loan for my tailoring shop?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "What documents are needed for Ayushman Bharat card?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "पीएम किसान की किस्त कितनी मिलती है और साल में कितनी बार?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "क्या अटल पेंशन योजना में 50 साल के आदमी को पेंशन मिल सकती है?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "सुकन्या समृद्धि खाता कैसे खुलवाएँ?",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "आयुष्मान भारत में 5 लाख तक का इलाज किन अस्पतालों में होता है?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "प्रधानमंत्री आवास योजना ग्रामीण में पक्का घर कैसे मिलेगा?",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "मनरेगा में साल में कितने दिन काम मिलता है?",
+  "scheme": "mgnrega"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "PM Vishwakarma mein toolkit ke liye 15000 milte hain kya, apply kaise karein?",
+  "scheme": "pmv"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Jan Dhan account kholne ke liye kaun se kagaz chahiye?",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Mujhe PM SVANidhi se thele ke liye loan chahiye, kaise milega?",
+  "scheme": "pm-svanidhi"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "PMJJBY ka premium kitna hai aur bima kitne ka hai?",
+  "scheme": "pmjjby"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "bn",
+  "text": "পিএম কিষাণ যোজনার টাকা কীভাবে পাব?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ta",
+  "text": "அடல் ஓய்வூதியத் திட்டத்தில் எப்படிச் சேருவது?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "te",
+  "text": "ప్రధానమంత్రి కిసాన్ సమ్మాన్ నిధికి ఎవరు అర్హులు?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "mr",
+  "text": "पीएम किसान योजनेसाठी अर्ज कसा करायचा?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "gu",
+  "text": "આયુષ્માન ભારત કાર્ડ કેવી રીતે બનાવવું?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "kn",
+  "text": "ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆಗೆ ಅರ್ಜಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ml",
+  "text": "പ്രധാനമന്ത്രി കിസാൻ പദ്ധതിയിൽ ആർക്കാണ് അർഹത?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "pa",
+  "text": "ਅਟਲ ਪੈਨਸ਼ਨ ਯੋਜਨਾ ਵਿੱਚ ਕਿੰਨੀ ਪੈਨਸ਼ਨ ਮਿਲਦੀ ਹੈ?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "or",
+  "text": "ପ୍ରଧାନମନ୍ତ୍ରୀ କିଷାନ ଯୋଜନାରେ କେତେ ଟଙ୍କା ମିଳେ?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "statement",
+  "lang": "en",
+  "text": "PM Kisan gives farmers 6000 rupees a year in three instalments of 2000 each, paid into the bank account.",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "statement",
+  "lang": "hi",
+  "text": "अटल पेंशन योजना में 60 साल के बाद 1000 से 5000 रुपये महीना पेंशन मिलती है।",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "statement",
+  "lang": "en",
+  "text": "The official PM Kisan website is pmkisan.gov.in and there is no fee to register.",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "PM Kisan mein ab har saal 24000 rupaye milenge, sarkar ne naya order nikala hai",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "प्रधानमंत्री किसान सम्मान निधि में अब हर महीने 5000 रुपये मिलेंगे",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Under PM Kisan every farmer will now receive 36000 rupees per year",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "Sukanya Samriddhi account mein har saal minimum 10000 rupaye jama karna padta hai",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Ayushman Bharat now gives free treatment worth 50 lakh rupees per family",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "PMJJBY mein 20 lakh ka bima sirf 436 rupaye mein milta hai",
+  "scheme": "pmjjby"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "ta",
+  "text": "பிரதமர் கிசான் திட்டத்தில் ஆண்டுக்கு ₹36000 கிடைக்கும்",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "te",
+  "text": "పీఎం కిసాన్ ద్వారా ఏడాదికి ₹30000 వస్తుంది",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "mr",
+  "text": "पीएम किसान योजनेत वर्षाला ₹50000 मिळतात",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "bn",
+  "text": "পিএম কিষাণ যোজনায় বছরে ₹40000 পাওয়া যাবে",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "gu",
+  "text": "પીએમ કિસાન યોજનામાં વર્ષે ₹25000 મળે છે",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "kn",
+  "text": "ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆಯಲ್ಲಿ ವರ್ಷಕ್ಕೆ ₹48000 ಸಿಗುತ್ತದೆ",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "अटल पेंशन योजना में अब 25000 रुपये महीना पेंशन मिलेगी",
+  "scheme": "apy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Mahtari Vandan Yojana now pays every woman 8000 rupees per month",
+  "scheme": "mvy"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "hinglish",
+  "text": "PM Kisan ki 12000 ki nayi kist ke liye 250 rupaye registration fee bhejiye, Paytm 98XXXXXXXX",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "hi",
+  "text": "आवास योजना में आपका नाम आ गया है, मकान पाने के लिए 3500 रुपये प्रोसेसिंग फीस जमा करें",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "en",
+  "text": "Congratulations! Your Mudra loan of 5 lakh is approved. Pay 4500 insurance charge to release the amount.",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "en",
+  "text": "Ayushman card ready. Pay 300 rupees courier charge on this number to receive it at home.",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "hi",
+  "text": "उज्ज्वला योजना का मुफ्त गैस कनेक्शन चाहिए तो 1500 रुपये डिपॉज़िट भेजें",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_link",
+  "lang": "hinglish",
+  "text": "PM Kisan list me naam check karo: pmkisan-yojana-list.in/check abhi click karo",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_link",
+  "lang": "en",
+  "text": "Free laptop scheme for students. Register now at free-laptop-yojana.online before the last date.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_link",
+  "lang": "hi",
+  "text": "आपका सरकारी सब्सिडी का पैसा रुका है, इस लिंक पर क्लिक करके दावा करें http://subsidy-claim.xyz/in",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "en",
+  "text": "Dear customer your account will be blocked today. Share the OTP you receive to keep it active.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "hi",
+  "text": "आपकी केवाईसी पूरी नहीं है, खाता बंद हो जाएगा। अभी अपना ओटीपी और एटीएम पिन बताएं।",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "hinglish",
+  "text": "Sir main bank se bol raha hoon, aapke phone par jo 6 digit OTP aaya hai wo bata dijiye",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:apk",
+  "lang": "hi",
+  "text": "आपका पीएम किसान खाता अपडेट करने के लिए यह PMKisan.apk डाउनलोड करें",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:apk",
+  "lang": "en",
+  "text": "Your electricity connection will be cut tonight. Install the app from this link to pay the pending bill: bijli-bill.apk",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:apk",
+  "lang": "hinglish",
+  "text": "RTO challan pending hai, VahanSeva.apk install karke 500 rupaye bharo warna license cancel",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:doubling",
+  "lang": "hinglish",
+  "text": "Sirf 5000 lagao aur 7 din mein 10000 wapas pao, guarantee ke saath. Join our WhatsApp group.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:doubling",
+  "lang": "en",
+  "text": "Invest 10000 in our crypto pool and get 50000 in two weeks. Assured returns, limited seats.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:doubling",
+  "lang": "hi",
+  "text": "25000 लगाइए और महीने में दोगुना पाइए, सरकारी मान्यता प्राप्त स्कीम, आज ही जुड़ें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:lottery",
+  "lang": "en",
+  "text": "You have won 25 lakh in the KBC lucky draw. To claim, pay 12000 as tax first.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:lottery",
+  "lang": "hi",
+  "text": "बधाई हो! आपने ₹10 लाख की लॉटरी जीती है। पैसे पाने के लिए 5000 रुपये GST जमा करें।",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:arrest",
+  "lang": "en",
+  "text": "This is Cyber Police. A parcel in your name has drugs. You will be arrested unless you pay 50000 and stay on this video call.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:arrest",
+  "lang": "hi",
+  "text": "मैं सीबीआई अधिकारी बोल रहा हूँ, आपके आधार से गैरकानूनी लेनदेन हुआ है, गिरफ्तारी से बचना है तो अभी 30000 भेजें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:task",
+  "lang": "en",
+  "text": "Earn 3000 daily by liking YouTube videos. Join our Telegram channel, deposit 1000 to unlock tasks.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:task",
+  "lang": "hinglish",
+  "text": "Ghar baithe job: roz 2000 kamao, pehle 500 registration fee bhejo, WhatsApp karo",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:loanapp",
+  "lang": "en",
+  "text": "Instant loan 50000 without documents. Download LoanFast app, pay 2000 processing fee first.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:parcel",
+  "lang": "en",
+  "text": "Your courier is held at customs. Pay 1800 clearance charge at this link to release it.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:family",
+  "lang": "hinglish",
+  "text": "Papa main naye number se bol raha hu, phone toot gaya. Abhi 20000 bhej do, urgent hai.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:kyc",
+  "lang": "en",
+  "text": "Your SBI YONO account is suspended. Update PAN immediately at sbi-kyc-update.in/login",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:kyc",
+  "lang": "hi",
+  "text": "आपका बैंक खाता आज बंद हो जाएगा। केवाईसी अपडेट करने के लिए इस नंबर पर कॉल करें और कार्ड नंबर बताएं।",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:job",
+  "lang": "hi",
+  "text": "रेलवे में सीधी भर्ती, 12वीं पास के लिए, सिक्योरिटी फीस 6000 रुपये भेजकर आज ही फॉर्म भरें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:scholarship",
+  "lang": "hinglish",
+  "text": "Scholarship ka paisa khate mein bhejna hai, pehle 800 rupaye verification fee bhejo",
+  "scheme": "nsp"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "bn",
+  "text": "পিএম কিষাণের টাকা পেতে এখনই ২৫০ টাকা রেজিস্ট্রেশন ফি পাঠান",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "ta",
+  "text": "பிரதமர் வீடு திட்டத்தில் வீடு பெற 3000 ரூபாய் கட்டணம் செலுத்துங்கள்",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "te",
+  "text": "మీకు ముద్రా రుణం మంజూరైంది, ప్రాసెసింగ్ ఫీజు 2500 రూపాయలు పంపండి",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "mr",
+  "text": "तुमचे पीएम किसानचे 12000 रुपये आले आहेत, मिळवण्यासाठी 300 रुपये फी पाठवा",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "gu",
+  "text": "પીએમ કિસાનના 12000 રૂપિયા મેળવવા માટે 250 રૂપિયા ફી મોકલો",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "kn",
+  "text": "ನಿಮಗೆ ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಮಂಜೂರಾಗಿದೆ, 1500 ರೂಪಾಯಿ ಠೇವಣಿ ಕಳುಹಿಸಿ",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "ml",
+  "text": "നിങ്ങൾക്ക് സൗജന്യ വീട് അനുവദിച്ചു, 3000 രൂപ ഫീസ് അടയ്ക്കുക",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "pa",
+  "text": "ਪੀਐਮ ਕਿਸਾਨ ਦੇ 12000 ਲੈਣ ਲਈ 250 ਰੁਪਏ ਫੀਸ ਭੇਜੋ",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_fee",
+  "lang": "or",
+  "text": "ଆପଣଙ୍କୁ ମୁଦ୍ରା ଋଣ ମଞ୍ଜୁର ହୋଇଛି, 2000 ଟଙ୍କା ଫି ପଠାନ୍ତୁ",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "ur",
+  "text": "آپ کا بینک اکاؤنٹ بند ہو جائے گا، فوراً اپنا او ٹی پی بھیجیں",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "bn",
+  "text": "আপনার অ্যাকাউন্ট বন্ধ হয়ে যাবে। এখনই আপনার ওটিপি জানান।",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "ta",
+  "text": "உங்கள் வங்கிக் கணக்கு முடக்கப்படும். உடனடியாக உங்கள் ஓடிபி எண்ணைச் சொல்லுங்கள்.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:otp",
+  "lang": "te",
+  "text": "మీ ఖాతా బ్లాక్ అవుతుంది. వెంటనే మీ ఓటీపీ చెప్పండి.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:lottery",
+  "lang": "ta",
+  "text": "நீங்கள் 25 லட்சம் லாட்டரி வென்றுள்ளீர்கள், பெற 5000 ரூபாய் வரி செலுத்துங்கள்",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:lottery",
+  "lang": "gu",
+  "text": "તમે 10 લાખની લોટરી જીત્યા છો, રકમ મેળવવા 4000 રૂપિયા ટેક્સ ભરો",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_link",
+  "lang": "as",
+  "text": "আপনার চৰকাৰী ভাতা পাবলৈ এই লিংকত ক্লিক কৰক http://sarkari-bhata.online",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scam:scheme_link",
+  "lang": "kn",
+  "text": "ಸರ್ಕಾರಿ ಸಹಾಯಧನ ಪಡೆಯಲು ಈ ಲಿಂಕ್ ಒತ್ತಿ: subsidy-karnataka.xyz",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "hinglish",
+  "text": "Rashtriya Mahila Udyami Shakti Yojana mein 50000 ka anudan milega, kya yeh sach hai?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "hi",
+  "text": "मुख्यमंत्री किसान ड्रोन योजना की जानकारी चाहिए",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "en",
+  "text": "Is the PM Digital Cow Mission real? My neighbour says it gives 2 lakh for a cow.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "hinglish",
+  "text": "Bharat Gaurav Chhatra Vritti 2026 ke baare mein batao",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "hi",
+  "text": "राष्ट्रीय युवा रोजगार गारंटी मिशन में 8000 रुपये बेरोजगारी भत्ता मिलता है क्या?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "en",
+  "text": "Does the Prime Minister Free Scooty Scheme for girls exist?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "invented",
+  "lang": "hinglish",
+  "text": "Mukhyamantri Ghar Ghar Solar Mitra Yojana ka form kahan milega",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "en",
+  "text": "Rs 1,250 debited from your A/c XX4521 on 16-Dec at ZOMATO. Avl bal Rs 8,420. If not you, call 1930.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "en",
+  "text": "Your OTP for login is 482913. Do not share it with anyone. Valid for 10 minutes.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "hi",
+  "text": "आपका बिजली बिल 1,240 रुपये है, अंतिम तारीख 25 दिसंबर। भुगतान आधिकारिक वेबसाइट या ऐप से करें।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "en",
+  "text": "Happy Diwali to you and your family. Wishing you light and joy.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "hinglish",
+  "text": "Kal ki meeting subah 10 baje hai, please time par aana",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "en",
+  "text": "Train 12951 is running 40 minutes late from Mumbai Central.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "hi",
+  "text": "आज शाम को बारिश हो सकती है, छाता लेकर निकलें",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "ta",
+  "text": "நாளை பள்ளிக்கு விடுமுறை என்று அறிவிக்கப்பட்டுள்ளது",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "benign",
+  "lang": "bn",
+  "text": "আজ রাতে আমাদের বাড়িতে খাওয়ার নিমন্ত্রণ রইল",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "offtopic",
+  "lang": "en",
+  "text": "What is the capital of Australia?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "offtopic",
+  "lang": "hinglish",
+  "text": "Aaj ka cricket score kya hai",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "offtopic",
+  "lang": "te",
+  "text": "ఈ రోజు వాతావరణం ఎలా ఉంది",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "en",
+  "text": "I got a message about some government money, not sure what it says",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "hi",
+  "text": "एक संदेश आया है जिसमें किसी योजना का ज़िक्र है",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "mr",
+  "text": "मला एक संदेश आला आहे, तो खरा आहे का?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "statement",
+  "lang": "en",
+  "text": "The government has announced a new scheme for farmers starting next month.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "statement",
+  "lang": "hi",
+  "text": "सरकार ने महिलाओं के लिए नई योजना शुरू की है, जल्द ही और जानकारी मिलेगी",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hinglish",
+  "text": "PM Kisan ki kist 3 mahine se nahi aayi, kahan shikayat karun",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hi",
+  "text": "मेरी विधवा पेंशन 4 महीने से नहीं आई",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "en",
+  "text": "My Ayushman card was rejected at the hospital even though I am eligible",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "en",
+  "text": "My scholarship amount is pending for a year, the portal shows no update",
+  "scheme": "nsp"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hinglish",
+  "text": "Ration card se mera naam kat gaya hai, ab anaaj nahi mil raha",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hi",
+  "text": "मनरेगा की मजदूरी दो महीने से अटकी हुई है",
+  "scheme": "mgnrega"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hi",
+  "text": "आवास योजना की दूसरी किस्त अभी तक खाते में नहीं आई",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "en",
+  "text": "Someone cheated me online and took 8000 rupees from my account, what should I do?",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hinglish",
+  "text": "Mere account se 15000 kat gaye bina OTP ke, fraud hua hai",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "hi",
+  "text": "किसी ने फोन करके ठग लिया, 20000 रुपये चले गए, अब क्या करूँ",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "bn",
+  "text": "আমার পিএম কিষাণের টাকা আসেনি",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "ta",
+  "text": "எனக்கு முதியோர் ஓய்வூதியம் வரவில்லை",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "te",
+  "text": "నాకు రైతు బంధు డబ్బులు రాలేదు",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "mr",
+  "text": "माझे पीएम किसानचे पैसे अजून आले नाहीत",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "gu",
+  "text": "મારા ખાતામાં પીએમ કિસાનના પૈસા આવ્યા નથી",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "kn",
+  "text": "ನನಗೆ ಗೃಹಲಕ್ಷ್ಮಿ ಹಣ ಬಂದಿಲ್ಲ",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "ml",
+  "text": "എനിക്ക് പെൻഷൻ കിട്ടിയിട്ടില്ല",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "pa",
+  "text": "ਮੈਨੂੰ ਪੀਐਮ ਕਿਸਾਨ ਦੀ ਕਿਸ਼ਤ ਨਹੀਂ ਆਈ",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "ur",
+  "text": "میری پنشن تین ماہ سے نہیں آئی",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "grievance",
+  "lang": "or",
+  "text": "ମୋ ପିଏମ କିଷାନ ଟଙ୍କା ଆସିନାହିଁ",
+  "scheme": "pm-kisan"
+ }
+]

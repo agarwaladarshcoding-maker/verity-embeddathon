@@ -1,0 +1,2 @@
+# Python side (proxy and data tools) uses only the standard library, Python 3.10 or newer.
+# The app is a Flutter project: see src/app/pubspec.yaml (Flutter 3.41, Dart 3.11).

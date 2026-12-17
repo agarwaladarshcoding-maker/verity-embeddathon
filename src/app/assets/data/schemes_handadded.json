@@ -1,0 +1,499 @@
+{
+ "_note": "Flagship schemes and official services missing from the myScheme-derived dataset. Authored from the official portals named in official_url. Figures are included only where certain; facts_verified is false until each page is re-read. Contributory means the citizen legitimately pays a premium or deposit.",
+ "schemes": [
+  {
+   "id": "pm-jay",
+   "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+   "aliases": [
+    "Ayushman Bharat",
+    "Ayushman card",
+    "PMJAY",
+    "आयुष्मान भारत",
+    "आयुष्मान कार्ड",
+    "আয়ুষ্মান ভারত",
+    "ஆயுஷ்மான் பாரத்",
+    "ఆయుష్మాన్ భారత్",
+    "આયુષ્માન ભારત",
+    "ಆಯುಷ್ಮಾನ್ ಭಾರತ",
+    "ആയുഷ്മാൻ ഭാരത്",
+    "ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ",
+    "ଆୟୁଷ୍ମାନ ଭାରତ",
+    "آیوشمان بھارت",
+    "Ayushman",
+    "PM-JAY",
+    "PM Jan Aarogya",
+    "Jan Arogya",
+    "जन आरोग्य"
+   ],
+   "bucket": "Health",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Health cover of up to Rs 5 lakh per family per year for hospital treatment, cashless, at empanelled public and private hospitals.",
+   "amounts_inr": [
+    500000
+   ],
+   "eligibility": "Families identified through SECC data and later extensions. Check eligibility on mera.pmjay.gov.in or by calling 14555.",
+   "official_url": "https://pmjay.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fee for card",
+    "fee for treatment at empanelled hospital"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-jay-vay-vandana",
+   "name": "Ayushman Vay Vandana (PM-JAY for age 70 and above)",
+   "aliases": [
+    "Ayushman Vay Vandana card",
+    "70 plus health cover",
+    "वय वंदना"
+   ],
+   "bucket": "Health",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Health cover of Rs 5 lakh per year for all citizens aged 70 and above, irrespective of income.",
+   "amounts_inr": [
+    500000
+   ],
+   "eligibility": "Age 70 years or above. Apply on the PM-JAY portal or app.",
+   "official_url": "https://pmjay.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fee for card"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "sukanya",
+   "name": "Sukanya Samriddhi Yojana",
+   "aliases": [
+    "SSY",
+    "Sukanya account",
+    "सुकन्या समृद्धि",
+    "সুকন্যা সমৃদ্ধি",
+    "சுகன்யா சம்ரித்தி",
+    "సుకన్య సమృద్ధి",
+    "સુકન્યા સમૃદ્ધિ",
+    "ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ",
+    "സുകന്യ സമൃദ്ധി",
+    "ਸੁਕੰਨਿਆ ਸਮ੍ਰਿੱਧੀ",
+    "ସୁକନ୍ୟା ସମୃଦ୍ଧି",
+    "سکنیا سمردھی",
+    "Sukanya Samriddhi",
+    "Sukanya"
+   ],
+   "bucket": "Women & child",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Small savings account for a girl child with an interest rate set by the government every quarter, opened at a post office or authorised bank.",
+   "amounts_inr": [
+    250,
+    150000
+   ],
+   "eligibility": "Account can be opened by a parent or guardian for a girl child below 10 years. Minimum deposit Rs 250 and maximum Rs 1.5 lakh per financial year.",
+   "official_url": "https://www.indiapost.gov.in",
+   "contributory": true,
+   "never_asks": [
+    "deposit to a personal UPI ID or phone number"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "jan-aushadhi",
+   "name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (Jan Aushadhi Kendra)",
+   "aliases": [
+    "Jan Aushadhi",
+    "Janaushadhi Kendra",
+    "जन औषधि",
+    "জন ঔষধি"
+   ],
+   "bucket": "Health",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Quality generic medicines at lower prices through Jan Aushadhi Kendras. Applications to open a Kendra are made on the official portal.",
+   "amounts_inr": [],
+   "eligibility": "Individuals, doctors, pharmacists, NGOs and institutions can apply for a Kendra on the official portal.",
+   "official_url": "https://janaushadhi.gov.in",
+   "contributory": true,
+   "never_asks": [
+    "advance money to unofficial agents",
+    "payment to personal accounts for approval"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-kusum",
+   "name": "PM-KUSUM (solar pumps and solar power for farmers)",
+   "aliases": [
+    "KUSUM yojana",
+    "solar pump scheme",
+    "कुसुम योजना",
+    "PM KUSUM",
+    "PM-KUSUM",
+    "Kusum yojana"
+   ],
+   "bucket": "Farming",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Subsidised solar pumps and solar plants for farmers through state agencies, with central and state support and a farmer share.",
+   "amounts_inr": [],
+   "eligibility": "Farmers, through the state nodal agency or the MNRE portal. Apply only through state or MNRE official channels.",
+   "official_url": "https://pmkusum.mnre.gov.in",
+   "contributory": true,
+   "never_asks": [
+    "payment to private agents for sanction"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "agri-infra-fund",
+   "name": "Agriculture Infrastructure Fund",
+   "aliases": [
+    "AIF",
+    "agri infra loan",
+    "कृषि अवसंरचना कोष"
+   ],
+   "bucket": "Farming",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Medium and long-term bank loans with interest subvention for post-harvest and farm infrastructure such as warehouses and cold storage.",
+   "amounts_inr": [],
+   "eligibility": "Farmers, FPOs, agri-entrepreneurs and others per the scheme guidelines. Apply on the official portal.",
+   "official_url": "https://agriinfra.dac.gov.in",
+   "contributory": true,
+   "never_asks": [
+    "advance fee for loan sanction"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "beti-bachao",
+   "name": "Beti Bachao Beti Padhao",
+   "aliases": [
+    "BBBP",
+    "बेटी बचाओ बेटी पढ़ाओ",
+    "बेटी बचाओ",
+    "Beti Bachao",
+    "বেটি বাঁচাও"
+   ],
+   "bucket": "Women & child",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "A national awareness and multi-sector campaign for the girl child. It does not give a cash payment to individual families through any app, link or agent.",
+   "amounts_inr": [],
+   "eligibility": "Not an individual cash scheme.",
+   "official_url": "https://wcd.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "registration fee",
+    "cash claim through a link"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "lakhpati-didi",
+   "name": "Lakhpati Didi initiative (DAY-NRLM)",
+   "aliases": [
+    "Lakhpati Didi",
+    "लखपति दीदी"
+   ],
+   "bucket": "Women & child",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "An initiative under DAY-NRLM to help women in self-help groups reach sustainable household income of at least Rs 1 lakh a year through livelihood support and credit. It is not a cash award.",
+   "amounts_inr": [
+    100000
+   ],
+   "eligibility": "Women who are members of self-help groups under DAY-NRLM, through the state rural livelihood mission.",
+   "official_url": "https://nrlm.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fee to join",
+    "cash prize claims through a link"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "e-shram",
+   "name": "e-Shram portal for unorganised workers",
+   "aliases": [
+    "e-Shram card",
+    "eShram",
+    "ई-श्रम कार्ड",
+    "labour card",
+    "ई-श्रम",
+    "ই-শ্রম",
+    "இ-ஷ்ரம்",
+    "ఇ-శ్రమ్",
+    "ઇ-શ્રમ",
+    "ಇ-ಶ್ರಮ್",
+    "ഇ-ശ്രം",
+    "ਈ-ਸ਼੍ਰਮ",
+    "ଇ-ଶ୍ରମ",
+    "e-Shram"
+   ],
+   "bucket": "Social security",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "National database of unorganised workers with a Universal Account Number card and accident insurance cover of Rs 2 lakh through PMSBY. Registration is free.",
+   "amounts_inr": [
+    200000
+   ],
+   "eligibility": "Unorganised workers aged 16 to 59 who are not EPFO or ESIC members or income-tax payers. Register free on eshram.gov.in or at a Common Service Centre.",
+   "official_url": "https://eshram.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "registration fee",
+    "OTP to unknown callers"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-sym",
+   "name": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
+   "aliases": [
+    "PMSYM",
+    "Shram Yogi Maandhan",
+    "श्रम योगी मानधन"
+   ],
+   "bucket": "Social security",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Assured monthly pension of Rs 3,000 after age 60 for unorganised workers, with monthly contributions matched by the government.",
+   "amounts_inr": [
+    3000
+   ],
+   "eligibility": "Unorganised workers aged 18 to 40 with monthly income up to Rs 15,000, not covered by EPFO, ESIC or NPS.",
+   "official_url": "https://maandhan.in",
+   "contributory": true,
+   "never_asks": [
+    "payment to agents for enrolment beyond the monthly contribution"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-lvm",
+   "name": "Pradhan Mantri Laghu Vyapari Maan-dhan (PM-LVM)",
+   "aliases": [
+    "Laghu Vyapari Maandhan",
+    "trader pension scheme"
+   ],
+   "bucket": "Social security",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Assured monthly pension of Rs 3,000 after age 60 for small shopkeepers, retail traders and self-employed persons.",
+   "amounts_inr": [
+    3000
+   ],
+   "eligibility": "Age 18 to 40, annual turnover up to Rs 1.5 crore, not covered by other pension schemes.",
+   "official_url": "https://maandhan.in",
+   "contributory": true,
+   "never_asks": [
+    "payment to agents for enrolment beyond the monthly contribution"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-gkay",
+   "name": "PM Garib Kalyan Anna Yojana and National Food Security Act ration",
+   "aliases": [
+    "free ration",
+    "PMGKAY",
+    "ration card benefit",
+    "मुफ्त राशन",
+    "One Nation One Ration Card",
+    "गरीब कल्याण अन्न",
+    "Garib Kalyan Anna",
+    "free ration scheme"
+   ],
+   "bucket": "Energy & rural",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Free foodgrain of 5 kg per person per month to eligible ration card holders under the National Food Security Act, collected from the fair price shop.",
+   "amounts_inr": [],
+   "eligibility": "Priority household and Antyodaya ration card holders as listed by the state. Check status on the state food department portal.",
+   "official_url": "https://nfsa.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fee for grain",
+    "Aadhaar update through a link",
+    "OTP"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "pm-poshan",
+   "name": "PM POSHAN (mid-day meal in schools)",
+   "aliases": [
+    "mid day meal",
+    "PM Poshan Shakti Nirman",
+    "मिड डे मील"
+   ],
+   "bucket": "Education",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Hot cooked meals for children in government and aided schools on school days.",
+   "amounts_inr": [],
+   "eligibility": "Children in government and government-aided schools.",
+   "official_url": "https://pmposhan.education.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fees from parents"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "nsp",
+   "name": "National Scholarship Portal (NSP)",
+   "aliases": [
+    "NSP",
+    "scholarships.gov.in",
+    "छात्रवृत्ति पोर्टल",
+    "नेशनल स्कॉलरशिप पोर्टल",
+    "छात्रवृत्ति",
+    "স্কলারশিপ",
+    "உதவித்தொகை",
+    "స్కాలర్‌షిప్",
+    "શિષ્યવૃત્તિ",
+    "ವಿದ್ಯಾರ್ಥಿ ವೇತನ",
+    "സ്കോളർഷിപ്പ്",
+    "ਵਜ਼ੀਫ਼ਾ",
+    "ବୃତ୍ତି",
+    "National Scholarship Portal",
+    "NSP portal",
+    "स्कॉलरशिप"
+   ],
+   "bucket": "Education",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "One official portal to apply for central and many state scholarships. Applying on the portal is free.",
+   "amounts_inr": [],
+   "eligibility": "Students as per each listed scholarship scheme. Apply only at scholarships.gov.in.",
+   "official_url": "https://scholarships.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "application fee",
+    "registration fee",
+    "OTP to unknown callers"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "svc-epfo",
+   "name": "EPFO services (UAN, PF claim, EPS pension)",
+   "aliases": [
+    "EPFO",
+    "PF withdrawal",
+    "UAN",
+    "ईपीएफओ",
+    "पीएफ"
+   ],
+   "bucket": "Official services",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Provident fund, pension and insurance services. Claims, KYC and transfers are done on the member portal or UMANG app and are free.",
+   "amounts_inr": [],
+   "eligibility": "Members with a UAN.",
+   "official_url": "https://www.epfindia.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "fee for claim",
+    "UAN password",
+    "OTP"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "svc-itax",
+   "name": "Income Tax refund and e-filing",
+   "aliases": [
+    "tax refund",
+    "ITR refund",
+    "PAN update",
+    "इनकम टैक्स रिफंड"
+   ],
+   "bucket": "Official services",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Check return status and refund on the official e-filing portal. The department does not ask for card details, OTP or PIN by SMS, email or call.",
+   "amounts_inr": [],
+   "eligibility": "Taxpayers with a PAN.",
+   "official_url": "https://www.incometax.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "card number",
+    "OTP",
+    "link to update PAN"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "svc-aadhaar",
+   "name": "Aadhaar update (UIDAI)",
+   "aliases": [
+    "Aadhaar update",
+    "Aadhaar KYC",
+    "आधार अपडेट"
+   ],
+   "bucket": "Official services",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Update demographic details on the official UIDAI site or visit an enrolment centre. Biometric updates are done only at a centre.",
+   "amounts_inr": [],
+   "eligibility": "Aadhaar holders.",
+   "official_url": "https://uidai.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "Aadhaar photo through WhatsApp",
+    "OTP to unknown callers"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "svc-echallan",
+   "name": "Traffic e-challan (Parivahan)",
+   "aliases": [
+    "e-challan",
+    "traffic fine",
+    "चालान"
+   ],
+   "bucket": "Official services",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Check and pay traffic challans only on the official Parivahan e-challan portal.",
+   "amounts_inr": [],
+   "eligibility": "Vehicle owners.",
+   "official_url": "https://echallan.parivahan.gov.in",
+   "contributory": true,
+   "never_asks": [
+    "payment through a shortened link",
+    "APK install"
+   ],
+   "facts_verified": false
+  },
+  {
+   "id": "svc-pmay",
+   "name": "Pradhan Mantri Awas Yojana (Gramin and Urban)",
+   "aliases": [
+    "PMAY",
+    "PM Awas",
+    "आवास योजना",
+    "ghar yojana"
+   ],
+   "bucket": "Housing",
+   "level": "Central",
+   "state": "Central",
+   "benefit": "Financial assistance for a pucca house for eligible rural and urban households; urban beneficiaries may also get interest subsidy on home loans.",
+   "amounts_inr": [],
+   "eligibility": "Households without a pucca house who meet the criteria listed on the official portals. Selection is from official lists; agents cannot approve a house for a fee.",
+   "official_url": "https://pmaymis.gov.in",
+   "contributory": false,
+   "never_asks": [
+    "money for approval",
+    "fee to be added to the list"
+   ],
+   "facts_verified": false
+  }
+ ]
+}

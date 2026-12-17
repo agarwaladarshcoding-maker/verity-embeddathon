@@ -1,0 +1,46 @@
+"""Second scheme-finder set, written after the flagship nudge was added; run once and not used for tuning.
+(lang, text, [acceptable scheme ids]). Hand-written by us."""
+import json, pathlib
+Q = [
+("en","My husband is a daily wage labourer and we have no savings for old age",["pm-sym","apy","e-shram","nsap-ignoaps"]),
+("en","I want to open a bank account for my family but I have no money to keep as balance",["pmjdy"]),
+("en","I own a small farm and want a cheap loan to buy a tractor",["kcc","pmmy","agri-infra-fund","ky-smsp"]),
+("en","How can a poor household get a toilet and a pucca house built",["pmay-g","pmay-u","svc-pmay"]),
+("en","Insurance for my family if I die suddenly, I cannot pay much",["pmjjby","pmsby","aaby"]),
+("en","I am a street vendor and the pandemic ruined my business",["pm-svanidhi","pmmy"]),
+("en","Government support for a girl child born in a poor family",["sukanya","beti-bachao","cmkuy","ksy","abhb","dlbs"]),
+("en","I am a tribal and want a house and basic facilities",["pm-janman","pmjvm","pmay-g"]),
+("en","I want a job under apprenticeship after 12th pass",["naps","pmkvy-sp","pmvbry"]),
+("en","I need a loan for my dairy farm with two cows",["kcc","pmmy","eebdrp","ppe","pmegp"]),
+("en","Free ration for poor families every month",["pm-gkay","nfsmcss"]),
+("en","I am a student going abroad for masters and need funding",["nos-swd","ppma","els","pmyasasvipmsobcebcdnts"]),
+("en","I am a woman entrepreneur and want a business loan",["pmmy","sui","pmegp","lakhpati-didi","vcf-sc"]),
+("hi","खेती के लिए ट्रैक्टर खरीदना है, सस्ता कर्ज कहाँ मिलेगा",["kcc","pmmy","agri-infra-fund","ky-smsp"]),
+("hi","मेरे पास कोई बैंक खाता नहीं है, खाता खुलवाना है",["pmjdy"]),
+("hi","बिजली का बिल कम करना है, छत पर सोलर लगवाना है",["pmsgmb","pm-kusum"]),
+("hi","गर्भवती महिला को सरकार से पैसे कैसे मिलते हैं",["pmmvy","jsy1","suman"]),
+("hi","बुढ़ापे के लिए हर महीने पेंशन चाहिए, मजदूर हूँ",["apy","pm-sym","nsap-ignoaps","e-shram"]),
+("hi","बच्चों को मुफ्त खाना स्कूल में मिलता है क्या",["pm-poshan"]),
+("hi","कारीगर हूँ, औज़ार और प्रशिक्षण के लिए मदद चाहिए",["pmv","pm-daksh","pmkvy-sp"]),
+("hinglish","kisan ke liye har saal sarkar kitna paisa deti hai",["pm-kisan"]),
+("hinglish","meri beti 5 saal ki hai uske naam pe account kholna hai",["sukanya"]),
+("hinglish","operation ke liye 5 lakh tak ka kharcha sarkar uthati hai kya",["ab-pmjay","pm-jay","hmdg","affdf-serious-disease-treatment"]),
+("hinglish","mujhe apna bijli ka kaam shuru karna hai, loan chahiye",["pmmy","pmegp","pm-lvm"]),
+("bn","আমার বৃদ্ধ মায়ের জন্য পেনশন দরকার",["nsap-ignoaps","scss","pm-sym","apy"]),
+("bn","বিনামূল্যে চিকিৎসার কার্ড কীভাবে পাব",["ab-pmjay","pm-jay","nhis"]),
+("ta","எனக்கு தொழில் தொடங்க கடன் வேண்டும்",["pmmy","pmegp","sui","pm-lvm"]),
+("ta","முதியோர் ஓய்வூதியம் பெற என்ன செய்ய வேண்டும்",["nsap-ignoaps","scss","apy","pm-sym"]),
+("te","నాకు ఇల్లు కట్టుకోవడానికి సహాయం కావాలి",["pmay-g","pmay-u","svc-pmay"]),
+("te","రైతు బీమా పంట నష్టం పరిహారం",["pmfby"]),
+("mr","मला लघुउद्योगासाठी कर्ज हवे आहे",["pmmy","pmegp","pm-lvm","sui"]),
+("mr","गर्भवती महिलांना सरकारी मदत",["pmmvy","jsy1","suman"]),
+("gu","મને વૃદ્ધાવસ્થા પેન્શન જોઈએ છે",["nsap-ignoaps","scss","apy","pm-sym"]),
+("kn","ನನ್ನ ಮಗಳ ಶಿಕ್ಷಣಕ್ಕೆ ಉಳಿತಾಯ ಮಾಡಬೇಕು",["sukanya","beti-bachao"]),
+("ml","എനിക്ക് സ്വന്തമായി വീട് വയ്ക്കാൻ സഹായം വേണം",["pmay-g","pmay-u","svc-pmay"]),
+("pa","ਮੈਨੂੰ ਖੇਤੀ ਲਈ ਕਰਜ਼ਾ ਚਾਹੀਦਾ ਹੈ",["kcc","pmmy","ky-smsp","agri-infra-fund"]),
+("or","ମୋତେ ମୁଦ୍ରା ଋଣ ବିଷୟରେ ଜାଣିବାକୁ ଅଛି",["pmmy"]),
+("ur","مجھے علاج کے لیے مدد چاہیے",["ab-pmjay","pm-jay","hmdg","nhis"]),
+]
+rows = [{"lang": l, "text": t, "accept": a} for l, t, a in Q]
+(pathlib.Path(__file__).resolve().parent / "finder_set_b.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
+print(len(rows), "queries")

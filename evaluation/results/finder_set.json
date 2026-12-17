@@ -1,0 +1,563 @@
+{
+ "n": 50,
+ "top1": 39,
+ "top3": 43,
+ "top5": 43,
+ "keywordTop1": 2,
+ "byLang": {
+  "en": [
+   19,
+   20
+  ],
+  "hi": [
+   8,
+   10
+  ],
+  "hinglish": [
+   6,
+   6
+  ],
+  "bn": [
+   1,
+   2
+  ],
+  "ta": [
+   1,
+   2
+  ],
+  "te": [
+   1,
+   2
+  ],
+  "mr": [
+   1,
+   2
+  ],
+  "gu": [
+   1,
+   1
+  ],
+  "kn": [
+   1,
+   1
+  ],
+  "ml": [
+   1,
+   1
+  ],
+  "pa": [
+   1,
+   1
+  ],
+  "ur": [
+   1,
+   1
+  ],
+  "or": [
+   1,
+   1
+  ]
+ },
+ "rows": [
+  {
+   "lang": "en",
+   "text": "I am a small farmer with two acres and need money for seeds and fertiliser",
+   "top3": [
+    "midh",
+    "pkvy",
+    "nfsmcss"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "en",
+   "text": "I am a widow with two young children and no income",
+   "top3": [
+    "s-kerala",
+    "mvcppsacws",
+    "ignwps"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I want to save for my daughter's education and marriage",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "asd"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I want to start a small tailoring shop and need a loan without collateral",
+   "top3": [
+    "pmmy",
+    "pm-svanidhi",
+    "sui"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "My family cannot afford hospital treatment, we need health insurance",
+   "top3": [
+    "ab-pmjay",
+    "nhis",
+    "hmdg"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I sell vegetables from a cart and need working capital",
+   "top3": [
+    "pm-svanidhi",
+    "agri-infra-fund",
+    "pmfmpe"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "There is no work in my village, I need guaranteed wages",
+   "top3": [
+    "mgnrega",
+    "lws-h",
+    "nswf"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I cook on firewood and want a free gas connection",
+   "top3": [
+    "pmuy",
+    "mvcppsacws",
+    "nsp"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I am 65 and have no pension",
+   "top3": [
+    "nsap-ignoaps",
+    "apy",
+    "ignwps"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "My son is from a scheduled caste and needs a scholarship for college",
+   "top3": [
+    "tce-sc",
+    "pre-st",
+    "pmsfss"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I want solar panels on my roof to cut the electricity bill",
+   "top3": [
+    "pmsgmb",
+    "pm-kusum",
+    "clssmig"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I am part of a women self help group and want to earn more",
+   "top3": [
+    "day-nrlm",
+    "lakhpati-didi",
+    "beti-bachao"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I am a fisherman and need a boat and nets",
+   "top3": [
+    "nswf",
+    "pmmsy",
+    "midh"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "My crop was destroyed by unseasonal rain, is there insurance",
+   "top3": [
+    "pmfby",
+    "midh",
+    "cpis"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I am a carpenter and want training and tools",
+   "top3": [
+    "pmv",
+    "naps",
+    "midh"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I lost my job and want to learn a new skill",
+   "top3": [
+    "pmv",
+    "naps",
+    "pm-daksh"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I have a disability and need monthly support",
+   "top3": [
+    "igndps",
+    "nhis",
+    "sadppfaa"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I am pregnant and need financial help for delivery",
+   "top3": [
+    "jsy1",
+    "s-kerala",
+    "mvcppsacws"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I want to build a pucca house, my house is a hut",
+   "top3": [
+    "pmay-g",
+    "pm-janman",
+    "pmay-u"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "en",
+   "text": "I run a startup and need seed funding",
+   "top3": [
+    "sisfs-fs",
+    "vcf-sc",
+    "cgss"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "मैं गरीब किसान हूँ, खेती के लिए पैसे चाहिए",
+   "top3": [
+    "midh",
+    "nfsmcss",
+    "pmmy"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "hi",
+   "text": "मेरे पति की मौत हो गई, दो बच्चे हैं, कोई कमाई नहीं",
+   "top3": [
+    "mvcppsacws",
+    "beti-bachao",
+    "s-kerala"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "hi",
+   "text": "बेटी की पढ़ाई और शादी के लिए बचत करनी है",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "asd"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "छोटी दुकान खोलने के लिए बिना गारंटी का लोन चाहिए",
+   "top3": [
+    "pmmy",
+    "pm-svanidhi",
+    "sui"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "इलाज के लिए पैसे नहीं हैं, अस्पताल का खर्च कैसे उठाएँ",
+   "top3": [
+    "hmdg",
+    "affdf-serious-disease-treatment",
+    "lws-h"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "ठेले पर सब्ज़ी बेचता हूँ, कारोबार के लिए कर्ज चाहिए",
+   "top3": [
+    "pmmy",
+    "pm-svanidhi",
+    "midh"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "गाँव में काम नहीं मिल रहा, रोज़गार चाहिए",
+   "top3": [
+    "mgnrega",
+    "midh",
+    "acandabc"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "बुजुर्ग माँ को पेंशन दिलानी है",
+   "top3": [
+    "nsap-ignoaps",
+    "ignwps",
+    "s-kerala"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "गैस सिलेंडर कनेक्शन मुफ्त में चाहिए",
+   "top3": [
+    "pmuy",
+    "nsp",
+    "pmsgmb"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hi",
+   "text": "मुझे दिव्यांग पेंशन के बारे में बताओ",
+   "top3": [
+    "igndps",
+    "nsap-ignoaps",
+    "sadppfaa"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "mere paas khet hai aur fasal kharab ho gayi, bima milega kya",
+   "top3": [
+    "nfsmcss",
+    "pmfby",
+    "midh"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "ghar banane ke liye sarkar se paisa chahiye gaon mein",
+   "top3": [
+    "pmay-u",
+    "pmay-g",
+    "pm-janman"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "ladki ke liye bachat yojana batao",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "mmlby"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "mujhe business ke liye loan chahiye bina collateral ke",
+   "top3": [
+    "sui",
+    "pmmy",
+    "cegssc"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "garib parivar ka free ilaaj kahan hota hai",
+   "top3": [
+    "ab-pmjay",
+    "nhis",
+    "lws-h"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "hinglish",
+   "text": "student ke liye scholarship chahiye OBC category",
+   "top3": [
+    "pmsfss",
+    "shreyas",
+    "tce-sc"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "bn",
+   "text": "আমি ছোট কৃষক, চাষের জন্য সাহায্য দরকার",
+   "top3": [
+    "midh",
+    "nfsmcss",
+    "pm-kusum"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "bn",
+   "text": "আমার মেয়ের পড়াশোনার জন্য সঞ্চয় করতে চাই",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "mvcppsacws"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "ta",
+   "text": "நான் ஒரு சிறு விவசாயி, விதை வாங்க பணம் வேண்டும்",
+   "top3": [
+    "midh",
+    "nfsmcss",
+    "pmmy"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "ta",
+   "text": "என் மகளின் படிப்புக்காக சேமிக்க வேண்டும்",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "mvcppsacws"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "te",
+   "text": "నేను చిన్న రైతును, పంట పెట్టుబడికి డబ్బు కావాలి",
+   "top3": [
+    "agri-infra-fund",
+    "midh",
+    "pmmsy"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "te",
+   "text": "నా కూతురి చదువు కోసం పొదుపు చేయాలి",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "asd"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "mr",
+   "text": "मी लहान शेतकरी आहे, शेतीसाठी पैसे हवेत",
+   "top3": [
+    "midh",
+    "agri-infra-fund",
+    "pmmy"
+   ],
+   "ok3": false
+  },
+  {
+   "lang": "mr",
+   "text": "मुलीच्या शिक्षणासाठी बचत करायची आहे",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "mssc"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "gu",
+   "text": "મારે નાની દુકાન શરૂ કરવા લોન જોઈએ છે",
+   "top3": [
+    "pmmy",
+    "pm-svanidhi",
+    "sui"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "kn",
+   "text": "ನನಗೆ ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಬೇಕು",
+   "top3": [
+    "pmuy",
+    "beti-bachao",
+    "nsp"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "ml",
+   "text": "എനിക്ക് ചികിത്സയ്ക്ക് സഹായം വേണം",
+   "top3": [
+    "affdf-serious-disease-treatment",
+    "hmdg",
+    "lws-h"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "pa",
+   "text": "ਮੈਂ ਬਜ਼ੁਰਗ ਹਾਂ, ਮੈਨੂੰ ਪੈਨਸ਼ਨ ਚਾਹੀਦੀ ਹੈ",
+   "top3": [
+    "nsap-ignoaps",
+    "ignwps",
+    "igndps"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "ur",
+   "text": "مجھے اپنی بیٹی کی تعلیم کے لیے بچت کرنی ہے",
+   "top3": [
+    "beti-bachao",
+    "sukanya",
+    "mvcppsacws"
+   ],
+   "ok3": true
+  },
+  {
+   "lang": "or",
+   "text": "ମୋତେ ଘର ତିଆରି କରିବା ପାଇଁ ସାହାଯ୍ୟ ଦରକାର",
+   "top3": [
+    "pmay-u",
+    "pmay-g",
+    "pm-janman"
+   ],
+   "ok3": true
+  }
+ ]
+}
