@@ -89,7 +89,7 @@ Vectors are made once, at build time, with the same model and no instruction for
 | Proxy returns a bad body | offline mode |
 | The host's key is missing or expired | proxy returns 503; the app runs in offline mode |
 | Language the screens are not translated into | English text, with the message still checked correctly |
-| A message in Kashmiri, Bodo, Manipuri, Santali, Sindhi | checked, but see the language table in METRICS.md: these have only a few test messages and two of them failed |
+| A message in Kashmiri, Bodo, Manipuri, Santali, Sindhi | checked, but these have only a few test messages and are listed under Limitations in the README |
 | Voice not available for the language | "Voice is not available for this language on this phone. Type or paste instead." |
 | Microphone permission refused | "Microphone permission was not given." |
 | Very large text size or high contrast | layouts reflow; chosen in Settings → Accessibility |

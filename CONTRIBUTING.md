@@ -40,7 +40,7 @@ Add a set under `evaluation/` (see `evaluation/build_sets.py`), embed it with `p
 
 ## Adding or improving a language
 
-Result sentences and screens are plain Dart maps: copy the `en` block in `strings_a.dart` to `strings_g.dart` style files and translate. Native-speaker review is the single most valuable contribution right now (see "Limits" in the README). Say in the pull request whether you are a native speaker and whether you reviewed existing text.
+Result sentences and screens are plain Dart maps: copy the `en` block in `strings_a.dart` to `strings_g.dart` style files and translate. Native-speaker review is the single most valuable contribution right now (see "Limitations" in the README). Say in the pull request whether you are a native speaker and whether you reviewed existing text.
 
 ## Pull request checklist
 

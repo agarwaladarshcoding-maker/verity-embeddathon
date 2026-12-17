@@ -213,7 +213,7 @@ The rules carry the safety (0 fakes verified even offline). Param 2 adds about 1
 | Urdu | 14 | 100% | | Punjabi | 12 | 100% |
 | Odia | 10 | 100% | | Nepali | 6 | 83.3% |
 
-The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali) have only 2 to 5 messages each, so they are a **coverage check, not an accuracy figure**. **Two of them failed: Sindhi 0 of 2 and Santali 0 of 2.** Those languages need more test data and native-speaker review. Full table: [evaluation/METRICS.md](evaluation/METRICS.md).
+The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali) have only 2 to 5 test messages each, so they are a **coverage check, not an accuracy figure**. For Sindhi and Santali neither of the 2 messages was matched yet; this is a limitation we describe under [Limitations](#limitations). Full table: [evaluation/METRICS.md](evaluation/METRICS.md).
 
 ### Scheme finder
 
@@ -282,8 +282,6 @@ A tool for people who may be anxious or in a hurry must not fail silently. Each 
 | 3 | `src/tools/build_query_cache.py` | The evaluation messages and finder queries | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
 | 4 | App, **voice input (optional)** | Microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **Off by default.** Only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
 
-**Voice was allowed by the organisers.** The organisers confirmed in the participants' WhatsApp group that on-device speech input may be used. It is still disclosed above as the one step that is not Param 2, it is off by default, and a build without it (`--flavor novoice`: no microphone permission and no voice setting) is one command away.
-
 The Param 2 key exists only in the proxy host's environment variables. The app never sees it and it is not in this repository. Calls by the scripts in rows 2 and 3 use the key from a local `.env` that is git-ignored.
 
 ## Install it on your phone
@@ -324,20 +322,28 @@ Settings, Accessibility: **four text sizes** (the default is a little smaller th
 All 22 scheduled languages plus English and Hinglish: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu. **What is translated.** The app screens and the result sentences exist in 19 languages: English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Nepali, Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri. Kashmiri, Bodo, Manipuri and Santali are mostly still English in the interface. A message in any of the 23 languages is checked, whatever language the screen is in. Result sentences for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri were written by us and have not been reviewed by native speakers.
 
 Tested in depth (20 or more messages): English, Hindi, Hinglish, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu. Tested lightly (a few messages each, ours, unreviewed): Assamese, Nepali, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali. 
-## Limits
+## Limitations
 
-- Grievance wording is open-ended, so that class is the weakest (96.0% tuned, three called verified).
-- A scheme described without its name can match a real scheme by similarity. A genuine bill or bank notice with a company link can be called scam-like.
-- Scheme amounts come from public pages and are noisy for some schemes, so the wrong-amount check is cautious.
-- The map counts **news reports**, placed by the state named in the headline. It shows where a kind of scam was *reported*, not how common it is, and it cannot know where the user's message came from. Scam types come from plain keywords, so some headlines land in "other".
-- Test messages are ours, not real users'. The rarer languages have few messages and two of them failed.
-- The hosted proxy uses the event's key, which may stop working after the event; the app then falls back to the limited check.
-- Share-to-Verity was tested with Android's share intent on an emulator, not yet inside every version of WhatsApp or every SMS app.
-- Fonts are downloaded the first time the app runs online; offline on a first run the phone's own font is used.
-- The APK is debug-signed and 80 MB.
-- Result sentences for 7 languages, and the map and accessibility strings for all languages except English and Hindi, were written by us and not reviewed by native speakers. State names are shown in English except in Hindi.
+What Verity does not do well yet, why, and what we will do about it. We list these so nobody trusts it further than it deserves.
+
+| Limitation | Why it is like this | What we will do |
+|---|---|---|
+| **Rarer languages** (Sindhi, Santali, Kashmiri, Bodo, Manipuri, Dogri, Konkani, Maithili, Sanskrit, Assamese) are only lightly covered. In our tests Sindhi and Santali were not matched yet | We had **2 to 5 test messages per language** and no native speakers on the team to write or review more. Reference texts in these scripts are few, and we had no way to judge Param 2's quality on them in the time available | Recruit native-speaker reviewers (the first item in [Roadmap](#roadmap)), write 30 or more messages per language, add exemplars, and re-measure |
+| **Grievance messages** ("my payment is stuck") are the weakest class (96.0% tuned, three called "verified") | Complaints are written in endless ways and we wrote only 100 of them. A rules engine cannot enumerate them | More real-style complaints, helpline exemplars per scheme |
+| **Images are not read.** Many scams arrive as screenshots | Reading text from a picture needs an on-device OCR engine, which is a second non-Param-2 component. We designed it ([CIRCLE_TO_CHECK.md](extra/docs/CIRCLE_TO_CHECK.md)) but a safe version needs about two days with an accuracy test, and the submission window was shorter | **Our next focus** |
+| **No warning before you open a message** | An opt-in notification layer needs careful privacy design and testing on real phones ([SECURITY_LAYER.md](extra/docs/SECURITY_LAYER.md)) | Second focus, after OCR |
+| A scheme described without its name can match a real scheme by similarity; a genuine bill with a company link can be called scam-like | Meaning-based search is approximate; we chose to err towards caution | Tighten with more genuine exemplars |
+| Scheme amounts are noisy for some schemes | Amounts come from public pages that are inconsistent, so the wrong-amount check is deliberately cautious | Re-pull and review the registry against each scheme's own portal |
+| The map counts **news reports**, by the state named in the headline | It shows where a scam type was reported, not how common it is, and cannot know where your message came from. Types come from plain keywords, so some headlines land in "other" | Add more sources; better typing |
+| Test messages are ours, not real users' | We could not collect real messages safely or quickly | Consented real messages, with names and numbers removed |
+| Hosted proxy depends on the event's key | The key may stop working after the event; the app then falls back to the limited check | Move to a key we control after the event |
+| Fonts download on first online run; the APK is debug-signed and 80 MB | We did not bundle fonts or set up release signing in time | Bundle fonts, sign for release, shrink assets |
+| Share-to-Verity was tested with Android's share intent on an emulator, not inside every version of WhatsApp or every SMS app | Time to test across apps and devices | Test on more phones |
+| Result sentences for 7 languages, and the map and accessibility strings in all languages but English and Hindi, are not native-reviewed. State names are English except in Hindi | Same: no native reviewers yet | Same as the first row |
 
 ## Roadmap
+
+**Where we are focusing next, in this order:** (1) **OCR, "circle to check"**, so people can check a screenshot, which is how a large share of scams arrive; (2) **native-speaker review and more test messages** for every language, starting with the rarer ones; (3) **the message security layer**, an opt-in warning before you open a risky message; (4) accessibility with screen readers, offline fonts and release signing. We will keep reporting first-run and tuned accuracy separately as we go.
 
 | Next | Why | Status |
 |---|---|---|
