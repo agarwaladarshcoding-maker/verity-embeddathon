@@ -1,6 +1,7 @@
 // Strings for the map, scam types and accessibility. Languages not listed fall back to English.
 const Map<String, Map<String, String>> kMoreStrings = {
   'en': {
+    'rShort': 'Too short to check. Paste the whole message, including any link or amount.',
     'mapN2': 'Colours show how many news reports named each state. They are not exact locations.',
     'k_digital': 'Digital arrest / fake officer',
     'k_kyc': 'Bank, KYC or OTP fraud',
@@ -31,6 +32,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'Changes apply right away.',
   },
   'hi': {
+    'rShort': 'जाँचने के लिए बहुत छोटा है। पूरा संदेश पेस्ट करें, लिंक और रकम समेत।',
     'mapN2': 'रंग बताते हैं कि हर राज्य के नाम पर कितनी समाचार रिपोर्टें हैं। ये सटीक जगह नहीं हैं।',
     'k_digital': 'डिजिटल अरेस्ट / नकली अफसर',
     'k_kyc': 'बैंक, KYC या OTP ठगी',
@@ -61,6 +63,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'बदलाव तुरंत लागू होते हैं।',
   },
   'mr': {
+    'rShort': 'तपासण्यासाठी खूप लहान आहे. लिंक आणि रकमेसह पूर्ण संदेश पेस्ट करा.',
     'mapN2': 'रंग दर्शवतात की प्रत्येक राज्याच्या नावाने किती बातम्या आहेत. हे अचूक ठिकाण नाही.',
     'k_digital': 'डिजिटल अरेस्ट / बनावट अधिकारी',
     'k_kyc': 'बँक, KYC किंवा OTP फसवणूक',
@@ -91,6 +94,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'बदल लगेच लागू होतात.',
   },
   'bn': {
+    'rShort': 'যাচাই করার জন্য খুব ছোট। লিংক ও অঙ্কসহ পুরো বার্তাটি পেস্ট করুন।',
     'mapN2': 'রং দেখায় প্রতিটি রাজ্যের নামে কতগুলি খবর এসেছে। এগুলি সঠিক অবস্থান নয়।',
     'k_digital': 'ডিজিটাল অ্যারেস্ট / ভুয়ো অফিসার',
     'k_kyc': 'ব্যাংক, KYC বা OTP প্রতারণা',
@@ -121,6 +125,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'পরিবর্তন সঙ্গে সঙ্গে প্রযোজ্য।',
   },
   'ta': {
+    'rShort': 'சரிபார்க்க மிகவும் சிறியது. இணைப்பு மற்றும் தொகையுடன் முழு செய்தியையும் ஒட்டவும்.',
     'mapN2': 'ஒவ்வொரு மாநிலத்தின் பெயரில் எத்தனை செய்திகள் உள்ளன என்பதை நிறங்கள் காட்டுகின்றன. இவை துல்லியமான இடங்கள் அல்ல.',
     'k_digital': 'டிஜிட்டல் கைது / போலி அதிகாரி',
     'k_kyc': 'வங்கி, KYC அல்லது OTP மோசடி',
@@ -151,6 +156,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'மாற்றங்கள் உடனே செயல்படும்.',
   },
   'te': {
+    'rShort': 'తనిఖీ చేయడానికి చాలా చిన్నది. లింక్, మొత్తంతో సహా పూర్తి సందేశాన్ని పేస్ట్ చేయండి.',
     'mapN2': 'ప్రతి రాష్ట్రం పేరుతో ఎన్ని వార్తలు ఉన్నాయో రంగులు చూపుతాయి. ఇవి ఖచ్చితమైన ప్రదేశాలు కావు.',
     'k_digital': 'డిజిటల్ అరెస్ట్ / నకిలీ అధికారి',
     'k_kyc': 'బ్యాంక్, KYC లేదా OTP మోసం',
@@ -181,6 +187,7 @@ const Map<String, Map<String, String>> kMoreStrings = {
     'aHint': 'మార్పులు వెంటనే వర్తిస్తాయి.',
   },
   'gu': {
+    'rShort': 'તપાસવા માટે ઘણું ટૂંકું છે. લિંક અને રકમ સાથે આખો સંદેશ પેસ્ટ કરો.',
     'mapN2': 'રંગો બતાવે છે કે દરેક રાજ્યના નામે કેટલા સમાચાર છે. આ ચોક્કસ સ્થાન નથી.',
     'k_digital': 'ડિજિટલ અરેસ્ટ / નકલી અધિકારી',
     'k_kyc': 'બેંક, KYC અથવા OTP છેતરપિંડી',

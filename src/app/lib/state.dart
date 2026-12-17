@@ -6,6 +6,7 @@ import 'theme.dart';
 import 'l10n/strings.dart';
 import 'l10n/strings_d.dart';
 import 'l10n/strings_f.dart';
+import 'l10n/strings_g.dart';
 import 'engine/checker.dart';
 
 import 'engine/kinds.dart';
@@ -86,6 +87,8 @@ class AppState extends ChangeNotifier {
   String rs(String key, {String lng = ''}) =>
       (kResultStrings[lng.isEmpty ? code : lng]?[key]) ??
       (kResultExtra[lng.isEmpty ? code : lng]?[key]) ??
+      (kMoreStrings[lng.isEmpty ? code : lng]?[key]) ??
+      kMoreStrings['en']![key] ??
       kResultStrings['en']![key] ?? key;
 
   Future<void> load() async {

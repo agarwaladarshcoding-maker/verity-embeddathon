@@ -164,7 +164,6 @@ class _SchemeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = st(context);
-    final f = s.lang.font;
     return Card2(
       onTap: onTap,
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [

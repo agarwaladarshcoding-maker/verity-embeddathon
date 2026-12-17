@@ -1,134 +1,323 @@
-<p align="center"><img src="extra/logo/verity_1024.png" width="120" alt="Verity logo"></p>
+<p align="center"><img src="extra/logo/verity_1024.png" width="110" alt="Verity logo: a shield with a check mark"></p>
 
 # Verity
 
-**"Is this message real, and what do I do?"** A phone app that checks the scheme and scam messages reaching people on WhatsApp and SMS in India, in 23 languages, and tells them what to do next. **Param 2 Embedding is the only AI model inside it.**
+**Forwarded a message about a government scheme, a bank, a prize? Paste it. Verity tells you if it is real, a scam, or "we cannot tell", in your language, and who to call.**
 
-Built for the BharatGen Embeddathon 2026. [Download the Android APK](../../releases) · hosted embedding proxy: `https://verity-proxy-flax.vercel.app/health`
+An Android app for the scheme and scam messages that reach people on WhatsApp and SMS in India. 23 languages. **Param 2 Embedding is the only AI model inside it.** Built for the BharatGen Embeddathon 2026.
+
+[Install the app](#install-it-on-your-phone) · [See how it works](#screens) · [The numbers, explained](#the-numbers-explained) · [How we are different](#how-we-are-different) · [Architecture](extra/docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md)
 
 <p align="center">
-<img src="extra/screenshots/02_scam.png" width="230" alt="Scam-like result in Hindi">
-<img src="extra/screenshots/03_map.png" width="230" alt="India map coloured by reported scams of the same type">
-<img src="extra/screenshots/06_genuine.png" width="230" alt="Genuine scheme message">
+<img src="extra/screenshots/02_scam.png" width="215" alt="A scam-like message in Hindi with reasons and the 1930 helpline">
+<img src="extra/screenshots/03_map.png" width="215" alt="India map coloured by reports of the same type of scam">
+<img src="extra/screenshots/06_genuine.png" width="215" alt="A genuine scheme message">
+<img src="extra/screenshots/08_finder.png" width="215" alt="Scheme finder: describe a need, get schemes">
 </p>
-<p align="center"><sub>Left to right: a scam-like forward (Hindi, with reasons and the 1930 helpline), the same kind of scam on the India map, a genuine scheme message.</sub></p>
 
-## The numbers at a glance
+## At a glance
 
 | | |
 |---|---|
-| Accuracy on messages the engine had **never seen** | **509 / 588 = 86.6%** (first runs on four sets we wrote, 23 languages plus Hinglish) |
-| Fake or distorted claims called "verified" in the final engine | **0 of 303** (5 of 260 on first runs; each fixed, each now a regression test) |
-| Same messages, keyword search | about 40% right, 140 of 303 fakes called verified |
-| Offline mode (no network, rules only) | 75 to 90% right, still 0 fakes verified |
-| Scheme finder, 38 fresh queries in 13 languages | top-1 **82%**, top-3 **97%**, top-5 **100%** (keyword filter: 8% top-1) |
-| Test messages written | **679** in 5 sets, plus **88** finder queries |
-| Automated tests | **20**, including a gate that fails the build if any fake comes back "verified" |
-| Data | 123 scheme records, 96 fact-checked fakes, 172 scam and 63 genuine exemplars, 29 helplines, 412 scam news reports placed on **36 states and union territories** |
-| Languages | 23 checked; interface and result sentences in 19 (unreviewed by native speakers for 7 of them) |
-| Param 2 calls so far (log) | 771 query calls, 21 corpus batches (892 texts), plus hosted-proxy calls |
+| **What** | Checks a pasted, shared or spoken message and returns one of five outcomes: *verified*, *distorted*, *scam-like*, *can't verify*, *grievance* |
+| **For whom** | People in India who get scheme and money messages in regional languages and cannot easily tell real from fake: farmers, workers, women, older people, first-time smartphone users |
+| **AI inside** | Param 2 Embedding only (no LLM, no re-ranker, no other embedding model, no generated text) |
+| **Languages** | 23 checked; screens and result sentences in 19 |
+| **Accuracy on messages it had never seen** | **509 of 588 = 86.6%**, and **0 of 303** fakes wrongly called "verified" in the final engine |
+| **Beats plain keyword search by** | 86.6% vs about 40% right; keyword search calls 140 of 303 fakes "verified" |
+| **Works offline?** | Yes, in a reduced mode (84.5% right, still 0 fakes verified) |
+| **Install** | `Verity.apk` from [Releases](../../releases); no computer, no account, no sign-up |
+| **Tests** | 41 automated, including a gate that fails the build if any fake comes back "verified" |
+| **Licence** | MIT for code; data keeps its sources' terms ([details](#licensing)) |
 
-**We did not reach 98 to 99% on unseen data and do not claim it.** The tuned numbers on sets we used for fixes are 94 to 100%, but that only shows the fixes work. Reaching 98% honestly needs real users' messages and native-speaker review; see [evaluation/RESULTS.md](evaluation/RESULTS.md).
+## The problem
 
-## What it does and who it is for
+Every week millions of people get forwards like *"PM Kisan: pay Rs 200 to get Rs 12,000, click this link"*, *"your KYC expires today, share the OTP"*, *"double your money in 3 months"*. Real government schemes exist too, with real amounts, but the official pages are in another language and a search engine gives a hundred results.
 
-Millions of people get forwards like *"PM Kisan: pay Rs 200 to get Rs 12,000, click this link"*. They cannot tell a real scheme from a scam, the official sources are in another language, and when real money is stuck they do not know who to call.
+Three things go wrong for the person holding the phone:
 
-You paste a message, share it from WhatsApp ("Share, Verity"), or, if you switch it on, speak it. Verity answers with one of five outcomes, in your language, with the official link or helpline:
+1. **They cannot tell real from fake.** The scam copies the name of a real scheme, so a keyword match proves nothing.
+2. **They cannot read the official source.** It is in English, or a different Indian language, or a long PDF.
+3. **When money is already lost or stuck they do not know who to call.** The 1930 cyber-crime helpline and the scheme's own helpline are rarely in the message.
+
+## Our idea
+
+Verity is not a chatbot. It is a **checker with a spine**: a small set of readable rules wrapped around **meaning-based search** (Param 2 embeddings).
+
+- The rules read what a message *asks for*: money first, an OTP, an unofficial link, an APK, urgency, an amount that contradicts the real scheme.
+- Param 2 reads what a message *means*, across 23 languages, so "पीएम किसान के 12000 मिलेंगे" and "PM Kisan will give 12000" land in the same place, and a message with no scheme name still finds the scam pattern it copies.
+- Neither alone is enough. The rules never know which scheme is real; the embeddings never know that "pay a fee first" is a red flag. **Together** they decide, and when they do not agree the answer is *can't verify*, never a guess.
+- Nothing the user reads is generated. Every sentence was written by a person and is shown in the user's language with the English line beside it. That is why it can be trusted with money advice.
+
+You get one of five outcomes:
 
 | Outcome | Meaning | Example |
 |---|---|---|
 | **Verified** | A real scheme, nothing suspicious | "How much does a farmer get under PM Kisan?" gives the scheme card: who gets it, what you get, documents, what it **never** asks you to pay |
 | **Distorted** | A real scheme with a wrong amount | "PM Kisan now pays Rs 24,000 a year" gives the official amount, Rs 6,000 |
-| **Scam-like** | Fee, OTP, APK, unofficial link, money-doubling, matches a fact-checked fake | "Pay Rs 200 registration for PM Kisan: pmkisan-apply.in" lists the reasons and the cyber-crime helpline |
+| **Scam-like** | Fee, OTP, APK, unofficial link, money-doubling, or matches a fact-checked fake | "Pay Rs 200 registration for PM Kisan: pmkisan-apply.in" lists the reasons and the cyber-crime helpline |
 | **Can't verify** | Invented, vague, or harmless | "Is the PM Free Scooty Scheme real?" says so and never guesses |
 | **Grievance** | Real scheme, payment stuck, or money already lost | "My PM Kisan instalment has not come" gives the right helpline |
 
-Features:
+## How we are different
 
-- **India map of similar scams.** A scam-like result shows "similar scams were reported in N states". The map colours every state by how many news reports of the *same kind* of scam it has (bank/KYC/OTP, digital arrest, investment, job, loan, lottery, bill, fake scheme, other). Filter by type, see the most common ones, tap a state for its headlines. Outlines: DataMeet community maps.
-- **Scheme finder.** On the Schemes screen describe a need in your own words ("I am a widow with two children", "mujhe dukaan ke liye loan chahiye") and Param 2 lists the schemes that fit, even when the scheme text is in another language.
-- **Chats with names.** Checks made in one sitting form one chat, named after the first characters of the first message, saved only on the phone.
-- **Voice input (optional).** Off by default; a switch in Settings turns it on or off.
-- **Accessibility.** Four text sizes (default is a little smaller than before), bold text, high contrast, reduced motion. Scrolling is flat: no stretch or bounce.
-- **Share sheet.** "Share, Verity" from WhatsApp or SMS checks a message without copy and paste.
+We read the public descriptions of many entries in this space (and we did not run their code, so this is about patterns, not about any one project). Three patterns are common, and we built Verity to avoid each:
+
+| Common pattern | The problem for a real user | What Verity does instead |
+|---|---|---|
+| **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 41 automated tests |
+| **A cluster of AI prompts.** Several prompts chained, free text out | Free text can invent a scheme, an amount or a phone number. A made-up helpline number is worse than none | **No generated text.** Every sentence, amount and helpline comes from a reviewed record |
+| **A demo interface.** One screen, English only, or a web page, with no thought for who holds the phone | The people who need it most cannot use it | A designed Android app: Hindi first, 19 interface languages, large text, high contrast, share from WhatsApp, saved chats, a map |
+| **No measurement.** "It works on my examples" | Nobody knows how often it is wrong or how it is wrong | 679 test messages, a confusion matrix, first-run vs tuned numbers shown separately, a keyword baseline, and a build gate for the one error that costs money |
+
+What makes it a **product we intend to keep developing**, not a weekend demo:
+
+- **A real user path:** install an APK, tap Share on a WhatsApp forward, read a result.
+- **Honest numbers and honest limits** (see below), because a safety tool that overclaims is itself a hazard.
+- **A hosted backend** that keeps the key off the phone and out of the repo, so anyone can install and use it today.
+- **A roadmap with designs written down** ([circle to check](extra/docs/CIRCLE_TO_CHECK.md), [a message security layer](extra/docs/SECURITY_LAYER.md)), a contribution guide and a licence.
+
+## Screens
 
 <p align="center">
-<img src="extra/screenshots/05_drawer.png" width="230" alt="Saved chats named by their first characters">
-<img src="extra/screenshots/07_settings.png" width="230" alt="Settings: voice switch and accessibility">
-<img src="extra/screenshots/04_map_state.png" width="230" alt="Tap a state to see its reports">
+<img src="extra/screenshots/01_home.png" width="190" alt="Home">
+<img src="extra/screenshots/02_scam.png" width="190" alt="Scam-like result">
+<img src="extra/screenshots/06_genuine.png" width="190" alt="Genuine result">
+<img src="extra/screenshots/03_map.png" width="190" alt="Map">
+<img src="extra/screenshots/04_map_state.png" width="190" alt="Map, a state selected">
+</p>
+<p align="center">
+<img src="extra/screenshots/05_drawer.png" width="190" alt="Saved chats">
+<img src="extra/screenshots/07_settings.png" width="190" alt="Settings">
+<img src="extra/screenshots/08_finder.png" width="190" alt="Scheme finder">
+<img src="extra/screenshots/09_edge_short.png" width="190" alt="Too-short input">
+<img src="extra/screenshots/11_edge_offline.png" width="190" alt="Offline mode">
 </p>
 
-Everything shown was written by a person. Nothing is generated.
+| Screen | What it does |
+|---|---|
+| **Home / check** | Paste, share from WhatsApp or SMS, or (if switched on) speak. The result has the outcome, the reasons with an icon each, the official scheme or helpline, a call button, and a link to the map |
+| **Result** | Every sentence in your language with the English line beside it. A long forward is folded to six lines so the verdict stays in view |
+| **Map ("similar cases")** | India coloured state by state by how many news reports of the *same type* of scam each state has. Filter by type, see the most common, tap a state for its headlines and links |
+| **Schemes and finder** | Browse 123 schemes by category, or describe a need ("I am a widow with two children") and Param 2 finds the schemes that fit, even across languages |
+| **Chats (drawer)** | Checks made in one sitting form one chat, named after the first characters of its first message, saved only on the phone |
+| **Settings** | Voice input on/off (off by default); text size, bold, high contrast, reduced motion; "How a check works"; clear saved checks |
+| **Edge states** | Too short, very long, offline: each has a plain, translated message (see [edge cases](#what-people-see-when-something-is-odd)) |
 
 ## How a check works
 
-1. `claims.dart`: no model. Reads digits in any Indian script, amounts, links, phone numbers, and flags (fee ask, OTP or code ask, APK, prize, "pay or it is cut", job or loan fee bait). "Never share your OTP" is not flagged; "no fee" is not a fee ask.
-2. `corpus.dart`: the message is embedded by **Param 2** (through our proxy). Mean-centred cosine search against the schemes, 172 scam exemplars, 63 genuine exemplars, fact-checked fakes and helplines. Scheme names are also matched directly, in English and in 10 Indian scripts.
-3. `verdict.dart`: rules over the two. Fixed thresholds, all in one class. A claim that contradicts the matched scheme's amount is never "verified".
-4. `kinds.dart`: plain keywords (no model) tag the message and each news headline with a scam type, which is how the map knows what "similar" means.
-5. `l10n/`: every sentence is a template written by a person. The English line is always shown beside the native one.
-6. No internet or proxy down: the app still answers from step 1 and the name match, and says "limited check". In that mode it only calls a plain question verified.
+```mermaid
+flowchart LR
+  U[Message] --> R[1. Rules, no model: amounts, links, OTP/fee/APK asks, urgency]
+  U --> E[2. Param 2 Embedding via proxy]
+  E --> S[3. Search on the phone: schemes, scam and genuine exemplars, fakes, helplines]
+  R --> D[4. Verdict rules]
+  S --> D
+  D --> O[5. Sentences written by people, in your language]
+  D --> M[6. Scam type and the map]
+```
 
-There is no LLM, no re-ranker, no second embedding model, and no text is generated.
+1. **Rules** (`claims.dart`, no model): digits in any Indian script, amounts with lakh/crore/hazar, links and their domains, phone numbers, and flags: fee ask, OTP or PIN ask, APK, prize, urgency, "pay or it is cut", job or loan fee bait. "Never share your OTP" is not flagged; "no fee" is not a fee ask.
+2. **Embedding** (`checker.dart`): the message goes to the proxy, which adds a fixed retrieval instruction and calls Param 2 (2048 dimensions, first 512 kept).
+3. **Search** (`corpus.dart`): mean-centred cosine similarity against 123 schemes, 172 scam exemplars, 63 genuine exemplars, 96 fact-checked fakes and 29 helplines, all stored in the app. Scheme names are also matched directly, in English and ten scripts.
+4. **Verdict** (`verdict.dart`): rules over the two. Fixed thresholds in one class. A claim that contradicts the matched scheme's amount is never "verified".
+5. **Sentences** (`l10n/`): templates written by people, in the chosen language with the English line beside it.
+6. **Map** (`kinds.dart`): plain keywords tag the message and each news headline with a scam type; the map shows where that type was reported.
+
+Full detail, file map and failure modes: [extra/docs/ARCHITECTURE.md](extra/docs/ARCHITECTURE.md).
+
+## The numbers, explained
+
+All numbers come from files in this repository and can be regenerated (see [Reproduce the numbers](#reproduce-the-numbers)). We separate **first-run** numbers (honest estimate for new messages) from **tuned** numbers (after fixing what a set exposed).
+
+### What we measured
+
+- **679 test messages** in 5 sets, written by us, 23 languages plus Hinglish: `dev_v1` (91), `heldout_a` (133), `heldout_b` (145), `heldout_c` (171), `heldout_d` (139). Every message has an expected label: verified (167), distorted (66), scam-like (237), can't verify (109), grievance (100).
+- **88 scheme-finder queries** in 13 languages, in two sets (50 and 38).
+- Each set after the first was written **after** the previous set's fixes, so a later set is a fresh test of the engine as it then stood. The first run of each set was recorded before any change made because of that set.
+
+### Headline: how often is it right on messages it has not seen?
+
+| Set | Messages | Right on the **first run** | Accuracy | Fakes called verified on the first run |
+|---|---|---|---|---|
+| A | 133 | 113 | 85.0% | 1 of 61 |
+| B | 145 | 130 | 89.7% | 1 of 64 |
+| C | 171 | 146 | 85.4% | 1 of 76 |
+| D | 139 | 120 | 86.3% | 2 of 59 |
+| **All four** | **588** | **509** | **86.6%** | **5 of 260** |
+
+**86.6% is the figure to expect on new messages of the kind we wrote.** Each of the 5 wrongly "verified" fakes was fixed and became a permanent regression test.
+
+### After the fixes (tuned: sets used for fixes, so optimistic)
+
+| Set | Messages | Right | Accuracy | Fakes called verified |
+|---|---|---|---|---|
+| dev_v1 | 91 | 90 | 98.9% | 0 of 43 |
+| heldout_a | 133 | 133 | 100.0% | 0 of 61 |
+| heldout_b | 145 | 141 | 97.2% | 0 of 64 |
+| heldout_c | 171 | 163 | 95.3% | 0 of 76 |
+| heldout_d | 139 | 131 | 94.2% | 0 of 59 |
+| **All** | **679** | **658** | **96.9%** | **0 of 303** |
+
+Why these are higher: the engine was tuned on these very sets. They show the fixes work, not what a stranger's messages will score. **We did not reach 98 to 99% on unseen data and do not claim it.** Getting there honestly needs real users' messages and native-speaker review.
+
+### Where the remaining errors are (confusion matrix, tuned, all 679)
+
+Rows are what the message should get; columns are what Verity returned.
+
+| Expected \ returned | Verified | Distorted | Scam-like | Can't verify | Grievance | Right |
+|---|---|---|---|---|---|---|
+| **Verified** (167) | **161** | 2 | 0 | 4 | 0 | 96.4% |
+| **Distorted** (66) | 0 | **64** | 1 | 1 | 0 | 97.0% |
+| **Scam-like** (237) | 0 | 0 | **230** | 7 | 0 | 97.0% |
+| **Can't verify** (109) | 0 | 0 | 2 | **107** | 0 | 98.2% |
+| **Grievance** (100) | 3 | 0 | 0 | 1 | **96** | 96.0% |
+
+| Outcome | Precision | Recall | F1 |
+|---|---|---|---|
+| Verified | 98.2% | 96.4% | 97.3% |
+| Distorted | 97.0% | 97.0% | 97.0% |
+| Scam-like | 98.7% | 97.0% | 97.9% |
+| Can't verify | 89.2% | 98.2% | 93.4% |
+| Grievance | 100.0% | 96.0% | 98.0% |
+| **Macro average** | | | **96.7%** |
+
+**How to read it.** *Precision*: when Verity says "scam-like", how often it is right. *Recall*: of all real scams, how many it finds. *F1*: one number balancing the two. Look at the off-diagonal cells, they are the story:
+
+- **Zero** fake or distorted messages are called "verified". This is the error that can cost a person money, so it is the one with a build gate.
+- **Seven** scam-like messages were softened to "can't verify": the person is told to be careful, not that it is safe.
+- **Two** genuine messages were wrongly flagged (a bill or notice with a company link) and **four** were not confirmed. A missed confirmation costs one more question; this is the trade we chose.
+- **Three** grievance messages (a stuck payment) were called "verified": the weakest class, because complaint wording is open-ended. The person gets the scheme card, not the helpline.
+
+### What each part adds
+
+Same 679 messages in three modes:
+
+| Mode | Right | Fakes called verified |
+|---|---|---|
+| Keyword search only (what a search box can do) | 269 / 679 = 39.6% | 140 |
+| Rules only, no embedding (offline mode) | 574 / 679 = 84.5% | 0 |
+| **Param 2 + rules (the product)** | **658 / 679 = 96.9%** (86.6% first run) | **0** |
+
+The rules carry the safety (0 fakes verified even offline). Param 2 adds about 12 points of accuracy, mostly by recognising a scam or scheme by meaning across languages without a name or a keyword.
+
+### By language (tuned)
+
+| Language | Messages | Right | | Language | Messages | Right |
+|---|---|---|---|---|---|---|
+| English | 236 | 96.6% | | Hinglish | 104 | 97.1% |
+| Hindi | 115 | 98.3% | | Tamil | 27 | 96.3% |
+| Telugu | 27 | 96.3% | | Bengali | 24 | 100% |
+| Marathi | 24 | 95.8% | | Gujarati | 21 | 100% |
+| Kannada | 21 | 100% | | Malayalam | 14 | 100% |
+| Urdu | 14 | 100% | | Punjabi | 12 | 100% |
+| Odia | 10 | 100% | | Nepali | 6 | 83.3% |
+
+The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali) have only 2 to 5 messages each, so they are a **coverage check, not an accuracy figure**. **Two of them failed: Sindhi 0 of 2 and Santali 0 of 2.** Those languages need more test data and native-speaker review. Full table: [evaluation/METRICS.md](evaluation/METRICS.md).
+
+### Scheme finder
+
+"Describe a need, get schemes." Set 2 was written after set 1's tuning and run once.
+
+| Set | Queries | Right scheme first | In the top 3 | In the top 5 | Keyword filter, first |
+|---|---|---|---|---|---|
+| 1 (tuned after seeing misses) | 50 | 78% | 86% | 86% | 4% |
+| **2 (unseen)** | **38** | **82%** | **97%** | **100%** | **8%** |
+
+### Speed, size and cost
+
+| | |
+|---|---|
+| Hosted proxy round trip (12 calls from the developer's Mac) | median 1.3 s, 90th percentile 1.6 s, worst 1.9 s |
+| Offline fallback | starts after at most 9 seconds without a reply; instant when there is no connection |
+| APK | 79.8 MB (all data and vectors inside) |
+| Code | about 4,700 lines of Dart in the app, 400 lines of tests, 1,400 lines of Python tools and evaluation |
+| Model calls so far | 771 query calls, 21 corpus batches (892 texts) in the local log, plus calls through the hosted proxy |
+
+### What we do not claim
+
+- Not 98 to 99% on unseen data. Not a result on real users' messages (none were used).
+- Not native-speaker reviewed for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri result sentences, nor for the map and accessibility strings in any language.
+- Not a legal or financial advice product. It says what a message looks like and who to call.
+
+### Reproduce the numbers
+
+```bash
+cd src/app && flutter test              # 41 tests; re-runs every set and rewrites evaluation/results/
+cd ../.. && python3 evaluation/report.py    # evaluation/RESULTS.md (headline, first run vs tuned)
+python3 evaluation/metrics.py               # evaluation/METRICS.md (confusion matrix, precision/recall, languages)
+```
+
+No network is needed: the query vectors of every test message are cached in `src/app/assets/data/query_cache.json`. Per-message results: `evaluation/results/outputs/*.csv`.
+
+## What people see when something is odd
+
+A tool for people who may be anxious or in a hurry must not fail silently. Each case below has an automated test or was run on an Android emulator.
+
+| Situation | What Verity does |
+|---|---|
+| Empty text | Nothing is sent |
+| "hi", "ok", an emoji, "?!" | "Too short to check. Paste the whole message, including any link or amount." (in your language) |
+| A 3,000-character forward | The bubble folds to six lines (tap to open) so the verdict stays visible. The first 1,400 and last 500 characters are embedded, the rules read all of it |
+| 100,000 digits, a million spaces, hidden characters, nested brackets | No crash or hang (19 hostile inputs in `test/edge_test.dart`, each under 3 seconds); absurd numbers are ignored as amounts |
+| No internet or airplane mode | Within 9 seconds: "Offline: limited check", still finds OTP/fee/link red flags, the helpline and the map card |
+| Server busy or restarting | One quick retry, then the offline answer |
+| Server key expired or missing | The same offline answer |
+| Language with no translated screens | English text; the message is still checked correctly |
+| Voice not available, or microphone refused | A plain message telling the person to type or paste |
+| Huge text size or high contrast | The layout reflows (Settings, Accessibility) |
+
+<p align="center">
+<img src="extra/screenshots/09_edge_short.png" width="200" alt="Too short">
+<img src="extra/screenshots/10_edge_long.png" width="200" alt="A very long forward, folded, with the verdict in view">
+<img src="extra/screenshots/11_edge_offline.png" width="200" alt="Offline, limited check">
+</p>
 
 ## Every call the product makes to a model
 
 | # | Where | What is sent | Model | When | Logged |
 |---|---|---|---|---|---|
-| 1 | Embedding proxy: `src/server/vercel/api/embed.py` (hosted) or `src/server/proxy.py` (local), `POST /embed` | One user message (max 2000 chars) with the fixed instruction *"Represent this message for finding the matching government scheme, fraud pattern or help channel."*, 2048 dims, first 512 kept | **Param 2 Embedding** | Once per check; identical messages are answered from a cache | Metadata only (time, purpose, count, tokens), **never the message**: `src/data/model_calls.jsonl` for the local proxy, host logs for the hosted one |
-| 2 | `src/tools/embed_corpus.py` | Our own reference texts (schemes, scam exemplars, genuine exemplars, fakes, helplines, news) with no instruction | **Param 2 Embedding** | At build time only, never from the app | same file, `purpose: corpus:*` |
-| 3 | `src/tools/build_query_cache.py` | The evaluation messages in `evaluation/sets/` and `evaluation/finder/` | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
-| 4 | App, **voice input (optional)** | The microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **Off by default.** Only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
+| 1 | Embedding proxy: `src/server/vercel/api/embed.py` (hosted) or `src/server/proxy.py` (local), `POST /embed` | One user message (max 2000 chars) with the fixed instruction *"Represent this message for finding the matching government scheme, fraud pattern or help channel."*, 2048 dims, first 512 kept | **Param 2 Embedding** | Once per check; the scheme finder embeds what you typed; identical messages are answered from a cache | Metadata only (time, purpose, count, tokens), **never the message**: `src/data/model_calls.jsonl` for the local proxy, host logs for the hosted one |
+| 2 | `src/tools/embed_corpus.py` | Our own reference texts (schemes, scam and genuine exemplars, fakes, helplines, news), no instruction | **Param 2 Embedding** | At build time only, never from the app | same file, `purpose: corpus:*` |
+| 3 | `src/tools/build_query_cache.py` | The evaluation messages and finder queries | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
+| 4 | App, **voice input (optional)** | Microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **Off by default.** Only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
 
-**Voice was allowed by the organisers.** The organisers confirmed in the participants' WhatsApp group that on-device speech input may be used. It is still disclosed above as the one step that is not Param 2, it is off by default, and a build without it (`--flavor novoice`: no microphone permission, no voice setting) is one command away.
+**Voice was allowed by the organisers.** The organisers confirmed in the participants' WhatsApp group that on-device speech input may be used. It is still disclosed above as the one step that is not Param 2, it is off by default, and a build without it (`--flavor novoice`: no microphone permission and no voice setting) is one command away.
 
-The Param 2 key lives only on the proxy's host (environment variables). The app never sees it and it is not in this repository.
+The Param 2 key exists only in the proxy host's environment variables. The app never sees it and it is not in this repository. Calls by the scripts in rows 2 and 3 use the key from a local `.env` that is git-ignored.
 
-## Try it
+## Install it on your phone
 
-**On a phone (easiest):** download `Verity.apk` from [Releases](../../releases), allow "install unknown apps", open it. It talks to the hosted proxy, so it works on any network. No computer is needed.
+1. On your Android phone open the [Releases page](../../releases) and download **`Verity.apk`** (80 MB).
+2. Open the file. If Android asks, allow "Install unknown apps" for your browser or file manager.
+3. Open **Verity**, choose your language, and skip or enter a name.
+4. Paste a message, or use the **Share** option on a message in WhatsApp or SMS and choose **Verity**. (Copy the text and tap Paste works everywhere.)
 
-**Run it yourself:** needs Python 3.10+, Flutter 3.41, and the Param 2 URL, key and model name from the event email.
+Requirements: Android 7.0 or newer, an internet connection for full checks (offline gives a reduced check). The APK is debug-signed, which is fine for installing directly; it is not on the Play Store.
+
+**Build it yourself** (Flutter 3.41, Dart 3.11, JDK 17 or newer):
 
 ```bash
-# 1. the proxy (only if you do not want to use the hosted one)
-cp .env.example src/server/.env          # fill in the three values; .env is git-ignored
-cd src/server && VERITY_ENV_FILE=.env python3 proxy.py     # listens on :8787, key stays here
-
-# 2. the app
 cd src/app && flutter pub get
-flutter build apk --release --flavor voice                                  # uses the hosted proxy
-flutter build apk --release --flavor voice --dart-define=PROXY_URL=http://<your computer's IP>:8787   # your own proxy
-flutter build apk --release --flavor novoice --dart-define=VOICE=false      # no microphone permission at all
+flutter build apk --release --flavor voice                         # uses the hosted proxy
+flutter build apk --release --flavor novoice --dart-define=VOICE=false   # no microphone permission at all
+flutter build apk --release --flavor voice --dart-define=PROXY_URL=http://<your-computer-ip>:8787   # your own proxy
 ```
 
-**Host the proxy yourself in two minutes** (Vercel, free tier): `cd src/server/vercel && vercel link`, add `PARAM2_URL`, `PARAM2_API_KEY`, `PARAM2_MODEL` with `vercel env add NAME production`, then `vercel deploy --prod`. Put the URL it prints into the app with `--dart-define=PROXY_URL=...`. A Dockerfile for the stdlib proxy is in `src/server/Dockerfile`.
-
-Tests and evaluation (no network needed, vectors are cached in `src/app/assets/data/query_cache.json`):
+**Run your own proxy.** Needs the Param 2 URL, key and model name from the event email.
 
 ```bash
-cd src/app && flutter test                       # 20 tests, including the regression gate; also rewrites evaluation/results/
-python3 evaluation/report.py                     # rebuilds evaluation/RESULTS.md
+cp .env.example src/server/.env      # fill in the three values; .env is git-ignored
+cd src/server && VERITY_ENV_FILE=.env python3 proxy.py     # listens on :8787
 ```
 
-Rebuild data after editing the registry: `python3 src/tools/extend_corpus.py`, then `VERITY_ENV_FILE=... python3 src/tools/embed_corpus.py`, then `python3 src/tools/pack_vectors.py`. Embed new evaluation messages: `python3 src/tools/build_query_cache.py`. State outlines: `python3 src/tools/build_states.py <states.geojson>`.
+**Host it (free tier on Vercel):** `cd src/server/vercel && vercel link`, add `PARAM2_URL`, `PARAM2_API_KEY`, `PARAM2_MODEL` with `vercel env add NAME production`, then `vercel deploy --prod`. A Dockerfile for the stdlib proxy is in `src/server/Dockerfile`. Check it: `curl <your-url>/health`.
 
-## Results
+Note: anyone who knows a proxy URL can call it. The hosted proxy is rate-limited and caps a message at 2000 characters, but treat the Param 2 key as shared and revoke it after the event.
 
-Full report: [evaluation/RESULTS.md](evaluation/RESULTS.md). Every message and what the product returned: `evaluation/results/outputs/*.csv`.
+## Accessibility
 
-**On messages it had not seen, Verity was right 509 of 588 times: 86.6%.** Those are first runs on four sets we wrote (133, 145, 171 and 139 messages, 23 languages plus Hinglish). On those first runs 5 of 260 fake or distorted claims were wrongly called "verified"; each was fixed and is now a regression test. After the fixes, every one of 588 + 91 messages gets a correct "not verified" for fakes.
-
-| | Param 2 + rules (the product) | Rules only (offline) | Keyword search |
-|---|---|---|---|
-| First run, unseen (588 messages) | **86.6%** | n/a | n/a |
-| After fixes, same sets (tuned, so optimistic) | 94 to 100% | 75 to 90% | about 40% |
-| Fakes wrongly called verified | 0 of 303 | 0 of 303 | 140 of 303 |
-
-**Scheme finder (describe a need, get schemes):** on 38 fresh queries in 13 languages a correct scheme was first for 82%, in the top 3 for 97% and in the top 5 for 100%; a keyword filter gets 8% first place (see the report).
-
-We did not reach 98 to 99% and we do not claim it. The messages are ours, not real users', and the rarer languages were not checked by native speakers. See the report for the weak spots.
+Settings, Accessibility: **four text sizes** (the default is a little smaller than a typical app, "Large" and "Extra large" are there for low vision), **bold text**, **high contrast**, **reduced motion**. Scrolling is flat (no stretch or bounce that enlarges the screen). Every result also shows the English line, and every action has an icon and a word. Screen-reader labels and a read-aloud option are on the roadmap; we have not yet had the app tested by people who use screen readers.
 
 ## Languages tested
 
@@ -137,34 +326,105 @@ All 22 scheduled languages plus English and Hinglish: Assamese, Bengali, Bodo, D
 Tested in depth (20 or more messages): English, Hindi, Hinglish, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu. Tested lightly (a few messages each, ours, unreviewed): Assamese, Nepali, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali. 
 ## Limits
 
-- Grievance wording is open-ended, so that class is the weakest.
+- Grievance wording is open-ended, so that class is the weakest (96.0% tuned, three called verified).
 - A scheme described without its name can match a real scheme by similarity. A genuine bill or bank notice with a company link can be called scam-like.
 - Scheme amounts come from public pages and are noisy for some schemes, so the wrong-amount check is cautious.
-- The map counts news reports, placed by the state named in the headline. It shows where a kind of scam was *reported*, not how common it is, and it cannot know where the user's message came from.
-- Scam types on the map come from plain keywords, so some headlines land in "other".
-- The hosted proxy uses the event's key, which may stop working after the event; the app then falls back to the limited check. Anyone with the proxy URL can call it, so it is rate-limited and capped at 2000 characters per message.
-- The APK is debug-signed (fine for installing directly, not for the Play Store).
-- The result sentences and the new map and accessibility strings for 7 languages were written by us and have not been reviewed by native speakers. State names are shown in English except in Hindi.
+- The map counts **news reports**, placed by the state named in the headline. It shows where a kind of scam was *reported*, not how common it is, and it cannot know where the user's message came from. Scam types come from plain keywords, so some headlines land in "other".
+- Test messages are ours, not real users'. The rarer languages have few messages and two of them failed.
+- The hosted proxy uses the event's key, which may stop working after the event; the app then falls back to the limited check.
+- Share-to-Verity was tested with Android's share intent on an emulator, not yet inside every version of WhatsApp or every SMS app.
+- Fonts are downloaded the first time the app runs online; offline on a first run the phone's own font is used.
+- The APK is debug-signed and 80 MB.
+- Result sentences for 7 languages, and the map and accessibility strings for all languages except English and Hindi, were written by us and not reviewed by native speakers. State names are shown in English except in Hindi.
 
-## Where it goes next
+## Roadmap
 
-- **Circle to check**: select text in a screenshot, read it on the phone with OCR, check it ([design](extra/docs/CIRCLE_TO_CHECK.md)). On-device OCR reads Latin and Devanagari first, about 10 of the 23 languages; others need a second engine.
-- **A security layer for incoming messages**: opt-in warning when a risky SMS or WhatsApp message arrives, with a local pre-filter so ordinary chat never leaves the phone ([design](extra/docs/SECURITY_LAYER.md)), and an MCP tool so AI assistants can call Verity.
-- **Native-speaker review** of the rarer languages, and real users' messages for evaluation.
+| Next | Why | Status |
+|---|---|---|
+| **Circle to check**: select text in a screenshot, read it on the phone with OCR, check it | Many scams arrive as images | Designed: [CIRCLE_TO_CHECK.md](extra/docs/CIRCLE_TO_CHECK.md). On-device OCR reads Latin and Devanagari first (about 10 of 23 languages) |
+| **Message security layer**: opt-in warning when a risky SMS or WhatsApp message arrives, with a local pre-filter so ordinary chat never leaves the phone; plus an MCP tool so AI assistants can call Verity | Warn before the tap, not after | Designed: [SECURITY_LAYER.md](extra/docs/SECURITY_LAYER.md) |
+| Native-speaker review of every language, and real (consented) messages for evaluation | The honest path from 86.6% towards the high 90s | Needs partners |
+| Screen-reader labels, read-aloud, user testing with people who use assistive tech | Accessibility beyond text size and contrast | Planned |
+| Offline fonts, release signing, Play Store listing | Easier install and first run | Planned |
+| More helplines, state-level schemes, partnerships with fact-checkers | Coverage and freshness | Planned |
+
+## Contributing
+
+Contributions are welcome: native-speaker review, new test messages, schemes, helplines, screens. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The short version:
+
+1. Param 2 Embedding stays the only AI model; nothing generated is shown to users.
+2. Never commit a key; never log message text.
+3. `cd src/app && flutter test` must pass, including the gate that no fake comes back "verified".
+4. Write new test messages **before** looking at the engine's answers, and report first-run and tuned numbers separately.
+
+## Licensing
+
+| Part | Licence |
+|---|---|
+| Code in this repository (app, proxy, tools, evaluation scripts) | **MIT**, see [LICENSE](LICENSE) |
+| Documentation, logo, screenshots, our scam and genuine exemplars, test messages and result sentences | MIT, same as the code |
+| Scheme records | Derived from public government pages (myScheme and official portals); keep the source credit when reusing |
+| Fact-check entries | Title, excerpt and link only; copyright stays with Newschecker, Factly, Fact Crescendo |
+| News headlines | Headline and link only, publisher named; copyright stays with each publisher |
+| State outlines | DataMeet community maps, CC BY 2.5 India (attribution required), simplified |
+| Fonts | Noto Sans family and DM Sans, SIL Open Font License, via Google Fonts |
+| Libraries | Flutter, Dart and the packages in `src/app/pubspec.yaml`, each under its own permissive licence |
+| Param 2 Embedding | Used through the event's API under BharatGen's terms; not redistributed here |
 
 ## Repo layout
 
 ```
-README.md        this file
-.env.example     variable names only
-.gitignore       lists .env
-requirements.txt Python needs only the standard library
-src/app          the Flutter app (screens, engine, 23-language strings, tests)
-src/server       the embedding proxy (local, Dockerfile, and vercel/ for hosting)
-src/tools        data and embedding scripts
+README.md  LICENSE  CONTRIBUTING.md  llms.txt  .env.example  .gitignore  requirements.txt
+src/app          the Flutter app: lib/engine (logic), lib/screens, lib/l10n (sentences), test, assets, android
+src/server       the embedding proxy: proxy.py (local), Dockerfile, vercel/ (hosted)
+src/tools        data and embedding build scripts
 src/data         registry (JSON), vectors, model-call log
-evaluation       test sets, results, report
-extra            logo, screenshots, design notes, checklists
+evaluation       test sets, per-message results, RESULTS.md, METRICS.md, report scripts
+extra            logo, screenshots, ARCHITECTURE.md, design notes, checklists
+```
+
+## FAQ
+
+**Is this an AI chatbot?** No. The only model is Param 2 Embedding, which turns text into numbers for search. Rules decide; people wrote every sentence.
+
+**Does it send my messages anywhere?** The text of a message you check goes once to the embedding proxy to be turned into numbers. It is not logged or stored there. Your chats stay on your phone. Voice input is off by default.
+
+**Why can it say "can't verify"?** Because guessing is how people lose money. It would rather say it does not know.
+
+**How accurate is it?** 86.6% on first runs of messages it had never seen (509 of 588); 0 of 303 fakes called verified in the final engine. Details above.
+
+**Does it work offline?** Yes, in a reduced mode: it still catches OTP, fee, APK and unofficial-link red flags and shows the helpline.
+
+**Which languages?** 23 are checked; 19 have translated screens. See the table above for how well each was tested.
+
+**Can I trust a "verified"?** It means "this matches a real scheme and nothing in the message looks like a scam". It is not a guarantee: always use the official link or helpline shown before paying anyone.
+
+**Who made it?** A student team for the BharatGen Embeddathon 2026. The code was written with an AI coding assistant; none of that assistant runs inside the product.
+
+## Machine-readable summary
+
+```yaml
+name: Verity
+type: android-app
+purpose: classify forwarded messages as scheme-verified, distorted, scam-like, cannot-verify, or grievance; route to official link or helpline
+ai_models_in_product: [Param 2 Embedding]
+non_param2_steps: [optional on-device voice input via the phone's speech recogniser, off by default]
+generated_text_shown_to_users: false
+languages_checked: 23
+languages_with_translated_ui: 19
+license_code: MIT
+accuracy_first_run_unseen: {correct: 509, total: 588, percent: 86.6}
+accuracy_tuned_all_sets: {correct: 658, total: 679, percent: 96.9, note: tuned on these sets}
+fakes_called_verified_final: {count: 0, of: 303}
+fakes_called_verified_first_runs: {count: 5, of: 260}
+baselines: {keyword_search_percent: 39.6, rules_only_offline_percent: 84.5}
+scheme_finder_unseen: {queries: 38, top1_percent: 82, top3_percent: 97, top5_percent: 100}
+tests: 41
+data: {schemes: 123, fact_checked_fakes: 96, scam_exemplars: 172, genuine_exemplars: 63, helplines: 29, news_reports: 412, map_regions: 36}
+not_claimed: [98-99% accuracy on unseen data, native-speaker review of rarer languages, play-store readiness]
+run_tests: "cd src/app && flutter test"
+regenerate_numbers: ["python3 evaluation/report.py", "python3 evaluation/metrics.py"]
+key_files: [src/app/lib/engine/verdict.dart, src/app/lib/engine/claims.dart, src/app/lib/engine/corpus.dart, evaluation/METRICS.md, extra/docs/ARCHITECTURE.md]
 ```
 
 ## Credits

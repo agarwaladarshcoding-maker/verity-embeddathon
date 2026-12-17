@@ -151,7 +151,7 @@ bool _hasUnnegated(RegExp re, String t) {
 
 int? _parseAmount(String numStr, String after) {
   final v = double.tryParse(numStr.replaceAll(',', ''));
-  if (v == null) return null;
+  if (v == null || !v.isFinite || v > 1e12) return null; // absurdly long digit strings are not money
   var mult = 1.0;
   final a = after.trimLeft().toLowerCase();
   if (RegExp(r'^(lakh|lac|lakhs|लाख|লক্ষ|லட்சம்|లక్ష|લાખ|ಲಕ್ಷ|ലക്ഷം)').hasMatch(a)) {
@@ -161,11 +161,13 @@ int? _parseAmount(String numStr, String after) {
   } else if (RegExp(r'^(thousand|k\b|hazar|hazaar|हज़ार|हजार|হাজার|ஆயிரம்|వేల|હજાર|ಸಾವಿರ|ആയിരം)').hasMatch(a)) {
     mult = 1000;
   }
-  return (v * mult).round();
+  final out = v * mult;
+  return out.isFinite && out < 1e14 ? out.round() : null;
 }
 
 Claims extractClaims(String raw) {
-  final t = normalizeDigits(raw).toLowerCase();
+  // A pasted novel is not a forward: only the first 20,000 characters are read.
+  final t = normalizeDigits(raw.length > 20000 ? raw.substring(0, 20000) : raw).toLowerCase();
 
   // links first, so their digits are not mistaken for amounts
   final links = <LinkInfo>[];

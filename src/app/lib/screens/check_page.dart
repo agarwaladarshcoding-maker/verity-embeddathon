@@ -255,15 +255,7 @@ class _TurnView extends StatelessWidget {
     final s = st(context);
     final f = s.lang.font;
     final v = t.verdict;
-    final bubble = Align(
-      alignment: AlignmentDirectional.centerEnd,
-      child: Container(
-        constraints: BoxConstraints(maxWidth: MediaQuery.of(context).size.width * .78),
-        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
-        decoration: BoxDecoration(color: const Color(0xFF5C4A3E), borderRadius: BorderRadius.circular(26)),
-        child: Text(t.text, style: body(f, 17)),
-      ),
-    );
+    final bubble = _Bubble(t.text, f);
     if (v == null) {
       return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         bubble,
@@ -407,6 +399,7 @@ class _TurnView extends StatelessWidget {
         'rReturn' => Icons.trending_up_rounded,
         'rScamLike' => Icons.report_gmailerrorred_rounded,
         'rFake' => Icons.fact_check_outlined,
+        'rShort' => Icons.short_text_rounded,
         _ => Icons.check_rounded,
       };
 }
@@ -451,4 +444,39 @@ class _Action extends StatelessWidget {
         ]),
         onTap: onTap,
       );
+}
+
+/// The user's message. A long forward is folded to a few lines so the verdict stays on screen; tap to unfold.
+class _Bubble extends StatefulWidget {
+  final String text, font;
+  const _Bubble(this.text, this.font);
+  @override
+  State<_Bubble> createState() => _BubbleState();
+}
+
+class _BubbleState extends State<_Bubble> {
+  bool open = false;
+  static const _fold = 6;
+  @override
+  Widget build(BuildContext context) {
+    final long = widget.text.length > 220 || '\n'.allMatches(widget.text).length >= _fold;
+    return Align(
+      alignment: AlignmentDirectional.centerEnd,
+      child: GestureDetector(
+        onTap: long ? () => setState(() => open = !open) : null,
+        child: Container(
+          constraints: BoxConstraints(maxWidth: MediaQuery.of(context).size.width * .78),
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+          decoration: BoxDecoration(color: const Color(0xFF5C4A3E), borderRadius: BorderRadius.circular(26)),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+            Text(widget.text,
+                maxLines: long && !open ? _fold : null,
+                overflow: long && !open ? TextOverflow.ellipsis : TextOverflow.visible,
+                style: body(widget.font, 17)),
+            if (long) Icon(open ? Icons.expand_less_rounded : Icons.expand_more_rounded, size: 22, color: C.muted),
+          ]),
+        ),
+      ),
+    );
+  }
 }

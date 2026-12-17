@@ -61,5 +61,7 @@ class handler(BaseHTTPRequestHandler):
             if not (URL and KEY and MODEL): return self._send(503, {"error": "model not configured"})
             vec = _embed(text)
             self._send(200, {"embedding": vec, "dim": len(vec), "cached": False})
+        except (ValueError, KeyError, TypeError, AttributeError):
+            self._send(400, {"error": "body must be JSON like {\"text\": \"...\"}"})
         except Exception as e:
             self._send(502, {"error": type(e).__name__})

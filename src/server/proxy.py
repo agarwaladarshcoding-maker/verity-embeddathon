@@ -75,6 +75,8 @@ class H(BaseHTTPRequestHandler):
             if not (URL and KEY and MODEL): return self._send(503, {"error": "model not configured"})
             vec, cached = embed(text)
             self._send(200, {"embedding": vec, "dim": len(vec), "cached": cached})
+        except (ValueError, KeyError, TypeError, AttributeError):
+            self._send(400, {"error": "body must be JSON like {\"text\": \"...\"}"})
         except Exception as e:
             self._send(502, {"error": type(e).__name__})
     def log_message(self, *a): pass  # no request logging: messages are private

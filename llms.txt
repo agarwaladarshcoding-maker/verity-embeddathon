@@ -1,0 +1,29 @@
+# Verity
+
+> Verity is an Android app (Flutter) that checks forwarded WhatsApp/SMS messages for Indian government schemes and scams, in 23 languages, and says what to do next. Param 2 Embedding (BharatGen) is the only AI model inside the product. Built for the BharatGen Embeddathon 2026. Licence: MIT (code); data keeps its sources' terms.
+
+## Read first
+- [README.md](README.md): what it is, who it is for, results, how to run, every model call, limits, credits
+- [extra/docs/ARCHITECTURE.md](extra/docs/ARCHITECTURE.md): the pipeline, file map, privacy model, failure modes
+- [evaluation/RESULTS.md](evaluation/RESULTS.md): headline accuracy, first run vs tuned, baselines
+- [evaluation/METRICS.md](evaluation/METRICS.md): confusion matrix, precision/recall, per-language, per-set
+- [CONTRIBUTING.md](CONTRIBUTING.md): rules, setup, where to change what
+
+## Key facts (verify with the commands in the README)
+- Only AI model: Param 2 Embedding. No LLM, no other embedding model, no re-ranker, no generated text. Optional voice input uses the phone's own speech recogniser (not Param 2), off by default, disclosed.
+- Five outcomes: verified, distorted, scam-like, can't verify, grievance.
+- Unseen-data accuracy (first run, 4 hand-written sets, 588 messages): 509/588 = 86.6%. Tuned accuracy on all 679 messages: 96.9% (not a promise for new data).
+- Fake or distorted claims wrongly called verified: 0 of 303 in the final engine; 5 of 260 on first runs (each fixed and now a regression test).
+- Keyword-search baseline on the same messages: 39.6% right, 140 fakes called verified.
+- Offline rules-only mode: 84.5% right, 0 fakes called verified.
+- Scheme finder on an unseen set (38 queries, 13 languages): top-1 82%, top-3 97%, top-5 100%.
+- Data: 123 schemes, 96 fact-checked fakes, 172 scam and 63 genuine exemplars, 29 helplines, 412 news reports on a 36-region India map.
+- Tests: 41, including a gate that fails if any fake comes back verified. Run: `cd src/app && flutter test`.
+- Not claimed: 98 to 99% accuracy on unseen data; native-speaker review of rarer languages; Play Store readiness (APK is debug-signed).
+
+## Code map
+- src/app/lib/engine/: claims.dart, corpus.dart, verdict.dart, checker.dart, kinds.dart
+- src/app/lib/l10n/: all user-facing sentences
+- src/server/: embedding proxy (local and Vercel)
+- src/tools/: data build scripts
+- evaluation/: test sets, outputs, reports
