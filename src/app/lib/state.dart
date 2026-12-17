@@ -2,10 +2,13 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'theme.dart';
 import 'l10n/strings.dart';
 import 'l10n/strings_d.dart';
 import 'l10n/strings_f.dart';
 import 'engine/checker.dart';
+
+import 'engine/kinds.dart';
 import 'engine/verdict.dart';
 
 class Scheme {
@@ -29,10 +32,12 @@ class Scheme {
 }
 
 class Report {
-  final String title, source, date, place, state;
+  final String title, source, date, place, state, kind, link;
   final double lat, lon;
   Report.fromJson(Map<String, dynamic> j)
       : title = j['title'],
+        kind = scamKind(j['title'] ?? ''),
+        link = j['link'] ?? '',
         source = j['source'] ?? '',
         date = j['date'] ?? '',
         place = j['place'] ?? '',
@@ -45,10 +50,14 @@ class Report {
 class Check {
   final String text, verdict;
   final DateTime at;
-  Check(this.text, this.verdict, this.at);
-  Map<String, dynamic> toJson() => {'t': text, 'v': verdict, 'a': at.toIso8601String()};
+  /// Checks made in one sitting share a chat id; the chat is named after its first message.
+  final String chat;
+  Check(this.text, this.verdict, this.at, {String? chat}) : chat = chat ?? at.microsecondsSinceEpoch.toString();
+  String get kind => scamKind(text);
+  Map<String, dynamic> toJson() => {'t': text, 'v': verdict, 'a': at.toIso8601String(), 'c': chat};
   Check.fromJson(Map<String, dynamic> j)
-      : text = j['t'], verdict = j['v'], at = DateTime.parse(j['a']);
+      : text = j['t'], verdict = j['v'], at = DateTime.parse(j['a']),
+        chat = j['c'] ?? DateTime.parse(j['a']).microsecondsSinceEpoch.toString();
 }
 
 class AppState extends ChangeNotifier {
@@ -57,9 +66,18 @@ class AppState extends ChangeNotifier {
   bool onboarded = false;
   /// Voice input is off until the user turns it on in Settings.
   bool voiceOn = false;
+  /// Accessibility: text size step (0 small .. 3 extra large), bold text, high contrast, reduced motion.
+  int textStep = 1;
+  bool boldText = false, highContrast = false, reduceMotion = false;
+  static const textScales = [0.86, 0.94, 1.08, 1.25];
+  double get textScale => textScales[textStep.clamp(0, 3)];
   List<Scheme> schemes = [];
   List<Report> reports = [];
   List<Check> history = [];
+  /// Scam kind the map is filtered to; fromCheck is true when it came from a result card.
+  String? mapKind;
+  bool mapFromCheck = false;
+  void setMapKind(String? k, {bool fromCheck = false}) { mapKind = k; mapFromCheck = fromCheck; notifyListeners(); }
   SharedPreferences? _p;
   Checker? checker;
 
@@ -76,6 +94,11 @@ class AppState extends ChangeNotifier {
     name = _p!.getString('name') ?? '';
     onboarded = _p!.getBool('onboarded') ?? false;
     voiceOn = _p!.getBool('voice') ?? false;
+    textStep = _p!.getInt('textStep') ?? 1;
+    boldText = _p!.getBool('bold') ?? false;
+    highContrast = _p!.getBool('hc') ?? false;
+    reduceMotion = _p!.getBool('rm') ?? false;
+    C.highContrast = highContrast;
     history = (_p!.getStringList('history') ?? [])
         .map((s) => Check.fromJson(jsonDecode(s)))
         .toList();
@@ -141,6 +164,30 @@ class AppState extends ChangeNotifier {
     voiceOn = on;
     _p?.setBool('voice', on);
     notifyListeners();
+  }
+
+  void setTextStep(int v) { textStep = v; _p?.setInt('textStep', v); notifyListeners(); }
+  void setBold(bool v) { boldText = v; _p?.setBool('bold', v); notifyListeners(); }
+  void setContrast(bool v) { highContrast = v; C.highContrast = v; _p?.setBool('hc', v); notifyListeners(); }
+  void setMotion(bool v) { reduceMotion = v; _p?.setBool('rm', v); notifyListeners(); }
+
+  /// News reports per state, optionally only one scam kind. The map colours states by this.
+  Map<String, int> stateCounts({String? kind}) {
+    final m = <String, int>{};
+    for (final r in reports) {
+      if (r.state.isEmpty || (kind != null && r.kind != kind)) continue;
+      m[r.state] = (m[r.state] ?? 0) + 1;
+    }
+    return m;
+  }
+
+  /// Scam kinds ordered by how many news reports there are.
+  List<MapEntry<String, int>> commonKinds() {
+    final m = <String, int>{};
+    for (final r in reports) { m[r.kind] = (m[r.kind] ?? 0) + 1; }
+    // "other" goes last: the named kinds are the useful ones
+    return m.entries.toList()
+      ..sort((a, b) => a.key == 'other' ? 1 : b.key == 'other' ? -1 : b.value.compareTo(a.value));
   }
 
   void clearHistory() {

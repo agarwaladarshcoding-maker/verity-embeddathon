@@ -65,7 +65,10 @@ class _ShellState extends State<Shell> {
   void openHistory(Check c) {
     Navigator.pop(context);
     setState(() => page = Page.check);
-    WidgetsBinding.instance.addPostFrameCallback((_) => checkKey.currentState?.show(c.text));
+    final all = st(context, listen: false).history.where((x) => x.chat == c.chat).toList()
+      ..sort((a, b) => a.at.compareTo(b.at));
+    WidgetsBinding.instance
+        .addPostFrameCallback((_) => checkKey.currentState?.showChat([for (final x in all) x.text], c.chat));
   }
 
   @override
@@ -79,7 +82,10 @@ class _ShellState extends State<Shell> {
           builder: (ctx) => IndexedStack(
             index: page.index,
             children: [
-              CheckPage(key: checkKey, onNew: () {
+              CheckPage(key: checkKey, onMap: (k) {
+                st(context, listen: false).setMapKind(k, fromCheck: true);
+                setState(() => page = Page.map);
+              }, onNew: () {
                 setState(() => page = Page.check);
                 checkKey.currentState?.reset();
               }),
@@ -135,7 +141,7 @@ class _SideDrawer extends StatelessWidget {
             _NavItem(Icons.article_outlined, s.t('schT'), page == Page.schemes, () => onGo(Page.schemes)),
             _NavItem(Icons.public_rounded, s.t('casesT'), page == Page.map, () => onGo(Page.map)),
             const SizedBox(height: 10),
-            const Divider(color: C.line, height: 1),
+            Divider(color: C.line, height: 1),
             const SizedBox(height: 10),
             Expanded(
               child: groups.isEmpty
@@ -153,7 +159,7 @@ class _SideDrawer extends StatelessWidget {
                       ]
                     ]),
             ),
-            const Divider(color: C.line, height: 1),
+            Divider(color: C.line, height: 1),
             const SizedBox(height: 10),
             if (groups.isNotEmpty)
               Padding(
@@ -191,7 +197,14 @@ class _SideDrawer extends StatelessWidget {
     final now = DateTime.now();
     final today = DateTime(now.year, now.month, now.day);
     final out = <String, List<Check>>{};
+    // one row per chat: the oldest message in the chat names it
+    final first = <String, Check>{};
     for (final c in h) {
+      final f = first[c.chat];
+      if (f == null || c.at.isBefore(f.at)) first[c.chat] = c;
+    }
+    final seen = <String>{};
+    for (final c in h.where((x) => seen.add(x.chat)).map((x) => first[x.chat]!)) {
       final d = DateTime(c.at.year, c.at.month, c.at.day);
       final diff = today.difference(d).inDays;
       final k = diff <= 0 ? s.t('today') : diff == 1 ? s.t('yday') : s.t('l7');
@@ -232,6 +245,12 @@ class _NavItem extends StatelessWidget {
   }
 }
 
+/// Chat name: the first few characters of the first message.
+String _title(String t) {
+  final one = t.replaceAll(RegExp(r'\s+'), ' ').trim();
+  return one.length <= 28 ? one : '${one.substring(0, 28).trimRight()}…';
+}
+
 class _HistoryRow extends StatelessWidget {
   final Check c;
   final VoidCallback onTap;
@@ -248,7 +267,7 @@ class _HistoryRow extends StatelessWidget {
           CircleAvatar(radius: 6, backgroundColor: color),
           const SizedBox(width: 12),
           Expanded(
-              child: Text(c.text,
+              child: Text(_title(c.text),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: body(st(context).lang.font, 16))),

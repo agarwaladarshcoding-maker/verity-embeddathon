@@ -7,8 +7,8 @@ import 'claims.dart';
 import 'corpus.dart';
 import 'verdict.dart';
 
-/// Where the embedding proxy lives. Set with --dart-define=PROXY_URL=https://...
-const kProxyUrl = String.fromEnvironment('PROXY_URL', defaultValue: 'http://127.0.0.1:8787');
+/// Where the embedding proxy lives. Hosted proxy by default (src/server/vercel). Override with --dart-define=PROXY_URL=http://<your-ip>:8787 for a local proxy.
+const kProxyUrl = String.fromEnvironment('PROXY_URL', defaultValue: 'https://verity-proxy-flax.vercel.app');
 
 class Checker {
   final Corpus corpus;

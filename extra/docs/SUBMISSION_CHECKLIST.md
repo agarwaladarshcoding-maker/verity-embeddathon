@@ -102,17 +102,17 @@ extra/             optional: slides, screenshots, demo video
 
 | # | Item | Why | Status |
 |---|---|---|---|
-| 1 | Voice input, off by default, switch in Settings | You asked for it | **Done.** Two APKs: `Verity.apk` (voice) and `Verity-novoice.apk` (no microphone permission at all) |
+| 1 | Voice input, off by default, switch in Settings | You asked for it | **Done.** One APK (`Verity.apk`) with the switch. README states the organisers allowed it in the participants' WhatsApp group. Add a screenshot of that message to `extra/` as evidence. `--flavor novoice` still builds a version with no microphone permission |
 | 2 | Larger evaluation with held-out sets and a keyword baseline | Honest numbers | **Done.** First run on unseen sets: **509/588 = 86.6%**. After fixes (tuned, so optimistic) 94 to 100%. 98 to 99% is **not** reached on unseen data and is not claimed |
 | 3 | Fix the known gaps | Solidity | **Done** where the tests showed them. Weak: grievance class, rare languages, invented schemes that sound real |
-| 3b | Scheme finder by situation; share-sheet intake from WhatsApp | Covers the finder repos | **Done.** Unseen finder set: top-1 81.6%, top-3 97.4%, top-5 100% (keyword 7.9% top-1) |
-| 4 | Rebuild APKs; test on a real phone | You judge it by using it | APKs rebuilt 17 Dec. **You** install and try (Mac and phone on one Wi-Fi, proxy running) |
+| 3b | Scheme finder by situation; share-sheet intake; state map of similar scams; named chats; accessibility; logo | Covers the finder repos, usefulness | **Done.** Unseen finder set: top-1 81.6%, top-3 97.4%, top-5 100% (keyword 7.9% top-1) |
+| 4 | Rebuild APK; test on a real phone | You judge it by using it | Rebuilt and installed on the team phone over USB on 17 Dec. Works on any network through the hosted proxy |
 | 5 | Required layout | Judges look in fixed places | **Done** |
 | 6 | README | Required | **Done** (re-read once before submitting) |
 | 7 | Secret scan | Public repo | Clean on 17 Dec. **Repeat before the push** |
-| 8 | Ask in the WhatsApp group: is the phone's speech recogniser allowed? | Decides the voice row | **You.** Until answered, submit the **novoice** build and keep voice off |
+| 8 | Voice allowed? | Decides the voice row | **Answered by organisers (per the team).** Keep the screenshot |
 | 9 | Create the **public** GitHub repo; push; open it in a private window | Required | **You** (we do not push without your say) |
-| 10 | Host the proxy over HTTPS (optional live demo link) | Preferred by judges | Open |
+| 10 | Host the proxy over HTTPS (live demo link) | Preferred by judges | **Done**: `https://verity-proxy-flax.vercel.app` (Vercel, key in its env vars). Watch the event key's expiry |
 | 11 | Names, ages, phone, email, Techfest IDs | Form | **You** |
 | 12 | Team lead submits **once**, before **9 pm IST** | Required | **You** |
 | 13 | After submitting: keep the proxy up if you demo; the event key may stop at 9 pm | Top-10 demo | **You** |

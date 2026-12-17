@@ -98,7 +98,7 @@ class _SchemesPageState extends State<SchemesPage> {
           decoration: InputDecoration(
             hintText: s.t('sSch'),
             hintStyle: body(f, 17, color: C.muted),
-            prefixIcon: const Icon(Icons.search_rounded, color: C.muted),
+            prefixIcon: Icon(Icons.search_rounded, color: C.muted),
             filled: true,
             fillColor: C.surface2,
             contentPadding: const EdgeInsets.symmetric(vertical: 16),
@@ -143,7 +143,7 @@ class _SchemesPageState extends State<SchemesPage> {
                 const SizedBox(height: 12),
               ],
             if (!searching && (semantic?.isNotEmpty ?? false) && list.isNotEmpty)
-              const Padding(padding: EdgeInsets.symmetric(vertical: 6), child: Divider(color: C.line)),
+              Padding(padding: const EdgeInsets.symmetric(vertical: 6), child: Divider(color: C.line)),
             for (var i = 0; i < list.length; i++) ...[
               if (semantic == null || !semantic!.contains(list[i]))
                 _SchemeCard(list[i], () => Navigator.push(context,
@@ -282,7 +282,7 @@ class SchemeDetail extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(top: 8),
                     child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      const Icon(Icons.check_circle_rounded, size: 20, color: C.muted),
+                      Icon(Icons.check_circle_rounded, size: 20, color: C.muted),
                       const SizedBox(width: 10),
                       Expanded(child: Text(b.length > 120 ? '${b.substring(0, 118)}…' : b, style: body('DM Sans', 15, color: C.muted))),
                     ]),

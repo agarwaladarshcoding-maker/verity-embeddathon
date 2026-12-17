@@ -6,9 +6,11 @@ class C {
   static const bg = Color(0xFF1F1D1A);
   static const surface = Color(0xFF2A2825);
   static const surface2 = Color(0xFF34312D);
-  static const line = Color(0xFF3F3B36);
+  static Color get line => highContrast ? const Color(0xFF8A8278) : const Color(0xFF3F3B36);
   static const text = Color(0xFFF3EEE6);
-  static const muted = Color(0xFFA9A196);
+  /// High-contrast mode lifts the grey text and borders. Set from Settings.
+  static bool highContrast = false;
+  static Color get muted => highContrast ? const Color(0xFFE4DDD2) : const Color(0xFF9F978B);
   static const accent = Color(0xFFD97757);
   static const accentDeep = Color(0xFF8E4A3A);
   static const green = Color(0xFF3F6B4A);

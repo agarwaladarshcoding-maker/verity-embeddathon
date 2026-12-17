@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../engine/verdict.dart';
 import '../l10n/strings.dart';
+import '../engine/kinds.dart';
 import '../state.dart';
 import '../theme.dart';
 import '../widgets.dart';
@@ -18,7 +19,8 @@ class _Turn {
 /// Home screen: ask box plus the running thread of checks.
 class CheckPage extends StatefulWidget {
   final VoidCallback onNew;
-  const CheckPage({super.key, required this.onNew});
+  final void Function(String kind) onMap;
+  const CheckPage({super.key, required this.onNew, required this.onMap});
   @override
   State<CheckPage> createState() => CheckPageState();
 }
@@ -30,16 +32,26 @@ class CheckPageState extends State<CheckPage> {
   final _voice = Voice();
   bool _listening = false;
 
+  /// All checks made before "new check" belong to one chat, named after the first message.
+  String? _chat;
+
   void reset() => setState(() {
+        _chat = null;
         turns.clear();
         ctl.clear();
       });
 
   /// Re-opens a past check from the drawer history (re-runs it: results are not stored).
-  void show(String text) {
+  void show(String text) => showChat([text], null);
+
+  /// Re-opens a saved chat: every message in it is checked again, in order.
+  void showChat(List<String> texts, String? chat) {
     _fromHistory = true;
-    setState(() => turns..clear()..add(_Turn(text)));
-    _run(turns.last);
+    _chat = chat;
+    setState(() => turns..clear()..addAll(texts.map(_Turn.new)));
+    for (final t in List.of(turns)) {
+      _run(t);
+    }
   }
 
   Future<void> _run(_Turn t) async {
@@ -49,7 +61,8 @@ class CheckPageState extends State<CheckPage> {
     setState(() => t.verdict = v);
     final isNew = !s.history.any((c) => c.text == t.text && DateTime.now().difference(c.at).inSeconds < 5);
     if (isNew && !_fromHistory) {
-      s.addCheck(Check(t.text, v.v == V.scam || v.v == V.distorted ? 'scam' : v.v == V.verified ? 'safe' : 'unsure', DateTime.now()));
+      _chat ??= DateTime.now().microsecondsSinceEpoch.toString();
+      s.addCheck(Check(t.text, v.v == V.scam || v.v == V.distorted ? 'scam' : v.v == V.verified ? 'safe' : 'unsure', DateTime.now(), chat: _chat));
     }
     _fromHistory = false;
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -131,7 +144,7 @@ class CheckPageState extends State<CheckPage> {
             : ListView(
                 controller: scroll,
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-                children: [for (final t in turns) _TurnView(t)],
+                children: [for (final t in turns) _TurnView(t, widget.onMap)],
               ),
       ),
       Padding(
@@ -206,7 +219,7 @@ class _Hero extends StatelessWidget {
         constraints: BoxConstraints(minHeight: MediaQuery.of(context).size.height * .55),
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
           const SizedBox(height: 24),
-          const Icon(Icons.verified_user_rounded, size: 76, color: C.accent),
+          ClipRRect(borderRadius: BorderRadius.circular(22), child: Image.asset('assets/logo/verity.png', width: 84, height: 84)),
           const SizedBox(height: 22),
           Text(s.t('askT'), textAlign: TextAlign.center, style: head(s, 32)),
           const SizedBox(height: 12),
@@ -226,7 +239,8 @@ class _Hero extends StatelessWidget {
 
 class _TurnView extends StatelessWidget {
   final _Turn t;
-  const _TurnView(this.t);
+  final void Function(String kind) onMap;
+  const _TurnView(this.t, this.onMap);
 
   static const _banner = {
     V.scam: (Color(0xFF8E4A3A), Icons.gpp_maybe_rounded, 'vScam'),
@@ -267,11 +281,11 @@ class _TurnView extends StatelessWidget {
     final fake = s.fake(v.fakeId);
     final showChannel = v.v == V.grievance || v.v == V.scam;
 
-    Widget twoLines(String k, {double size = 17, Color enColor = C.muted}) => Column(
+    Widget twoLines(String k, {double size = 17, Color? enColor}) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(line(s.code, k), style: body(f, size)),
-            if (s.code != 'en') Text(line('en', k), style: body('DM Sans', 14, color: enColor)),
+            if (s.code != 'en') Text(line("en", k), style: body("DM Sans", 14, color: enColor ?? C.muted)),
           ],
         );
 
@@ -311,7 +325,7 @@ class _TurnView extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(6, 6, 6, 0),
               child: Row(children: [
-                const Icon(Icons.cloud_off_rounded, size: 18, color: C.muted),
+                Icon(Icons.cloud_off_rounded, size: 18, color: C.muted),
                 const SizedBox(width: 8),
                 Expanded(child: Text(s.rs('offline'), style: body(f, 13, color: C.muted))),
               ]),
@@ -342,6 +356,17 @@ class _TurnView extends StatelessWidget {
                 launchUrl(Uri.parse(portal));
               }
             }),
+          ],
+          if (v.v == V.scam || v.v == V.distorted) ...[
+            () {
+              final kind = scamKind(t.text);
+              final n = s.stateCounts(kind: kind).length;
+              if (n == 0) return const SizedBox.shrink();
+              return Padding(
+                padding: const EdgeInsets.only(top: 10),
+                child: _InfoCard(Icons.map_rounded, s.t('mapSeen').replaceAll('{n}', '$n'), s.t('k_$kind'), () => onMap(kind)),
+              );
+            }(),
           ],
           const SizedBox(height: 12),
           Wrap(spacing: 8, runSpacing: 8, children: [
@@ -406,7 +431,7 @@ class _InfoCard extends StatelessWidget {
           Text(title, maxLines: 3, overflow: TextOverflow.ellipsis, style: body(f, 16, w: FontWeight.w600)),
           if (sub != null && sub!.isNotEmpty) Text(sub!, style: body('DM Sans', 14, color: C.muted)),
         ])),
-        const Icon(Icons.chevron_right_rounded, color: C.muted),
+        Icon(Icons.chevron_right_rounded, color: C.muted),
       ]),
     );
   }

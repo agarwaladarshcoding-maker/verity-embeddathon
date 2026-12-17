@@ -1,3 +1,4 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'screens/onboarding.dart';
@@ -22,13 +23,37 @@ class VerityApp extends StatelessWidget {
       title: 'Verity',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
-      builder: (c, child) => Directionality(
-        textDirection: s.lang.rtl ? TextDirection.rtl : TextDirection.ltr,
-        child: child!,
-      ),
+      scrollBehavior: const _CalmScroll(),
+      builder: (c, child) {
+        final mq = MediaQuery.of(c);
+        return MediaQuery(
+          // Our own text-size step (Settings > Accessibility) on top of the phone's setting, slightly smaller by default.
+          data: mq.copyWith(
+            textScaler: TextScaler.linear(s.textScale * mq.textScaler.scale(1).clamp(0.85, 1.4)),
+            boldText: s.boldText || mq.boldText,
+            disableAnimations: s.reduceMotion || mq.disableAnimations,
+          ),
+          child: Directionality(
+            textDirection: s.lang.rtl ? TextDirection.rtl : TextDirection.ltr,
+            child: child!,
+          ),
+        );
+      },
       home: s.onboarded
           ? const Shell()
           : (s.demo['screen'] == 'name' ? const NameScreen() : const LanguageScreen()),
     );
   }
+}
+
+/// Android 12+ "stretch" overscroll blows the whole screen up when you pull past the end.
+/// This keeps scrolling flat: no stretch, no glow, no bounce.
+class _CalmScroll extends MaterialScrollBehavior {
+  const _CalmScroll();
+  @override
+  Widget buildOverscrollIndicator(BuildContext context, Widget child, ScrollableDetails details) => child;
+  @override
+  ScrollPhysics getScrollPhysics(BuildContext context) => const ClampingScrollPhysics();
+  @override
+  Set<PointerDeviceKind> get dragDevices => {PointerDeviceKind.touch, PointerDeviceKind.mouse, PointerDeviceKind.stylus};
 }

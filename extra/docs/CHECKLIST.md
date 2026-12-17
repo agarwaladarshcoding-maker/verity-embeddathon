@@ -14,14 +14,19 @@ Basis: READMEs of 14 cloned repos plus the public README of the rest. I did not 
 | Helpline card, fact-check proof link, offline "limited check" | Done |
 | Eval gate: 0 of 303 fakes come back "verified" (full and offline mode), 19 tests pass | Done. Sets are self-written; first-run unseen accuracy 86.6% |
 | Credits removed from README and data files | Done |
-| Android APK (`dist/Verity.apk` with voice, `dist/Verity-novoice.apk` without), 79 MB each | Done, rebuilt 17 Dec, **untested on a real phone** |
-| APK talks to Param 2 from a phone | Works only while the proxy runs on the Mac, same Wi-Fi |
-| Public HTTPS proxy (so the APK works anywhere) | Not done: needs a host; the key must stay on the server |
+| Android APK (`dist/Verity.apk`, 80 MB, voice switch in Settings) | Done, rebuilt 17 Dec, installed on a real phone |
+| APK talks to Param 2 from a phone | Done: hosted proxy on Vercel, works on any network |
+| Public HTTPS proxy (so the APK works anywhere) | Done: `https://verity-proxy-flax.vercel.app`; the key is only in Vercel env vars |
 | Release signing key (APK is debug-signed) | Not done: fine for sideloading, not for Play Store |
 | Held-out evaluation sets | Done: 4 held-out sets (588 messages) plus dev 91 |
 | Ladli Behna / Mahtari Vandan ₹5,000 come back "scam", should be "distorted" | Mostly fixed in the verdict rules |
 | Noisy amounts in registry (PMEGP ₹100 crore) | Not done: wrong-amount check kept conservative |
 | Fonts bundled for offline use | Not done |
+| India map by state, scam type filter, "similar scams in N states" | Done |
+| Accessibility (text size, bold, contrast, motion), smaller default text | Done |
+| App logo and launcher icon | Done |
+| Security layer / MCP for incoming SMS | Designed only: `SECURITY_LAYER.md` |
+| OCR circle-to-check | Designed only: `CIRCLE_TO_CHECK.md` |
 | Hindi benefit text for schemes | Not done |
 | Native review of the rarer languages | Not done |
 | Scheme search by situation | Done: top-1 81.6% / top-3 97.4% on an unseen set of 38 queries |
