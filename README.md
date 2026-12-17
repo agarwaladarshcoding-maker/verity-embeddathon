@@ -19,7 +19,7 @@ An Android app for the scheme and scam messages that reach people on WhatsApp an
 
 | | |
 |---|---|
-| **What** | Checks a pasted, shared or spoken message and returns one of five outcomes: *verified*, *distorted*, *scam-like*, *can't verify*, *grievance* |
+| **What** | Checks a pasted or shared message and returns one of five outcomes: *verified*, *distorted*, *scam-like*, *can't verify*, *grievance* |
 | **For whom** | People in India who get scheme and money messages in regional languages and cannot easily tell real from fake: farmers, workers, women, older people, first-time smartphone users |
 | **AI inside** | Param 2 Embedding only (no LLM, no re-ranker, no other embedding model, no generated text) |
 | **Languages** | 23 checked; screens and result sentences in 19 |
@@ -97,12 +97,12 @@ What makes it a **product we intend to keep developing**, not a weekend demo:
 
 | Screen | What it does |
 |---|---|
-| **Home / check** | Paste, share from WhatsApp or SMS, or (if switched on) speak. The result has the outcome, the reasons with an icon each, the official scheme or helpline, a call button, and a link to the map |
+| **Home / check** | Paste, or share from WhatsApp or SMS. The result has the outcome, the reasons with an icon each, the official scheme or helpline, a call button, and a link to the map |
 | **Result** | Every sentence in your language with the English line beside it. A long forward is folded to six lines so the verdict stays in view |
 | **Map ("similar cases")** | India coloured state by state by how many news reports of the *same type* of scam each state has. Filter by type, see the most common, tap a state for its headlines and links |
 | **Schemes and finder** | Browse 123 schemes by category, or describe a need ("I am a widow with two children") and Param 2 finds the schemes that fit, even across languages |
 | **Chats (drawer)** | Checks made in one sitting form one chat, named after the first characters of its first message, saved only on the phone |
-| **Settings** | Voice input on/off (off by default); text size, bold, high contrast, reduced motion; "How a check works"; clear saved checks |
+| **Settings** | Text size, bold, high contrast, reduced motion; "How a check works"; clear saved checks |
 | **Edge states** | Too short, very long, offline: each has a plain, translated message (see [edge cases](#what-people-see-when-something-is-odd)) |
 
 ## How a check works
@@ -296,7 +296,7 @@ A tool for people who may be anxious or in a hurry must not fail silently. Each 
 | 1 | Embedding proxy: `src/server/vercel/api/embed.py` (hosted) or `src/server/proxy.py` (local), `POST /embed` | One user message (max 2000 chars) with the fixed instruction *"Represent this message for finding the matching government scheme, fraud pattern or help channel."*, 2048 dims, first 512 kept | **Param 2 Embedding** | Once per check; the scheme finder embeds what you typed; identical messages are answered from a cache | Metadata only (time, purpose, count, tokens), **never the message**: `src/data/model_calls.jsonl` for the local proxy, host logs for the hosted one |
 | 2 | `src/tools/embed_corpus.py` | Our own reference texts (schemes, scam and genuine exemplars, fakes, helplines, news), no instruction | **Param 2 Embedding** | At build time only, never from the app | same file, `purpose: corpus:*` |
 | 3 | `src/tools/build_query_cache.py`, `src/tools/build_grievance.py` | The evaluation messages, finder queries and 76 hand-written complaint examples | **Param 2 Embedding** | At evaluation time only | same file, `purpose: query` |
-| 4 | App, **voice input (optional)** | Microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **Off by default.** Only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
+| 4 | App, **voice input (optional, not in the released APK)** | Microphone audio, handled by the phone's own speech recogniser (Android `SpeechRecognizer`) | **Not Param 2.** The phone's speech service, which may send audio to Google | **The released `Verity.apk` is built without voice, so this step does not exist in it and the app has no microphone permission.** In a build made with the `voice` flavor it is off by default, and only if the user turns on *Settings, Voice input* and taps the mic. Verity never records or stores audio and receives only the text | Not logged by us |
 
 The Param 2 key exists only in the proxy host's environment variables. The app never sees it and it is not in this repository. Calls by the scripts in rows 2 and 3 use the key from a local `.env` that is git-ignored.
 
@@ -313,8 +313,7 @@ Requirements: Android 7.0 or newer, an internet connection for full checks (offl
 
 ```bash
 cd src/app && flutter pub get
-flutter build apk --release --flavor voice                         # uses the hosted proxy
-flutter build apk --release --flavor novoice --dart-define=VOICE=false   # no microphone permission at all
+flutter build apk --release --flavor novoice --dart-define=VOICE=false   # the released APK: no voice, uses the hosted proxy
 flutter build apk --release --flavor voice --dart-define=PROXY_URL=http://<your-computer-ip>:8787   # your own proxy
 ```
 
@@ -412,7 +411,7 @@ extra            logo, screenshots, ARCHITECTURE.md, design notes, checklists
 
 **Is this an AI chatbot?** No. The only model is Param 2 Embedding, which turns text into numbers for search. Rules decide; people wrote every sentence.
 
-**Does it send my messages anywhere?** The text of a message you check goes once to the embedding proxy to be turned into numbers. It is not logged or stored there. Your chats stay on your phone. Voice input is off by default.
+**Does it send my messages anywhere?** The text of a message you check goes once to the embedding proxy to be turned into numbers. It is not logged or stored there. Your chats stay on your phone. The released app has no voice input.
 
 **Why can it say "can't verify"?** Because guessing is how people lose money. It would rather say it does not know.
 
@@ -435,7 +434,7 @@ name: Verity
 type: android-app
 purpose: classify forwarded messages as scheme-verified, distorted, scam-like, cannot-verify, or grievance; route to official link or helpline
 ai_models_in_product: [Param 2 Embedding]
-non_param2_steps: [optional on-device voice input via the phone's speech recogniser, off by default]
+non_param2_steps: [none in the released APK; the source has an optional voice flavor that uses the phone's speech recogniser, off by default]
 generated_text_shown_to_users: false
 languages_checked: 23
 languages_with_translated_ui: 19
