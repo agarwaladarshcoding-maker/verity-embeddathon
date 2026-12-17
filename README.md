@@ -307,7 +307,7 @@ The Param 2 key exists only in the proxy host's environment variables. The app n
 3. Open **Verity**, choose your language, and skip or enter a name.
 4. Paste a message, or use the **Share** option on a message in WhatsApp or SMS and choose **Verity**. (Copy the text and tap Paste works everywhere.)
 
-The release APK was rebuilt after the ride/delivery OTP fix, so a plain hand-over code ("share OTP 4821 with the driver") is no longer flagged. SHA-256 of `Verity.apk`: `a6f5e30cc9edd7f86b24da66978d3514da844bedd763d0f6f66ec3751e7472cc`.
+The release APK was rebuilt after the ride/delivery OTP fix and the full-language update (every screen follows the chosen language), so a plain hand-over code ("share OTP 4821 with the driver") is no longer flagged. SHA-256 of `Verity.apk`: `54953e599b0bcdb5fcda5c2504932af0b9fc1cc9eee9084f1af05b7b77634763`.
 
 Requirements: Android 7.0 or newer, an internet connection for full checks (offline gives a reduced check). The APK is debug-signed, which is fine for installing directly; it is not on the Play Store.
 
