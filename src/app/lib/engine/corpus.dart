@@ -198,6 +198,12 @@ class Corpus {
     for (final h in scored) {
       if (h.$3 >= minSim && !out.contains(h.$1)) out.add(h.$1);
     }
+    // A misspelt or very short name can land just under [minSim] while still clearly ranking one scheme first.
+    // Keep that single scheme when it leads the runner-up; nonsense queries sit far lower and still return nothing.
+    if (out.isEmpty && scored.length >= 2) {
+      final byRaw = [...hits]..sort((a, b) => b.sim.compareTo(a.sim));
+      if (byRaw[0].sim >= 0.33 && byRaw[0].sim - byRaw[1].sim >= 0.03) out.add(byRaw[0].id);
+    }
     return out.take(k).toList();
   }
 
