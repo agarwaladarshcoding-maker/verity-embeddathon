@@ -3,6 +3,7 @@ import 'strings_b.dart';
 import 'strings_c.dart';
 import 'strings_e.dart';
 import 'strings_g.dart';
+import 'strings_h.dart';
 
 /// One supported language. [font] is the Noto family used for its script.
 class Lang {
@@ -49,4 +50,4 @@ Lang langOf(String code) =>
 
 /// Looks a key up in [code]'s table, falling back to English.
 String tr(String code, String key) =>
-    kExtraStrings[code]?[key] ?? kMoreStrings[code]?[key] ?? _tables[code]?[key] ?? kExtraStrings['en']![key] ?? kMoreStrings['en']![key] ?? kEn[key] ?? key;
+    kExtraStrings[code]?[key] ?? kMoreStrings[code]?[key] ?? _tables[code]?[key] ?? kFillStrings[code]?[key] ?? kExtraStrings['en']![key] ?? kMoreStrings['en']![key] ?? kEn[key] ?? key;

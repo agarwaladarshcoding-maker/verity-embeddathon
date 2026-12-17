@@ -28,7 +28,7 @@ An Android app for the scheme and scam messages that reach people on WhatsApp an
 | **Works offline?** | Yes, in a reduced mode (83.0% right, still 0 fakes verified) |
 | **Schemes covered** | 123 schemes (107 central, 16 state), a starting set and not every scheme in India. Anything outside it is answered "can't verify", never guessed ([why](#limitations)) |
 | **Install** | `Verity.apk` from [Releases](../../releases); no computer, no account, no sign-up |
-| **Tests** | 45 automated, including a gate that fails the build if any fake comes back "verified" |
+| **Tests** | 47 automated, including a gate that fails the build if any fake comes back "verified" |
 | **Licence** | MIT for code; data keeps its sources' terms ([details](#licensing)) |
 
 ## The problem
@@ -66,7 +66,7 @@ We read the public descriptions of many entries in this space (and we did not ru
 
 | Common pattern | The problem for a real user | What Verity does instead |
 |---|---|---|
-| **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 45 automated tests |
+| **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 47 automated tests |
 | **A cluster of AI prompts.** Several prompts chained, free text out | Free text can invent a scheme, an amount or a phone number. A made-up helpline number is worse than none | **No generated text.** Every sentence, amount and helpline comes from a reviewed record |
 | **A demo interface.** One screen, English only, or a web page, with no thought for who holds the phone | The people who need it most cannot use it | A designed Android app: Hindi first, 19 interface languages, large text, high contrast, share from WhatsApp, saved chats, a map |
 | **No measurement.** "It works on my examples" | Nobody knows how often it is wrong or how it is wrong | 1,407 test messages, a confusion matrix, first-run vs tuned numbers shown separately, a keyword baseline, and a build gate for the one error that costs money |
@@ -259,7 +259,7 @@ The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, B
 ### Reproduce the numbers
 
 ```bash
-cd src/app && flutter test              # 45 tests; re-runs every set and rewrites evaluation/results/
+cd src/app && flutter test              # 47 tests; re-runs every set and rewrites evaluation/results/
 cd ../.. && python3 evaluation/report.py    # evaluation/RESULTS.md (headline, first run vs tuned)
 python3 evaluation/metrics.py               # evaluation/METRICS.md (confusion matrix, precision/recall, languages)
 ```
@@ -336,7 +336,7 @@ Settings, Accessibility: **four text sizes** (the default is a little smaller th
 
 ## Languages tested
 
-All 22 scheduled languages plus English and Hinglish: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu. **What is translated.** The app screens and the result sentences exist in 19 languages: English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Nepali, Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri. Kashmiri, Bodo, Manipuri and Santali are mostly still English in the interface. A message in any of the 23 languages is checked, whatever language the screen is in. Result sentences for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri were written by us and have not been reviewed by native speakers.
+All 22 scheduled languages plus English and Hinglish: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu. **What is translated.** The app screens and the result sentences exist in 19 languages: English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Nepali, Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri. Kashmiri, Bodo, Manipuri and Santali are mostly still English in the interface. A message in any of the 23 languages is checked, whatever language the screen is in. Result sentences for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri were written by us and have not been reviewed by native speakers. Settings, Accessibility, the map and the other screens are now translated too in those 19 languages (a test fails if any interface string is still English); those translations are also unreviewed. Changing the language changes every screen, and the system copy/paste menu where Android has that language, but not the conversation already on screen: each answer stays in the language it was made in. State names on the map are translated for Hindi only.
 
 Tested in depth (20 or more messages): English, Hindi, Hinglish, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu. Tested lightly (a few messages each, ours, unreviewed): Assamese, Nepali, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali.
 
@@ -447,7 +447,7 @@ fakes_called_verified_final: {count: 0, of: 592}
 fakes_called_verified_first_runs: {count: 12, of: 549}
 baselines: {keyword_search_percent: 38.9, rules_only_offline_percent: 83.0}
 scheme_finder_unseen: {queries: 38, top1_percent: 82, top3_percent: 97, top5_percent: 100}
-tests: 45
+tests: 47
 data: {schemes: 123, fact_checked_fakes: 96, scam_exemplars: 172, genuine_exemplars: 63, helplines: 29, news_reports: 412, map_regions: 36}
 not_claimed: [98-99% accuracy on unseen data, native-speaker review of rarer languages, play-store readiness]
 run_tests: "cd src/app && flutter test"

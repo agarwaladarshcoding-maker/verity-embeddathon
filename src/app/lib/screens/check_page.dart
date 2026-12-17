@@ -12,8 +12,11 @@ import 'schemes.dart';
 
 class _Turn {
   final String text;
+  /// Language the screen was in when this check was made. The answer card keeps it, so changing the app language later
+  /// changes the screens and settings but not the conversation already on screen.
+  final String lang;
   Verdict? verdict; // null while the check is running
-  _Turn(this.text);
+  _Turn(this.text, this.lang);
 }
 
 /// Home screen: ask box plus the running thread of checks.
@@ -48,7 +51,7 @@ class CheckPageState extends State<CheckPage> {
   void showChat(List<String> texts, String? chat) {
     _fromHistory = true;
     _chat = chat;
-    setState(() => turns..clear()..addAll(texts.map(_Turn.new)));
+    setState(() => turns..clear()..addAll(texts.map((x) => _Turn(x, st(context).code))));
     for (final t in List.of(turns)) {
       _run(t);
     }
@@ -83,7 +86,7 @@ class CheckPageState extends State<CheckPage> {
   void send() {
     final text = ctl.text.trim();
     if (text.isEmpty) return;
-    final t = _Turn(text);
+    final t = _Turn(text, st(context).code);
     setState(() {
       turns.add(t);
       ctl.clear();
@@ -253,7 +256,8 @@ class _TurnView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = st(context);
-    final f = s.lang.font;
+    final lc = t.lang; // the card stays in the language it was made in
+    final f = langOf(lc).font;
     final v = t.verdict;
     final bubble = _Bubble(t.text, f);
     if (v == null) {
@@ -276,8 +280,8 @@ class _TurnView extends StatelessWidget {
     Widget twoLines(String k, {double size = 17, Color? enColor}) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(line(s.code, k), style: body(f, size)),
-            if (s.code != 'en') Text(line("en", k), style: body("DM Sans", 14, color: enColor ?? C.muted)),
+            Text(line(lc, k), style: body(f, size)),
+            if (lc != 'en') Text(line("en", k), style: body("DM Sans", 14, color: enColor ?? C.muted)),
           ],
         );
 
@@ -294,14 +298,14 @@ class _TurnView extends StatelessWidget {
               CircleAvatar(radius: 24, backgroundColor: const Color(0xFFF3D9CC), child: Icon(icon, color: bg == C.surface2 ? C.accentDeep : bg, size: 28)),
               const SizedBox(width: 14),
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(line(s.code, key), style: head(s, 20)),
-                if (s.code != 'en') Text(line('en', key), style: body('DM Sans', 14, color: const Color(0xFFE6CFC4))),
+                Text(line(lc, key), style: lc == 'en' ? serif(20) : body(f, 20, w: FontWeight.w600, h: 1.25)),
+                if (lc != 'en') Text(line('en', key), style: body('DM Sans', 14, color: const Color(0xFFE6CFC4))),
               ])),
             ]),
           ),
           if (!(v.v == V.grievance && v.reasons.length == 1 && v.reasons.first == 'rNone')) ...[
           const SizedBox(height: 16),
-          Padding(padding: const EdgeInsetsDirectional.only(start: 6), child: Text(s.t('why'), style: head(s, 20))),
+          Padding(padding: const EdgeInsetsDirectional.only(start: 6), child: Text(tr(lc, 'why'), style: lc == 'en' ? serif(20) : body(f, 20, w: FontWeight.w600, h: 1.25))),
           const SizedBox(height: 8),
           for (final k in v.reasons)
             Padding(
@@ -319,14 +323,14 @@ class _TurnView extends StatelessWidget {
               child: Row(children: [
                 Icon(Icons.cloud_off_rounded, size: 18, color: C.muted),
                 const SizedBox(width: 8),
-                Expanded(child: Text(s.rs('offline'), style: body(f, 13, color: C.muted))),
+                Expanded(child: Text(s.rs('offline', lng: lc), style: body(f, 13, color: C.muted))),
               ]),
             ),
           if (scheme != null) ...[
             const SizedBox(height: 10),
             _InfoCard(
               Icons.account_balance_rounded,
-              '${s.rs('officialS')}: ${schemeTitle(scheme, s)}',
+              '${s.rs('officialS', lng: lc)}: ${schemeTitle(scheme, s)}',
               scheme.domains.isEmpty ? null : scheme.domains.first,
               () => Navigator.push(context, MaterialPageRoute(builder: (_) => SchemeDetail(scheme, [scheme], 0))),
             ),
@@ -356,16 +360,16 @@ class _TurnView extends StatelessWidget {
               if (n == 0) return const SizedBox.shrink();
               return Padding(
                 padding: const EdgeInsets.only(top: 10),
-                child: _InfoCard(Icons.map_rounded, s.t('mapSeen').replaceAll('{n}', '$n'), s.t('k_$kind'), () => onMap(kind)),
+                child: _InfoCard(Icons.map_rounded, tr(lc, 'mapSeen').replaceAll('{n}', '$n'), tr(lc, 'k_$kind'), () => onMap(kind)),
               );
             }(),
           ],
           const SizedBox(height: 12),
           Wrap(spacing: 8, runSpacing: 8, children: [
             if (v.v == V.scam || v.v == V.distorted || (v.v == V.grievance && v.channelId == 'c-cyber'))
-              _Action(Icons.call_rounded, s.t('call'), () => launchUrl(Uri.parse('tel:1930'))),
+              _Action(Icons.call_rounded, tr(lc, 'call'), () => launchUrl(Uri.parse('tel:1930'))),
             if (scheme != null)
-              _Action(Icons.description_rounded, s.t('scheme'),
+              _Action(Icons.description_rounded, tr(lc, 'scheme'),
                   () => Navigator.push(context, MaterialPageRoute(builder: (_) => SchemeDetail(scheme, [scheme], 0)))),
           ]),
         ]),

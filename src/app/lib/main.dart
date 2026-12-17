@@ -1,5 +1,6 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'screens/onboarding.dart';
 import 'screens/shell.dart';
@@ -19,8 +20,19 @@ class VerityApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = context.watch<AppState>();
+    // The system widgets (copy/paste toolbar, tooltips, back button label) follow the app language too, where Flutter
+    // has that language; the rest keep English.
+    final loc = Locale(s.code);
+    final sysLoc = GlobalMaterialLocalizations.delegate.isSupported(loc) ? loc : const Locale('en');
     return MaterialApp(
       title: 'Verity',
+      locale: sysLoc,
+      supportedLocales: {const Locale('en'), sysLoc}.toList(),
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
       scrollBehavior: const _CalmScroll(),
