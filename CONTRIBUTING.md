@@ -15,7 +15,7 @@ Thank you for helping. Verity protects people from scam messages and points them
 
 ```bash
 git clone <this repo> && cd <repo>
-cd src/app && flutter pub get && flutter test      # 41 tests, about 10 seconds, no network
+cd src/app && flutter pub get && flutter test      # 43 tests, about 10 seconds, no network
 ```
 
 You need Flutter 3.41 / Dart 3.11. Python 3.10+ is needed only for the tools in `src/tools` and `evaluation/`; they use the standard library only. To run the proxy yourself see "Try it" in the [README](README.md).

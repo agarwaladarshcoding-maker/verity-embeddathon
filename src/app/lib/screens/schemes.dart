@@ -41,6 +41,43 @@ const _cats = <(String, String, IconData)>[
 IconData bucketIcon(String bucket) =>
     _cats.firstWhere((c) => c.$2 == bucket, orElse: () => ('', '', Icons.account_balance_rounded)).$3;
 
+/// Typo-tolerant name match: "pradham mantri kishan" should still find PM Kisan.
+/// Compares letter triples of the typed text with the name and each alias (spaces and punctuation ignored).
+String _fz(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');
+Set<String> _tri(String s) => {for (var i = 0; i + 3 <= s.length; i++) s.substring(i, i + 3)};
+const _generic = {'yojana', 'yojna', 'scheme', 'pradhan', 'pradham', 'mantri', 'mukhyamantri', 'for', 'the', 'and', 'free', 'card', 'bharat', 'bharath'};
+List<String> _words(String s) => s.toLowerCase().split(RegExp(r'[^\p{L}\p{N}]+', unicode: true)).where((w) => w.length >= 4).toList();
+int _lev(String a, String b) {
+  var prev = List<int>.generate(b.length + 1, (i) => i);
+  for (var i = 1; i <= a.length; i++) {
+    final cur = List<int>.filled(b.length + 1, 0)..[0] = i;
+    for (var j = 1; j <= b.length; j++) {
+      final cost = a[i - 1] == b[j - 1] ? 0 : 1;
+      cur[j] = [prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost].reduce((x, y) => x < y ? x : y);
+    }
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+bool fuzzyName(Scheme x, String query) {
+  final q = _fz(query);
+  if (q.length < 5) return false;
+  final qt = _tri(q);
+  final qw = _words(query);
+  for (final n in [x.name, ...x.aliases]) {
+    final t = _fz(n);
+    if (t.length < 5) continue;
+    // 1) most letter triples of what was typed appear in this name
+    if (qt.isNotEmpty && qt.where(_tri(t).contains).length / qt.length >= 0.6) return true;
+    // 2) each distinctive typed word is within one or two typos of a word in the name
+    final tw = _words(n);
+    final key = qw.where((w) => !_generic.contains(w)).toList();
+    if (key.isNotEmpty && key.every((w) => tw.any((v) => _lev(w, v) <= (w.length >= 7 ? 2 : 1)))) return true;
+  }
+  return false;
+}
+
 class SchemesPage extends StatefulWidget {
   const SchemesPage({super.key});
   @override
@@ -86,7 +123,7 @@ class _SchemesPageState extends State<SchemesPage> {
       if (bucket.isNotEmpty && x.bucket != bucket) return false;
       if (q.isEmpty) return true;
       final hay = '${x.name} ${x.aliases.join(' ')} ${x.benefit}'.toLowerCase();
-      return hay.contains(q.toLowerCase());
+      return hay.contains(q.toLowerCase()) || fuzzyName(x, q);
     }).toList();
     return Column(children: [
       TopBar(title: s.t('schT')),
@@ -144,6 +181,15 @@ class _SchemesPageState extends State<SchemesPage> {
               ],
             if (!searching && (semantic?.isNotEmpty ?? false) && list.isNotEmpty)
               Padding(padding: const EdgeInsets.symmetric(vertical: 6), child: Divider(color: C.line)),
+            if (q.trim().isNotEmpty && !searching && list.isEmpty && (semantic?.isEmpty ?? true))
+              Padding(
+                padding: const EdgeInsets.fromLTRB(8, 40, 8, 20),
+                child: Column(children: [
+                  Icon(Icons.search_off_rounded, size: 48, color: C.muted),
+                  const SizedBox(height: 14),
+                  Text(s.t('noSch'), textAlign: TextAlign.center, style: body(f, 17, color: C.muted)),
+                ]),
+              ),
             for (var i = 0; i < list.length; i++) ...[
               if (semantic == null || !semantic!.contains(list[i]))
                 _SchemeCard(list[i], () => Navigator.push(context,

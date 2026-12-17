@@ -49,7 +49,7 @@ Only step 2 leaves the phone, and only the message text goes (no name, no phone 
 | `src/app/assets/data/` | registry JSON, `query_cache.json`, `india_states.json` |
 | `src/app/assets/vectors/` | packed embeddings (`*.bin`) for each corpus |
 | `src/app/android/` | Android project: flavors `voice` / `novoice`, share-sheet intent filter, `MainActivity.kt` |
-| `src/app/test/` | 41 tests: claims, corpus, edge inputs, eval gate, finder, voice switch, map kinds |
+| `src/app/test/` | 43 tests: claims, corpus, edge inputs, eval gate, finder, voice switch, map kinds |
 | `src/server/proxy.py` | stdlib proxy for a laptop or Docker; `src/server/vercel/` is the hosted version |
 | `src/data/registry/` | source of truth for schemes, scams, fakes, helplines, news; `model_calls.jsonl` is the call log |
 | `src/tools/` | build scripts: extend the corpus, embed it, pack vectors, build the query cache and the state outlines |

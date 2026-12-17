@@ -18,7 +18,7 @@
 - Offline rules-only mode: 84.5% right, 0 fakes called verified.
 - Scheme finder on an unseen set (38 queries, 13 languages): top-1 82%, top-3 97%, top-5 100%.
 - Data: 123 schemes, 96 fact-checked fakes, 172 scam and 63 genuine exemplars, 29 helplines, 412 news reports on a 36-region India map.
-- Tests: 41, including a gate that fails if any fake comes back verified. Run: `cd src/app && flutter test`.
+- Tests: 43, including a gate that fails if any fake comes back verified. Run: `cd src/app && flutter test`.
 - Not claimed: 98 to 99% accuracy on unseen data; native-speaker review of rarer languages; Play Store readiness (APK is debug-signed).
 
 ## Code map

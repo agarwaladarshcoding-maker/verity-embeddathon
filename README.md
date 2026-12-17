@@ -28,7 +28,7 @@ An Android app for the scheme and scam messages that reach people on WhatsApp an
 | **Works offline?** | Yes, in a reduced mode (83.0% right, still 0 fakes verified) |
 | **Schemes covered** | 123 schemes (107 central, 16 state), a starting set and not every scheme in India. Anything outside it is answered "can't verify", never guessed ([why](#limitations)) |
 | **Install** | `Verity.apk` from [Releases](../../releases); no computer, no account, no sign-up |
-| **Tests** | 41 automated, including a gate that fails the build if any fake comes back "verified" |
+| **Tests** | 43 automated, including a gate that fails the build if any fake comes back "verified" |
 | **Licence** | MIT for code; data keeps its sources' terms ([details](#licensing)) |
 
 ## The problem
@@ -66,7 +66,7 @@ We read the public descriptions of many entries in this space (and we did not ru
 
 | Common pattern | The problem for a real user | What Verity does instead |
 |---|---|---|
-| **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 41 automated tests |
+| **A thin wrapper around a hosted model API.** The "product" is one network call and a prompt | No offline mode, no controls, nothing you can test, and an answer that can change between two asks | A rules engine around Param 2 that returns the same answer every time, **works offline**, and is covered by 43 automated tests |
 | **A cluster of AI prompts.** Several prompts chained, free text out | Free text can invent a scheme, an amount or a phone number. A made-up helpline number is worse than none | **No generated text.** Every sentence, amount and helpline comes from a reviewed record |
 | **A demo interface.** One screen, English only, or a web page, with no thought for who holds the phone | The people who need it most cannot use it | A designed Android app: Hindi first, 19 interface languages, large text, high contrast, share from WhatsApp, saved chats, a map |
 | **No measurement.** "It works on my examples" | Nobody knows how often it is wrong or how it is wrong | 1,407 test messages, a confusion matrix, first-run vs tuned numbers shown separately, a keyword baseline, and a build gate for the one error that costs money |
@@ -100,7 +100,7 @@ What makes it a **product we intend to keep developing**, not a weekend demo:
 | **Home / check** | Paste, or share from WhatsApp or SMS. The result has the outcome, the reasons with an icon each, the official scheme or helpline, a call button, and a link to the map |
 | **Result** | Every sentence in your language with the English line beside it. A long forward is folded to six lines so the verdict stays in view |
 | **Map ("similar cases")** | India coloured state by state by how many news reports of the *same type* of scam each state has. Filter by type, see the most common, tap a state for its headlines and links |
-| **Schemes and finder** | Browse 123 schemes by category, or describe a need ("I am a widow with two children") and Param 2 finds the schemes that fit, even across languages |
+| **Schemes and finder** | Browse 123 schemes by category. Typing a name finds it even with spelling mistakes, and if nothing matches the app says so. Or describe a need ("I am a widow with two children") and Param 2 finds the schemes that fit, even across languages |
 | **Chats (drawer)** | Checks made in one sitting form one chat, named after the first characters of its first message, saved only on the phone |
 | **Settings** | Text size, bold, high contrast, reduced motion; "How a check works"; clear saved checks |
 | **Edge states** | Too short, very long, offline: each has a plain, translated message (see [edge cases](#what-people-see-when-something-is-odd)) |
@@ -259,7 +259,7 @@ The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, B
 ### Reproduce the numbers
 
 ```bash
-cd src/app && flutter test              # 41 tests; re-runs every set and rewrites evaluation/results/
+cd src/app && flutter test              # 43 tests; re-runs every set and rewrites evaluation/results/
 cd ../.. && python3 evaluation/report.py    # evaluation/RESULTS.md (headline, first run vs tuned)
 python3 evaluation/metrics.py               # evaluation/METRICS.md (confusion matrix, precision/recall, languages)
 ```
@@ -445,7 +445,7 @@ fakes_called_verified_final: {count: 0, of: 592}
 fakes_called_verified_first_runs: {count: 12, of: 549}
 baselines: {keyword_search_percent: 38.9, rules_only_offline_percent: 83.0}
 scheme_finder_unseen: {queries: 38, top1_percent: 82, top3_percent: 97, top5_percent: 100}
-tests: 41
+tests: 43
 data: {schemes: 123, fact_checked_fakes: 96, scam_exemplars: 172, genuine_exemplars: 63, helplines: 29, news_reports: 412, map_regions: 36}
 not_claimed: [98-99% accuracy on unseen data, native-speaker review of rarer languages, play-store readiness]
 run_tests: "cd src/app && flutter test"
