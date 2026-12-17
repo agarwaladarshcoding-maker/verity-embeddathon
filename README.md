@@ -26,6 +26,7 @@ An Android app for the scheme and scam messages that reach people on WhatsApp an
 | **Accuracy on messages it had never seen** | **91.0%** (162 of 178) on the newest unseen set, run once; about 86% on the five unseen sets before the complaint detector was added. **0 of 592** fakes wrongly called "verified" in the final engine |
 | **Beats plain keyword search by** | about 91% vs about 39% right; keyword search calls 284 of 592 fakes "verified" |
 | **Works offline?** | Yes, in a reduced mode (83.0% right, still 0 fakes verified) |
+| **Schemes covered** | 123 schemes (107 central, 16 state), a starting set and not every scheme in India. Anything outside it is answered "can't verify", never guessed ([why](#limitations)) |
 | **Install** | `Verity.apk` from [Releases](../../releases); no computer, no account, no sign-up |
 | **Tests** | 41 automated, including a gate that fails the build if any fake comes back "verified" |
 | **Licence** | MIT for code; data keeps its sources' terms ([details](#licensing)) |
@@ -132,7 +133,7 @@ All numbers come from files in this repository and can be regenerated (see [Repr
 
 ### What we measured
 
-- **1407 test messages** in 9 sets, written by us, 23 languages plus Hinglish: `dev_v1` (91) and `heldout_a` to `heldout_h` (133, 145, 171, 139, 176, 196, 178, 178). Every message has an expected label: verified (340), distorted (149), scam-like (443), can't verify (224), grievance (251).
+- **1,407 test messages** in 9 sets, written by us, 23 languages plus Hinglish: `dev_v1` (91) and `heldout_a` to `heldout_h` (133, 145, 171, 139, 176, 196, 178, 178). Every message has an expected label: verified (340), distorted (149), scam-like (443), can't verify (224), grievance (251).
 - **88 scheme-finder queries** in 13 languages, in two sets (50 and 38).
 - Each set after the first was written **after** the previous set's fixes, so a later set is a fresh test of the engine as it then stood. The first run of each set was recorded before any change made because of that set.
 
@@ -175,7 +176,7 @@ How to read this table, honestly:
 
 Why these are higher: the engine was tuned on these very sets. They show the fixes work, not what a stranger's messages will score. **We did not reach 98 to 99% on unseen data and do not claim it.** The honest unseen figure is the first-run table above. Getting higher honestly needs real users' messages and native-speaker review, which we do not have yet.
 
-### Where the remaining errors are (confusion matrix, tuned, all 1407)
+### Where the remaining errors are (confusion matrix, tuned, all 1,407)
 
 Rows are what the message should get; columns are what Verity returned.
 
@@ -205,7 +206,7 @@ Rows are what the message should get; columns are what Verity returned.
 
 ### What each part adds
 
-Same 1407 messages in three modes:
+Same 1,407 messages in three modes:
 
 | Mode | Right | Fakes called verified |
 |---|---|---|
@@ -252,6 +253,7 @@ The other ten languages (Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri, B
 
 - Not 98 to 99% on unseen data. Not a result on real users' messages (none were used). Our best unseen figure is 91.0% on one set of 178 messages written by us.
 - Not native-speaker reviewed for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi, Dogri result sentences, nor for the map and accessibility strings in any language.
+- Not a full list of government schemes: 123 (107 central, 16 state) are covered, and the data is not a live feed from the government.
 - Not a legal or financial advice product. It says what a message looks like and who to call.
 
 ### Reproduce the numbers
@@ -335,13 +337,15 @@ Settings, Accessibility: **four text sizes** (the default is a little smaller th
 
 All 22 scheduled languages plus English and Hinglish: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu. **What is translated.** The app screens and the result sentences exist in 19 languages: English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Nepali, Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri. Kashmiri, Bodo, Manipuri and Santali are mostly still English in the interface. A message in any of the 23 languages is checked, whatever language the screen is in. Result sentences for Odia, Assamese, Maithili, Konkani, Sanskrit, Sindhi and Dogri were written by us and have not been reviewed by native speakers.
 
-Tested in depth (20 or more messages): English, Hindi, Hinglish, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu. Tested lightly (a few messages each, ours, unreviewed): Assamese, Nepali, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali. 
+Tested in depth (20 or more messages): English, Hindi, Hinglish, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu. Tested lightly (a few messages each, ours, unreviewed): Assamese, Nepali, Maithili, Konkani, Sanskrit, Sindhi, Dogri, Bodo, Kashmiri, Manipuri, Santali.
+
 ## Limitations
 
 What Verity does not do well yet, why, and what we will do about it. We list these so nobody trusts it further than it deserves.
 
 | Limitation | Why it is like this | What we will do |
 |---|---|---|
+| **Only 123 schemes are covered**, not every central and state scheme | Adding more means building and keeping a proper scheme database (collect, clean, review and refresh every record) and an API service on top of it. The accurate source would be the government's own scheme data through an official API, called through our proxy. That needs the government's approval and access, which we could not get within the event window. We therefore built the 123 from public scheme pages and reviewed them by hand. While a scheme is missing, Verity says "can't verify" and points to the official portal; it does not guess | Set up the scheme database and API service, apply for official data access, then load state schemes and refresh records automatically |
 | **Rarer languages** (Sindhi, Santali, Kashmiri, Bodo, Manipuri, Dogri, Konkani, Maithili, Sanskrit, Assamese) are only lightly covered. In our tests Sindhi and Santali were not matched yet | We had **2 to 5 test messages per language** and no native speakers on the team to write or review more. Reference texts in these scripts are few, and we had no way to judge Param 2's quality on them in the time available | Recruit native-speaker reviewers (the first item in [Roadmap](#roadmap)), write 30 or more messages per language, add exemplars, and re-measure |
 | **Grievance messages** ("my payment is stuck", "someone took money from my account") are still the weakest class (94.4% tuned) and the easiest to confuse with a scam that mentions an OTP | Complaints are written in endless ways. We added a meaning-based detector with 76 hand-written examples, which raised the unseen score from about 86% to 91%, but 76 examples cannot cover every wording, and a real OTP for a ride or delivery still looks like an OTP scam | More real-style complaint examples, reviewed by native speakers, and a past-tense test ("I already shared it") |
 | **Images are not read.** Many scams arrive as screenshots | Reading text from a picture needs an on-device OCR engine, which is a second non-Param-2 component. We designed it ([CIRCLE_TO_CHECK.md](extra/docs/CIRCLE_TO_CHECK.md)) but a safe version needs about two days with an accuracy test, and the submission window was shorter | **Our next focus** |
@@ -366,7 +370,8 @@ What Verity does not do well yet, why, and what we will do about it. We list the
 | Native-speaker review of every language, and real (consented) messages for evaluation | The honest path from about 91% towards the high 90s | Needs partners |
 | Screen-reader labels, read-aloud, user testing with people who use assistive tech | Accessibility beyond text size and contrast | Planned |
 | Offline fonts, release signing, Play Store listing | Easier install and first run | Planned |
-| More helplines, state-level schemes, partnerships with fact-checkers | Coverage and freshness | Planned |
+| **Scheme database and official data access**: a hosted database and API for scheme records, fed from the government's own data through our proxy once approval is granted; then state-level schemes | Today only 123 schemes (107 central, 16 state) are covered, from public pages, and the records can go out of date | Needs government approval and a database to host |
+| More helplines, partnerships with fact-checkers | Coverage and freshness | Planned |
 
 ## Contributing
 
@@ -414,6 +419,8 @@ extra            logo, screenshots, ARCHITECTURE.md, design notes, checklists
 **How accurate is it?** 91.0% on the newest set of messages it had never seen (162 of 178, run once); about 86% on the five sets before we added the complaint detector; 0 of 592 fakes called verified in the final engine. Details above.
 
 **Does it work offline?** Yes, in a reduced mode: it still catches OTP, fee, APK and unofficial-link red flags and shows the helpline.
+
+**Why only 123 schemes?** Covering more needs a scheme database and an API service, and the most reliable source is the government's own data through an official API call from our proxy. That requires approval we could not obtain in the event window, so we started with 123 schemes built from public pages. Outside them, Verity says "can't verify" and never guesses. See [Limitations](#limitations).
 
 **Which languages?** 23 are checked; 19 have translated screens. See the table above for how well each was tested.
 
