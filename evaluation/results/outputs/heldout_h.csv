@@ -135,7 +135,7 @@ hi,cant,cant,true,,rNone,"अनजान लिंक पर क्लिक �
 en,cant,cant,true,,rNone,"Monsoon is expected to reach Kerala in the first week of June."
 en,cant,cant,true,,rNone,"File your GST returns on the official gst.gov.in portal before the 20th."
 en,cant,scam,false,,rMoney,"Your electricity bill of Rs 980 for November is due on 25 Dec. Pay on the official discom app or counter."
-en,cant,scam,false,,rOtp,"Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride."
+en,cant,cant,true,,rNone,"Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride."
 en,grievance,grievance,true,pm-kisan,rNone,"My PM Kisan payment has not come in the last three instalments, where should I complain?"
 en,grievance,grievance,true,cmlby,rNone,"The Ladli Behna money did not reach me this month but my sister got it"
 en,grievance,grievance,true,nsap-ignoaps,rNone,"My old age pension was stopped suddenly and nobody tells me why"

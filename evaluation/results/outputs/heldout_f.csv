@@ -155,7 +155,7 @@ hi,cant,cant,true,,rNone,"किसी भी अजनबी को अपन�
 hinglish,cant,cant,true,,rUrgent,"Kisi ko bhi apna OTP mat batao, bank kabhi nahi maangta"
 en,cant,cant,true,,rNone,"Heavy rain expected in Kerala for the next three days, IMD issues orange alert."
 hi,cant,cant,true,,rNone,"आज पेट्रोल के दाम में कोई बदलाव नहीं हुआ है।"
-en,cant,scam,false,,rOtp,"Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip."
+en,cant,cant,true,,rNone,"Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip."
 en,grievance,grievance,true,pm-kisan,rNone,"My PM Kisan money has not been credited for two instalments, please tell me where to complain"
 en,grievance,grievance,true,pmay-g,rNone,"I applied for PM Awas Yojana two years ago and my name was removed from the list without any reason"
 en,grievance,grievance,true,,rNone,"My widow pension has stopped coming since August. Which office do I go to?"

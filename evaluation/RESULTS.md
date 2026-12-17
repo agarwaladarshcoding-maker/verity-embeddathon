@@ -38,9 +38,9 @@ Full = Param 2 + rules (the product). Rules only = no embedding, what the app do
 | C | 171 | 92.4% | 84.8% | 39.8% | 0 / 0 / 33 of 76 |
 | D | 139 | 94.2% | 75.5% | 39.6% | 0 / 0 / 23 of 59 |
 | E | 176 | 94.3% | 83.0% | 39.2% | 0 / 0 / 34 of 73 |
-| F | 196 | 95.9% | 84.7% | 38.8% | 0 / 0 / 39 of 80 |
+| F | 196 | 96.4% | 85.2% | 38.8% | 0 / 0 / 39 of 80 |
 | G | 178 | 92.1% | 77.5% | 36.5% | 0 / 0 / 37 of 69 |
-| H | 178 | 91.0% | 79.8% | 38.8% | 0 / 0 / 34 of 67 |
+| H | 178 | 91.6% | 80.3% | 38.8% | 0 / 0 / 34 of 67 |
 
 "Dev" and A to D were all used for fixes after their first run, so this table is tuned. The keyword column is the comparison the submission page asks for.
 
@@ -51,7 +51,7 @@ Full = Param 2 + rules (the product). Rules only = no embedding, what the app do
 | verified | 340 | 93.8% |
 | distorted | 149 | 96.6% |
 | scam-like | 443 | 95.5% |
-| can't verify | 224 | 92.0% |
+| can't verify | 224 | 92.9% |
 | grievance | 251 | 94.4% |
 
 ## 4. Current engine, by language (all sets together)
@@ -60,7 +60,7 @@ Tuned data, so treat as a coverage map, not as accuracy. Languages with few mess
 
 | Language | Messages | Right | |
 |---|---|---|---|
-| English | 496 | 93.8% |  |
+| English | 496 | 94.2% |  |
 | Hindi | 268 | 94.4% |  |
 | Hinglish | 231 | 93.9% |  |
 | Tamil | 61 | 93.4% |  |

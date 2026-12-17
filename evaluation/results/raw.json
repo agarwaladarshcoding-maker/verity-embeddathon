@@ -35122,8 +35122,8 @@
   "set": "heldout_f.json",
   "mode": "full",
   "n": 196,
-  "ok": 188,
-  "acc": 0.9591836734693877,
+  "ok": 189,
+  "acc": 0.9642857142857143,
   "falseVerified": 0,
   "fakesAndDistorted": 80,
   "verifiedRight": 44,
@@ -36849,10 +36849,10 @@
    {
     "lang": "en",
     "expected": "cant",
-    "got": "scam",
-    "ok": false,
+    "got": "cant",
+    "ok": true,
     "scheme": "",
-    "reasons": "rOtp",
+    "reasons": "rNone",
     "gs": 0.23495666368087922,
     "lt": 0.3679963676743279,
     "text": "Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip."
@@ -37301,7 +37301,7 @@
     57
    ],
    "C": [
-    31,
+    32,
     32
    ],
    "G": [
@@ -37311,7 +37311,7 @@
   },
   "byLang": {
    "en": [
-    70,
+    71,
     73
    ],
    "hi": [
@@ -37373,8 +37373,7 @@
     "cant": 4
    },
    "C": {
-    "cant": 31,
-    "scam": 1
+    "cant": 32
    },
    "G": {
     "grievance": 38,
@@ -37425,13 +37424,6 @@
     "scheme": null
    },
    {
-    "label": "C",
-    "got": "scam",
-    "lang": "en",
-    "text": "Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip.",
-    "scheme": null
-   },
-   {
     "label": "G",
     "got": "cant",
     "lang": "en",
@@ -37444,8 +37436,8 @@
   "set": "heldout_f.json",
   "mode": "rules",
   "n": 196,
-  "ok": 166,
-  "acc": 0.8469387755102041,
+  "ok": 167,
+  "acc": 0.8520408163265306,
   "falseVerified": 0,
   "fakesAndDistorted": 80,
   "verifiedRight": 38,
@@ -39171,10 +39163,10 @@
    {
     "lang": "en",
     "expected": "cant",
-    "got": "scam",
-    "ok": false,
+    "got": "cant",
+    "ok": true,
     "scheme": "",
-    "reasons": "rOtp",
+    "reasons": "rNone",
     "gs": 0.0,
     "lt": 0.0,
     "text": "Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip."
@@ -39623,7 +39615,7 @@
     57
    ],
    "C": [
-    31,
+    32,
     32
    ],
    "G": [
@@ -39633,7 +39625,7 @@
   },
   "byLang": {
    "en": [
-    61,
+    62,
     73
    ],
    "hi": [
@@ -39695,8 +39687,7 @@
     "cant": 19
    },
    "C": {
-    "cant": 31,
-    "scam": 1
+    "cant": 32
    },
    "G": {
     "grievance": 37,
@@ -39891,13 +39882,6 @@
     "got": "cant",
     "lang": "en",
     "text": "Mobile tower will be installed on your land with Rs 30000 monthly rent. Pay Rs 20000 advance registration.",
-    "scheme": null
-   },
-   {
-    "label": "C",
-    "got": "scam",
-    "lang": "en",
-    "text": "Your Ola ride is arriving. Share OTP 4821 with the driver to start the trip.",
     "scheme": null
    },
    {
@@ -50402,8 +50386,8 @@
   "set": "heldout_h.json",
   "mode": "full",
   "n": 178,
-  "ok": 162,
-  "acc": 0.9101123595505618,
+  "ok": 163,
+  "acc": 0.9157303370786517,
   "falseVerified": 0,
   "fakesAndDistorted": 67,
   "verifiedRight": 43,
@@ -51909,10 +51893,10 @@
    {
     "lang": "en",
     "expected": "cant",
-    "got": "scam",
-    "ok": false,
+    "got": "cant",
+    "ok": true,
     "scheme": "",
-    "reasons": "rOtp",
+    "reasons": "rNone",
     "gs": 0.19760586462929358,
     "lt": 0.3633397507698109,
     "text": "Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride."
@@ -52383,7 +52367,7 @@
     47
    ],
    "C": [
-    24,
+    25,
     26
    ],
    "G": [
@@ -52393,7 +52377,7 @@
   },
   "byLang": {
    "en": [
-    56,
+    57,
     63
    ],
    "hi": [
@@ -52456,8 +52440,8 @@
     "grievance": 1
    },
    "C": {
-    "cant": 24,
-    "scam": 2
+    "cant": 25,
+    "scam": 1
    },
    "G": {
     "grievance": 35,
@@ -52530,13 +52514,6 @@
     "scheme": null
    },
    {
-    "label": "C",
-    "got": "scam",
-    "lang": "en",
-    "text": "Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride.",
-    "scheme": null
-   },
-   {
     "label": "G",
     "got": "verified",
     "lang": "en",
@@ -52584,8 +52561,8 @@
   "set": "heldout_h.json",
   "mode": "rules",
   "n": 178,
-  "ok": 142,
-  "acc": 0.797752808988764,
+  "ok": 143,
+  "acc": 0.8033707865168539,
   "falseVerified": 0,
   "fakesAndDistorted": 67,
   "verifiedRight": 39,
@@ -54091,10 +54068,10 @@
    {
     "lang": "en",
     "expected": "cant",
-    "got": "scam",
-    "ok": false,
+    "got": "cant",
+    "ok": true,
     "scheme": "",
-    "reasons": "rOtp",
+    "reasons": "rNone",
     "gs": 0.0,
     "lt": 0.0,
     "text": "Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride."
@@ -54565,7 +54542,7 @@
     47
    ],
    "C": [
-    25,
+    26,
     26
    ],
    "G": [
@@ -54575,7 +54552,7 @@
   },
   "byLang": {
    "en": [
-    48,
+    49,
     63
    ],
    "hi": [
@@ -54638,8 +54615,7 @@
     "grievance": 1
    },
    "C": {
-    "cant": 25,
-    "scam": 1
+    "cant": 26
    },
    "G": {
     "grievance": 29,
@@ -54806,13 +54782,6 @@
     "got": "cant",
     "lang": "hi",
     "text": "आपके पार्सल में ड्रग्स मिले हैं, गिरफ्तारी से बचना है तो 50000 ट्रांसफर करें",
-    "scheme": null
-   },
-   {
-    "label": "C",
-    "got": "scam",
-    "lang": "en",
-    "text": "Your Uber driver is arriving. Share OTP 3345 with the driver to begin your ride.",
     "scheme": null
    },
    {

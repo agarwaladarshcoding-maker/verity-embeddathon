@@ -49,4 +49,25 @@ void main() {
     expect(c.phones, ['9876543210']);
     expect(c.amounts, isEmpty);
   });
+
+  test('ride / delivery hand-over OTP is not an OTP scam', () {
+    for (final m in [
+      '4821 is your Ola ride OTP. Share it with the driver only after you board.',
+      'Your Zomato delivery OTP is 5512. Share it with the delivery partner to receive your order.',
+      'Use OTP 7731 for your Uber trip. Do not share it with anyone except your driver.',
+    ]) {
+      expect(extractClaims(m).flags.contains(Flag.otpPin), false, reason: m);
+    }
+  });
+
+  test('OTP asks dressed up as ride/delivery are still flagged', () {
+    for (final m in [
+      'Your parcel delivery failed. Share OTP to reschedule: bit.ly/x1',
+      'Delivery OTP 5512, pay Rs 50 redelivery fee on UPI to receive your order',
+      'Zomato delivery OTP: install this APK and share the code',
+      'Your SBI account is blocked. Share OTP now to update KYC',
+    ]) {
+      expect(extractClaims(m).flags, contains(Flag.otpPin), reason: m);
+    }
+  });
 }

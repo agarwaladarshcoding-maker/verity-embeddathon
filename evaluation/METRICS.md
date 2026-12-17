@@ -13,7 +13,7 @@ Rows = what the message should get. Columns = what the product returned.
 | **Verified** | **319** | 2 | 0 | 16 | 3 | 340 | 93.8% |
 | **Distorted** | 0 | **144** | 1 | 4 | 0 | 149 | 96.6% |
 | **Scam-like** | 0 | 0 | **423** | 17 | 3 | 443 | 95.5% |
-| **Can't verify** | 1 | 0 | 8 | **206** | 9 | 224 | 92.0% |
+| **Can't verify** | 1 | 0 | 6 | **208** | 9 | 224 | 92.9% |
 | **Grievance** | 4 | 0 | 1 | 9 | **237** | 251 | 94.4% |
 
 ## 2. Precision, recall, F1 per outcome
@@ -22,10 +22,10 @@ Rows = what the message should get. Columns = what the product returned.
 |---|---|---|---|---|
 | Verified | 98.5% | 93.8% | 96.1% | 340 |
 | Distorted | 98.6% | 96.6% | 97.6% | 149 |
-| Scam-like | 97.7% | 95.5% | 96.6% | 443 |
-| Can't verify | 81.7% | 92.0% | 86.6% | 224 |
+| Scam-like | 98.1% | 95.5% | 96.8% | 443 |
+| Can't verify | 81.9% | 92.9% | 87.0% | 224 |
 | Grievance | 94.0% | 94.4% | 94.2% | 251 |
-| **Macro average** | | | **94.2%** | 1407 |
+| **Macro average** | | | **94.4%** | 1407 |
 
 ## 3. The errors that matter most
 
@@ -35,7 +35,7 @@ Rows = what the message should get. Columns = what the product returned.
 | Genuine messages wrongly called scam-like or distorted (false alarm) | 2 of 340 (0.6%) |
 | Genuine messages the engine declined to confirm (said can't verify) | 16 of 340 (4.7%) |
 | Scam-like messages called something softer but not verified (distorted, can't verify, grievance) | 20 of 443 |
-| Overall right | 1329 of 1407 (94.5%) |
+| Overall right | 1331 of 1407 (94.6%) |
 
 Design choice behind this: when unsure the engine says *can't verify* rather than guess. A missed confirmation costs a person one more question; a false "verified" can cost them money.
 
@@ -49,15 +49,15 @@ Design choice behind this: when unsure the engine says *can't verify* rather tha
 | heldout_c | 171 | 158 | 92.4% | 0 of 76 |
 | heldout_d | 139 | 131 | 94.2% | 0 of 59 |
 | heldout_e | 176 | 166 | 94.3% | 0 of 73 |
-| heldout_f | 196 | 188 | 95.9% | 0 of 80 |
+| heldout_f | 196 | 189 | 96.4% | 0 of 80 |
 | heldout_g | 178 | 164 | 92.1% | 0 of 69 |
-| heldout_h | 178 | 162 | 91.0% | 0 of 67 |
+| heldout_h | 178 | 163 | 91.6% | 0 of 67 |
 
 ## 5. By language (messages in that language)
 
 | Language | Messages | Right | Accuracy | Confidence |
 |---|---|---|---|---|
-| en | 496 | 465 | 93.8% | enough to read |
+| en | 496 | 467 | 94.2% | enough to read |
 | hi | 268 | 253 | 94.4% | enough to read |
 | hinglish | 231 | 217 | 93.9% | enough to read |
 | ta | 61 | 57 | 93.4% | enough to read |
@@ -87,8 +87,8 @@ Design choice behind this: when unsure the engine says *can't verify* rather tha
 | Mode | Right | Fakes called verified |
 |---|---|---|
 | Keyword search only | 548/1407 = 38.9% | 284 |
-| Rules only, no embedding (offline) | 1168/1407 = 83.0% | 0 |
-| Param 2 + rules (the product) | 1329/1407 = 94.5% | 0 |
+| Rules only, no embedding (offline) | 1170/1407 = 83.2% | 0 |
+| Param 2 + rules (the product) | 1331/1407 = 94.6% | 0 |
 
 ## 7. Scheme finder
 

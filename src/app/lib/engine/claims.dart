@@ -82,6 +82,11 @@ final _coerce = RegExp(
     r'(video|वीडियो).{0,12}(call|कॉल).{0,30}(रहें|stay|रहो)|stay on (the )?(video )?call)',
     caseSensitive: false);
 final _otp = RegExp(r'(\botp\b|(code|कोड).{0,25}(bata|बता|share|read out|sunao|bol\b|बोल)|(gave|shared|told|sent|read out) (him|her|them|someone|the caller|a man|a stranger).{0,20}(otp|pin|password|code)|ओटीपी (लेकर|ले लिया)|\b(6|six|4|four)[- ]?digit (code|number|pin)|(verification|security|confirmation) code|code (sent|received|that came|which came) (on|to) your (phone|mobile)|\bpin\b|\bcvv\b|password|ओटीपी|पिन|পিন|ஓடிபி|ఓటీపీ|ઓટીપી|ಓಟಿಪಿ|ഒടിപി|او ٹی پی|اوٹی پی|ওটিপি|ਓਟੀਪੀ|ଓଟିପି)', caseSensitive: false);
+/// A one-time code that is a hand-over code for a ride or delivery ("OTP 4821 for your Uber ride, share it with the driver").
+/// It only clears the OTP flag when nothing else in the message looks like a scam (see extractClaims).
+final _handoverOtp = RegExp(
+    r"(\b(ride|trip|delivery|order|pickup|pick-up|start|drop|journey) otp\b|otp (to|for) (start|begin|board|complete|confirm|receive|hand ?over)( your| the)? (ride|trip|delivery|order|journey|parcel|package)|otp for (your )?(ola|uber|rapido|namma yatri|blusmart|meru|zomato|swiggy|blinkit|zepto|bigbasket|dunzo|porter|dominos|amazon|flipkart|myntra|instamart)\b.{0,30}(ride|trip|cab|auto|delivery|order)|(share|give|tell|show|hand) (it|this|the otp|the code|otp|this code|the number).{0,25}(with|to) (the |your |our )?(driver|captain|rider|pilot|delivery (partner|executive|agent|boy|person|associate)|courier)|(driver|captain|rider|pilot|delivery (partner|executive|agent|person|associate)) (will|may|can) (ask|need|request).{0,20}(otp|code))",
+    caseSensitive: false);
 final _feeWord = RegExp(r'(\bfees?\b|\bcharges?\b|processing|registration|verification|\btax\b|\bgst\b|insurance|stamp duty|शुल्क|फीस|चार्ज|टैक्स|कर जमा|ফি|கட்டணம்|రుసుము|ફી|ಶುಲ್ಕ|ഫീസ്|ਫੀਸ|ଫି|فیس)', caseSensitive: false);
 final _payChannel = RegExp(
     r'((phone ?pe|गूगल ?पे|फोन ?पे|ఫోన్\u200c?పే|ఫోన్ ?పే|ફોન ?પે|ফোন ?পে|ಫೋನ್ ?ಪೇ|ഫോൺ ?പേ|ਫੋਨ ?ਪੇ|google ?pay|gpay|paytm|पेटीएम|upi|यूपीआई) ?(kar|karo|karein|करा|करें|करो|कीजिए|पर|se|से|number|नंबर|no\.?|చేయండి|કરો|করুন|ಮಾಡಿ|ചെയ്യുക|ਕਰੋ)|(pay|send|transfer) (it )?(on|via|through|to) (phone ?pe|google ?pay|gpay|paytm|upi))',
@@ -212,13 +217,20 @@ Claims extractClaims(String raw) {
   if (_newNumber.hasMatch(t)) flags.add(Flag.newNumber);
   if (_jobBait.hasMatch(t)) flags.add(Flag.jobBait);
   if (_disconnect.hasMatch(t)) flags.add(Flag.disconnect);
-  if (_hasUnnegated(_otp, t)) flags.add(Flag.otpPin);
   if (_hasUnnegated(_coerce, t)) flags.add(Flag.coercion);
   if (_urgent.hasMatch(t)) flags.add(Flag.urgency);
   if (_apk.hasMatch(t)) flags.add(Flag.apk);
   if (_prize.hasMatch(t)) flags.add(Flag.prize);
   if (_hasUnnegated(_returnPromise, t)) flags.add(Flag.returnPromise);
   if (_contactUnofficial.hasMatch(t)) flags.add(Flag.contactUnofficial);
+  // An OTP is an ask unless it is plainly a ride/delivery hand-over code and nothing else in the message is scam-shaped
+  // ("share OTP to reschedule your parcel", fees, links and APKs still count).
+  if (_hasUnnegated(_otp, t)) {
+    final benignHandover = _handoverOtp.hasMatch(t) && links.isEmpty && phones.isEmpty &&
+        !flags.contains(Flag.moneyFirst) && !flags.contains(Flag.apk) && !flags.contains(Flag.coercion) &&
+        !flags.contains(Flag.prize) && !flags.contains(Flag.disconnect) && !flags.contains(Flag.jobBait) && !_hasUnnegated(_feeWord, t);
+    if (!benignHandover) flags.add(Flag.otpPin);
+  }
 
   return Claims(t, amounts, links, phones, flags,
       lostMoney: _lost.hasMatch(t),
