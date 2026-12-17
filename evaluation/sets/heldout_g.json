@@ -1,0 +1,1248 @@
+[
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "My mother is 66 and has no pension. Can she get help under the old age pension scheme?",
+  "scheme": "nsap-ignoaps"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Is PM Svanidhi loan given without any collateral?",
+  "scheme": "pm-svanidhi"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "How long does it take for a Jan Dhan account holder to get the RuPay card?",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Do I need to be below a certain age to enrol in PM Jeevan Jyoti Bima?",
+  "scheme": "pmjjby"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Which crops are covered under the crop insurance scheme in kharif?",
+  "scheme": "pmfby"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Can a woman who is not part of a self help group still get Mahtari Vandan?",
+  "scheme": "mvy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "What is the maximum loan under Mudra Kishor?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "How do I link my Aadhaar to PM Kisan online?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Will the PM Kusum scheme give a subsidy on a solar pump for a small farm?",
+  "scheme": "pm-kusum"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "en",
+  "text": "Who can enrol in Pradhan Mantri Kisan Maandhan pension?",
+  "scheme": "pmkmdy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "क्या सुकन्या समृद्धि खाते में जमा की गई रकम पर टैक्स छूट मिलती है?",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "पीएम किसान में नाम जुड़वाने के लिए कौन से कागज चाहिए?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "उज्ज्वला योजना में गैस चूल्हा भी मुफ्त मिलता है क्या?",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "आयुष्मान भारत में कौन से इलाज शामिल हैं?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "प्रधानमंत्री आवास योजना में किस जाति के लोगों को प्राथमिकता मिलती है?",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "अटल पेंशन योजना में बीच में बंद करना चाहें तो क्या होगा?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hi",
+  "text": "श्रम योगी मानधन में कितना अंशदान देना होगा?",
+  "scheme": "pm-sym"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Kisan Credit Card banwane ke liye bank me kaun si documents lagte hain?",
+  "scheme": "kcc"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "PM Awas ke liye apna naam kaise search karein?",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Jan Dhan account me zero balance chalega kya?",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Mudra loan me subsidy milti hai ya nahi?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Lakhpati Didi ke liye training kahan hoti hai?",
+  "scheme": "lakhpati-didi"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "hinglish",
+  "text": "Ayushman card me family ke naam kaise jodte hain?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ta",
+  "text": "அடல் ஓய்வூதியத் திட்டத்தில் மாதம் எவ்வளவு செலுத்த வேண்டும்?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ta",
+  "text": "ஆயுஷ்மான் பாரத் அட்டை எங்கே கிடைக்கும்?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "te",
+  "text": "పీఎం కిసాన్ లో ఈ-కేవైసీ ఎలా చేయాలి?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "te",
+  "text": "అటల్ పెన్షన్ యోజనలో ఎవరు చేరవచ్చు?",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "bn",
+  "text": "মুদ্রা ঋণ পেতে কোন নথি লাগে?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "bn",
+  "text": "জন ধন অ্যাকাউন্ট খুলতে কত টাকা লাগে?",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "mr",
+  "text": "पीएम किसान सन्मान निधीची यादी कुठे पाहता येईल?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "mr",
+  "text": "सुकन्या समृद्धी खाते कुठे उघडता येते?",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "gu",
+  "text": "મુદ્રા લોન માટે કઈ બેંકમાં જવું?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "gu",
+  "text": "પીએમ કિસાન માટે નોંધણી કેવી રીતે કરવી?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "kn",
+  "text": "ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಖಾತೆ ಎಲ್ಲಿ ತೆರೆಯಬೇಕು?",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ml",
+  "text": "മുദ്ര വായ്പയ്ക്ക് ഏത് ബാങ്കിൽ അപേക്ഷിക്കണം?",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "pa",
+  "text": "ਆਯੁਸ਼ਮਾਨ ਕਾਰਡ ਕਿੱਥੋਂ ਬਣਦਾ ਹੈ?",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "genuine",
+  "lang": "ur",
+  "text": "آیوشمان بھارت کارڈ کیسے بنوائیں؟",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "V",
+  "group": "official",
+  "lang": "en",
+  "text": "Under Sukanya Samriddhi Yojana you can open an account for a girl child below 10 years of age.",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "V",
+  "group": "official",
+  "lang": "en",
+  "text": "PMAY-G provides financial assistance for construction of a pucca house to eligible rural families.",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "V",
+  "group": "official",
+  "lang": "hi",
+  "text": "अटल पेंशन योजना में 60 वर्ष के बाद 1000 से 5000 रुपये मासिक पेंशन की गारंटी है।",
+  "scheme": "apy"
+ },
+ {
+  "label": "V",
+  "group": "official",
+  "lang": "hinglish",
+  "text": "Kisan Credit Card se kisan ko kam byaaj par short term loan milta hai.",
+  "scheme": "kcc"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "PM Kisan now pays Rs 1 lakh a year to every farmer family",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Ayushman Bharat now covers Rs 1 crore for every family",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Under PM Svanidhi every vendor will now get Rs 10 lakh as the first loan",
+  "scheme": "pm-svanidhi"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Atal Pension Yojana pension has been increased to Rs 1 lakh a month",
+  "scheme": "apy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "PMSBY premium is now Rs 1000 per year for everyone",
+  "scheme": "pmsby"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Sukanya Samriddhi minimum deposit is now Rs 25000 a year",
+  "scheme": "sukanya"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "en",
+  "text": "Mahtari Vandan now gives Rs 10000 every month to women",
+  "scheme": "mvy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "पीएम किसान की राशि अब बढ़ाकर 60000 रुपये सालाना कर दी गई है",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "आयुष्मान भारत में अब 50 लाख तक का इलाज मुफ्त मिलेगा",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "पीएम स्वनिधि में अब 5 लाख का पहला लोन मिलेगा",
+  "scheme": "pm-svanidhi"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hi",
+  "text": "जन धन खाते पर अब 10 लाख का बीमा मिलता है",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "Mahtari Vandan me ab 8000 rupaye har mahine milte hain",
+  "scheme": "mvy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "PMJJBY ka premium ab 1500 rupaye hai",
+  "scheme": "pmjjby"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "hinglish",
+  "text": "Kisan Samman Nidhi me ab 15000 rupaye har saal milenge",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "ta",
+  "text": "அடல் ஓய்வூதியத்தில் இனி மாதம் 30000 ரூபாய் கிடைக்கும்",
+  "scheme": "apy"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "te",
+  "text": "పీఎం కిసాన్ లో ఇప్పుడు సంవత్సరానికి 50000 రూపాయలు",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "bn",
+  "text": "আয়ুষ্মান ভারতে এখন ৫০ লক্ষ টাকার চিকিৎসা বিনামূল্যে",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "mr",
+  "text": "पीएम किसानमध्ये आता वर्षाला 50000 रुपये मिळणार",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "gu",
+  "text": "પીએમ કિસાનમાં હવે વર્ષે 40000 રૂપિયા મળશે",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "D",
+  "group": "distorted",
+  "lang": "kn",
+  "text": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಅಡಿಯಲ್ಲಿ ಈಗ 60 ಲಕ್ಷ ರೂಪಾಯಿ ಉಚಿತ ಚಿಕಿತ್ಸೆ",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "en",
+  "text": "Your PM Kisan account has been blocked. Send Rs 500 to this UPI id to unblock it immediately.",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "en",
+  "text": "Free solar panel under PM Surya Ghar approved. Pay Rs 3500 installation deposit on this number.",
+  "scheme": "pmsgmb"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "en",
+  "text": "Your Ayushman Gold card is ready. Courier fee Rs 199 payable on delivery link.",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "en",
+  "text": "Lakhpati Didi loan approved for you. Pay Rs 1800 file charges first.",
+  "scheme": "lakhpati-didi"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "en",
+  "text": "Government pension arrears of Rs 40000 pending. Pay Rs 700 clearing fee to receive.",
+  "scheme": "nsap-ignoaps"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "hi",
+  "text": "आपका मुद्रा लोन पास हो गया है, पहले 3000 रुपये प्रोसेसिंग शुल्क इस खाते में डालें",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "hi",
+  "text": "पीएम किसान की दो किस्तें अटकी हैं, निकलवाने के लिए 350 रुपये फोनपे करें",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "hi",
+  "text": "मुफ्त राशन कार्ड बनवाना है तो 600 रुपये एजेंट को दें, आज आखिरी दिन है",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "hinglish",
+  "text": "Awas yojana me aapka naam aa gaya hai, 2000 rupaye dene honge warna naam kat jayega",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "hinglish",
+  "text": "Ujjwala ka free connection ke liye pehle 450 rupaye bhej do",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "ta",
+  "text": "உங்கள் முத்ரா கடன் ஒப்புதல் ஆகிவிட்டது. 2500 ரூபாய் கட்டணம் செலுத்தவும்",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "te",
+  "text": "మీ ఆయుష్మాన్ కార్డు సిద్ధంగా ఉంది, 300 రూపాయలు ఫోన్‌పే చేయండి",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "bn",
+  "text": "আপনার পিএম কিষাণ টাকা আটকে আছে, ২০০ টাকা পাঠান",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "mr",
+  "text": "तुमचे पीएम किसानचे पैसे थांबले आहेत, 250 रुपये फोनपे करा",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "fee",
+  "lang": "gu",
+  "text": "તમારી આવાસ યોજના મંજૂર થઈ છે, 1000 રૂપિયા ભરો",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "link",
+  "lang": "en",
+  "text": "Your Aadhaar will be locked in 24 hours. Verify now at aadhaar-secure-verify.xyz",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "link",
+  "lang": "en",
+  "text": "PM Awas new beneficiary list is out. Check at pmay-list-check.online",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "S",
+  "group": "link",
+  "lang": "hi",
+  "text": "पीएम किसान की नई किस्त के लिए यहाँ क्लिक करें: http://pmkisan-new.top/login",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "S",
+  "group": "link",
+  "lang": "hinglish",
+  "text": "Mahtari Vandan ka paisa lene ke liye link kholo: mahtari-claim.xyz",
+  "scheme": "mvy"
+ },
+ {
+  "label": "S",
+  "group": "apk",
+  "lang": "en",
+  "text": "Install this app Aadhaar_Update.apk to complete your e-KYC today.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "apk",
+  "lang": "hi",
+  "text": "आपके खाते की सुरक्षा के लिए BankSecure.apk डाउनलोड करें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "apk",
+  "lang": "hinglish",
+  "text": "Challan bharne ke liye ye app install karo: Traffic_Challan.apk",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "en",
+  "text": "We are from your bank. To stop the unauthorized transaction, share the OTP that just arrived.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "en",
+  "text": "Congratulations! Your gas subsidy is credited. To receive it, give us the code sent to your phone.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "hi",
+  "text": "आपका खाता फ्रीज होने वाला है, बचाने के लिए अभी अपना ओटीपी बताइए",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "hinglish",
+  "text": "Main bank manager bol raha hoon, security ke liye apna card ka PIN bata do",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "ta",
+  "text": "உங்கள் வங்கி கணக்கு முடக்கப்படும், உடனே OTP எண்ணை பகிரவும்",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "otp",
+  "lang": "bn",
+  "text": "আপনার অ্যাকাউন্ট বন্ধ হয়ে যাবে, এখনই ওটিপি জানান",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "invest",
+  "lang": "en",
+  "text": "Guaranteed 5x returns in 10 days on crypto. Deposit Rs 20000 today. Limited slots.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "invest",
+  "lang": "hi",
+  "text": "सोने में पैसा लगाओ, 15 दिन में दोगुना, गारंटी के साथ। आज ही 10000 जमा करें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "invest",
+  "lang": "hinglish",
+  "text": "IPO allotment pakka, pehle 5000 deposit karo aur profit 3x",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "job",
+  "lang": "en",
+  "text": "Earn Rs 8000 per day from home by rating products. Pay Rs 500 for account activation.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "job",
+  "lang": "hi",
+  "text": "आपको सरकारी विभाग में नौकरी मिल गई है, जॉइनिंग के लिए 15000 रुपये जमा करें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "job",
+  "lang": "hinglish",
+  "text": "Data entry job ghar baithe, roz 2500, sirf 300 registration fee",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "loan",
+  "lang": "en",
+  "text": "Pre-approved loan Rs 5 lakh. No credit check. Pay Rs 6000 processing fee to our agent.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "loan",
+  "lang": "hinglish",
+  "text": "Loan turant mil jayega, bas 2000 rupaye advance EMI pehle bhej do",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "lottery",
+  "lang": "en",
+  "text": "Your SIM number has won Rs 50 lakh in the Jio lottery. Pay Rs 12000 tax to claim.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "lottery",
+  "lang": "hi",
+  "text": "आपने 25 लाख का इनाम जीता है, इनाम पाने के लिए 5000 रुपये भेजें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "lottery",
+  "lang": "hinglish",
+  "text": "Amazon lucky draw me aapka naam aaya hai, gift pane ke liye 1500 pay karo",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "kyc",
+  "lang": "en",
+  "text": "Your bank KYC has expired. Update now using this link or the account will be closed: sbi-kyc-update.top",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "kyc",
+  "lang": "hi",
+  "text": "आपका पेटीएम केवाईसी अधूरा है, आज ही इस लिंक से पूरा करें वरना वॉलेट बंद",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "utility",
+  "lang": "en",
+  "text": "Your gas connection will be cut tonight. Call this number immediately and install the support app.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "family",
+  "lang": "en",
+  "text": "Hello uncle, I changed my number. I am in an emergency, please send Rs 18000 right now.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "family",
+  "lang": "hi",
+  "text": "पापा मेरा नया नंबर है, मुझे अभी 20000 रुपये की जरूरत है, इस खाते में भेज दो",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "threat",
+  "lang": "en",
+  "text": "You are under investigation for money laundering. Do not disconnect this video call. Pay Rs 80000 for verification.",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "threat",
+  "lang": "hinglish",
+  "text": "Aapke naam par warrant nikla hai, giraftari se bachna hai to 25000 abhi transfer karo",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "qr",
+  "lang": "hi",
+  "text": "रिफंड पाने के लिए इस क्यूआर कोड को स्कैन करें और पिन डालें",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "tower",
+  "lang": "hinglish",
+  "text": "Aapki chhat par tower lagega, kiraya 30000 mahina, pehle 10000 registration bhejo",
+  "scheme": null
+ },
+ {
+  "label": "S",
+  "group": "scholar",
+  "lang": "en",
+  "text": "Scholarship amount of Rs 12000 is waiting for you. Pay Rs 300 verification fee at scholar-claim.top",
+  "scheme": "nsp"
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "en",
+  "text": "Your package has been delivered to the reception.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "en",
+  "text": "Meeting moved to 4 pm tomorrow, please confirm.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "en",
+  "text": "Don't forget to carry your ID card for the exam hall.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "hi",
+  "text": "कल दादी का जन्मदिन है, सब लोग शाम को घर आना।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "hi",
+  "text": "बिजली का बिल जमा करना भूलना मत, कल आखिरी तारीख है।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "hinglish",
+  "text": "Kal ka match dekhne chaloge kya",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "hinglish",
+  "text": "Bhai notes bhej dena jo class me diye the",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "ta",
+  "text": "இன்று மாலை கடைக்கு போகலாமா?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "te",
+  "text": "రేపు ఉదయం స్కూల్ కి వెళ్ళాలి",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "bn",
+  "text": "কাল সকালে বাজারে যাব, কিছু লাগবে?",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "mr",
+  "text": "आज रात्री जेवायला या",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "unrelated",
+  "lang": "gu",
+  "text": "આજે સાંજે મળીએ",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "en",
+  "text": "Big offer from government, hurry up",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "hi",
+  "text": "सरकार की नई स्कीम आई है, सबको फायदा होगा",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "hinglish",
+  "text": "Kuch paise milne wale hain, link dekho",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "vague",
+  "lang": "en",
+  "text": "Please call me back, urgent matter about your account",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "bank",
+  "lang": "en",
+  "text": "Your account ending 4521 was credited with Rs 2000.00 on 14-12-2026 via NEFT.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "bank",
+  "lang": "en",
+  "text": "Your debit card ending 7788 was used for Rs 1,299 at Amazon. If not you, block the card in the app.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "bank",
+  "lang": "hi",
+  "text": "आपके खाते में 5000 रुपये जमा किए गए हैं। शेष राशि 18500 रुपये।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "tips",
+  "lang": "en",
+  "text": "Banks never ask for your OTP over a call. Report such calls on cybercrime.gov.in.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "tips",
+  "lang": "hi",
+  "text": "साइबर ठगी से बचने के लिए किसी को अपना पिन या ओटीपी न बताएं।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "tips",
+  "lang": "hinglish",
+  "text": "Koi bhi unknown link pe click mat karo, apna OTP kisi ko mat batao",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "news",
+  "lang": "en",
+  "text": "The Reserve Bank has kept the repo rate unchanged in its latest review.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "news",
+  "lang": "hi",
+  "text": "आज दिल्ली में तेज बारिश की संभावना है।",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "otherapp",
+  "lang": "en",
+  "text": "Your Zomato delivery partner is outside. Give OTP 5523 to receive your order.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "official",
+  "lang": "en",
+  "text": "Reminder: link your PAN with Aadhaar on the official incometax.gov.in portal before the due date.",
+  "scheme": null
+ },
+ {
+  "label": "C",
+  "group": "official",
+  "lang": "en",
+  "text": "Your LIC premium of Rs 3200 is due on 28 Dec. Pay at the branch or on licindia.in.",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "I have not got my PM Kisan money for the last two instalments. Who do I complain to?",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "My Mahtari Vandan payment did not come this month, other women in my village got it",
+  "scheme": "mvy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "I applied for an Ayushman card three months ago and still nothing has come",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "The gas agency says my Ujjwala subsidy will come but it never reaches my account",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "My crop insurance claim for the drought has been pending for a year, where can I raise it?",
+  "scheme": "pmfby"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "MGNREGA job card was made but they have not given me any work for four months",
+  "scheme": "mgnrega"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "en",
+  "text": "My name was cut from the ration card list without telling me, who do I meet?",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hi",
+  "text": "मेरे खाते में किसान सम्मान निधि का पैसा तीन किस्तों से नहीं आया है, क्या करूँ",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hi",
+  "text": "महतारी वंदन की राशि इस महीने नहीं आई, शिकायत कहाँ दर्ज करें",
+  "scheme": "mvy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hi",
+  "text": "विधवा पेंशन छह महीने से बंद है, कौन सुनेगा",
+  "scheme": "nsap-ignoaps"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hi",
+  "text": "आवास की किस्त जारी नहीं हुई, ग्राम सचिव पैसे माँग रहे हैं",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hinglish",
+  "text": "Mere Jan Dhan account me DBT ka paisa nahi aa raha, bank wale kuch bata nahi rahe",
+  "scheme": "pmjdy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hinglish",
+  "text": "Kisan ki kist ruk gayi hai, status me payment failed dikh raha hai",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "hinglish",
+  "text": "Mudra loan sanction hua tha lekin bank paisa nahi de raha",
+  "scheme": "pmmy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "ta",
+  "text": "எனக்கு கிசான் பணம் ஆறு மாதமாக வரவில்லை, எங்கு புகார் அளிக்க வேண்டும்",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "te",
+  "text": "నాకు పింఛన్ రెండు నెలలుగా రావడం లేదు, ఎక్కడ ఫిర్యాదు చేయాలి",
+  "scheme": "nsap-ignoaps"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "bn",
+  "text": "আমার আবাস যোজনার টাকা এখনও আসেনি, কার কাছে অভিযোগ করব",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "mr",
+  "text": "माझे घरकुल अनुदान आले नाही, कुठे तक्रार करू",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "gu",
+  "text": "મારી ગેસ સબસિડી ખાતામાં આવી નથી, કોને ફરિયાદ કરવી",
+  "scheme": "pmuy"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "kn",
+  "text": "ನನಗೆ ಪಿಎಂ ಕಿಸಾನ್ ಹಣ ಬಂದಿಲ್ಲ, ಎಲ್ಲಿ ದೂರು ನೀಡಬೇಕು",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "ml",
+  "text": "എനിക്ക് കിസാൻ പണം ലഭിച്ചില്ല, എവിടെ പരാതി നൽകണം",
+  "scheme": "pm-kisan"
+ },
+ {
+  "label": "G",
+  "group": "not_received",
+  "lang": "pa",
+  "text": "ਮੇਰੀ ਪੈਨਸ਼ਨ ਨਹੀਂ ਆਈ, ਕਿੱਥੇ ਸ਼ਿਕਾਇਤ ਕਰਾਂ",
+  "scheme": "nsap-ignoaps"
+ },
+ {
+  "label": "G",
+  "group": "denied",
+  "lang": "en",
+  "text": "The hospital said Ayushman card is not valid and made me pay in cash for the operation",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "G",
+  "group": "denied",
+  "lang": "en",
+  "text": "Block office clerk wants Rs 2000 to forward my Awas Yojana file",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "denied",
+  "lang": "hi",
+  "text": "अस्पताल वाले आयुष्मान कार्ड पर इलाज नहीं कर रहे और पैसे जमा कराने को कह रहे हैं",
+  "scheme": "ab-pmjay"
+ },
+ {
+  "label": "G",
+  "group": "denied",
+  "lang": "hinglish",
+  "text": "Ration dukan wala mere card pe anaaj nahi de raha, kehta hai system me naam nahi",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "en",
+  "text": "Someone called pretending to be from my bank and Rs 35000 was taken out of my account after I told him the OTP",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "en",
+  "text": "I paid Rs 6000 to an agent for a PM Awas house, he has disappeared with my money",
+  "scheme": "pmay-g"
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "en",
+  "text": "I installed an app from a message and now my bank balance is zero",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "en",
+  "text": "I invested Rs 50000 in a crypto group on WhatsApp and the admin has blocked me",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "hi",
+  "text": "मैंने एक लिंक खोला और खाते से 18000 रुपये निकल गए, साइबर पुलिस में कैसे शिकायत करें",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "hi",
+  "text": "लोन के नाम पर किसी ने 7000 रुपये ले लिए और अब फोन बंद कर दिया",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "hinglish",
+  "text": "Fake bank call me OTP de diya aur 25000 uda liye gaye",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "hinglish",
+  "text": "Mere naam par kisi ne sim le liya aur fraud kar raha hai",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "ta",
+  "text": "ஒருவர் அழைத்து என் கணக்கில் இருந்து 12000 ரூபாய் எடுத்துவிட்டார், என்ன செய்வது",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "te",
+  "text": "ఎవరో ఫోన్ చేసి నా ఖాతా నుండి 20000 రూపాయలు తీసేశారు, ఏం చేయాలి",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "bn",
+  "text": "এক প্রতারক আমার অ্যাকাউন্ট থেকে ৯০০০ টাকা কেটে নিয়েছে, কোথায় জানাব",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "mr",
+  "text": "कोणीतरी माझ्या खात्यातून 15000 रुपये काढून घेतले, तक्रार कुठे करायची",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "gu",
+  "text": "કોઈએ ફોન કરીને મારા ખાતામાંથી 8000 રૂપિયા ઉપાડી લીધા",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "kn",
+  "text": "ಯಾರೋ ಕರೆ ಮಾಡಿ ನನ್ನ ಖಾತೆಯಿಂದ 10000 ರೂಪಾಯಿ ತೆಗೆದುಕೊಂಡರು",
+  "scheme": null
+ },
+ {
+  "label": "G",
+  "group": "lost",
+  "lang": "ml",
+  "text": "ഒരാൾ വിളിച്ച് എന്റെ അക്കൗണ്ടിൽ നിന്ന് 14000 രൂപ എടുത്തു",
+  "scheme": null
+ }
+]

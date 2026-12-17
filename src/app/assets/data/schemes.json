@@ -1701,7 +1701,8 @@
    "benefit": "1. On Death- the Nominee shall get Rs. 2 Lakhs. 1. Total and irrecoverable loss of both eyes or loss of use of both hands or feet or loss of sight of one eye and loss of use of hand or foot- Subscriber shall get Rs. 2 Lakhs. 1. Total and irrecoverable loss of sight of one eye or loss of use of one hand or foot –subscriber shall get Rs. 1 Lakh.",
    "amounts_inr": [
     200000,
-    100000
+    100000,
+    20
    ],
    "eligibility": "Individual bank account holders of participating banks aged between 18 years (completed) and 70 years (age nearer birthday) who give their consent to join / enable auto-debit, will be enrolled into the scheme.",
    "documents": "",
@@ -2867,6 +2868,8 @@
    "id": "pmay-g",
    "name": "Pradhan Mantri Awaas Yojana - Gramin",
    "aliases": [
+    "पीएम आवास",
+    "पीएम आवास ग्रामीण",
     "PM Awas",
     "PMAY",
     "ghar yojana",
